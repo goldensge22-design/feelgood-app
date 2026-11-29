@@ -1,5 +1,11 @@
 # NUVIA·플래너 활성 제작본 C 복원
 
+## 최신 활성본 추가 확인
+
+2026-11-29 후속 요청에서 최근 두 채팅의 실제 실행 위치를 대조했다. 최신 NUVIA 작업은 `C:\Users\golde\AppData\Local\Temp\nuvia-card-quality-port-20261128`에서 수행됐고 HEAD는 `d233968c5ec25a8cbe714e7a56fa64bf01f5cab9`, 브랜치는 `codex/company-lab-everyday-20261128`였다. 이 작업본 전체를 `C:\Users\golde\GitHub\nuvia-active`로 같은 볼륨 내 이동했다. 기존 C 임시 경로는 새 C 활성본을 향한 junction으로 보존했다. Git 상태와 연결성 검사 통과. 이 최신 활성본을 이전 `nuvia-monthly-growth-qa` 복원본과 구분한다.
+
+최신 NUVIA 내부 링크 2,465개와 플래너 링크 3개를 확인했으며 G 대상은 각각 0개다. 외장 분리 실험·전체 제품 QA·운영 배포는 수행하지 않았다. 현재 채팅에 최신 활성본을 연결하는 `attach_worktree`도 시도했으나 등록된 linked worktree가 아니라는 이유로 거부됐다. 기존 두 채팅의 cwd 변경 완료를 주장하지 않는다. 상세 이동 근거는 `latest-nuvia-relocation.json`을 참조한다.
+
 2026-11-29 (Asia/Seoul). 사용자 지시: 외장하드 상시 연결 없이 NUVIA·플래너를 제작할 수 있도록 필요한 파일을 C에 복원한다.
 
 ## 복원 및 검증
