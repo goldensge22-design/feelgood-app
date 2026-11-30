@@ -1,0 +1,18 @@
+[
+  {
+    "session": "bb01d7de-c207-4d6e-81ee-00c8da506848",
+    "requestedAt": "2026-11-30T14:05:31.2903829+09:00",
+    "completedAt": "2026-11-30T14:06:25.603966+09:00",
+    "promptSha256": "c168d6a7bb7f1500095e52edfc04302a5d370ee997ce0c67425301fac9889fbc",
+    "result": "## 검토 결과: 필수 수정 2건, 확인 1건\n\n과장, 입시 보편화, 미완성 기능 문제는 전반적으로 잘 막혀 있습니다. 근거는 다음 문구들입니다.\n- \"not required everywhere\"\n- \"not an admission guarantee\"\n- \"does not promise automated application writing\"\n- 13+ 대상 표기. 이는 `docs/marketing/SOCIAL_CONTENT_RULES.md:27`의 \"D-CAS 만13세 이상\"과 맞습니다.\n\n아래 항목만 고치면 됩니다.\n\n### 필수 수정\n\n**1. 카드 4: \"Use application writing only if requested.\"**\n- 문제: 영어가 모국어가 아닌 독자는 \"application writing\"을 기능명처럼 읽을 수 있습니다. 그러면 \"우리 지원서 작성 기능을 요청 시 사용하라\"로 오해할 수 있고, 미완성 기능을 암시하게 됩니다. 문장도 어색합니다.\n- 수정안: **\"Write an essay or statement only if it is requested.\"**\n\n**2. 블로그 마지막 문단: \"Send a direct message to @d_cas.official\"**\n- 문제: 블로그 독자에게는 이 계정이 어느 플랫폼 것인지 알려주지 않습니다. 비영어권 독자에게는 연락 경로가 막힙니다.\n- 수정안: **\"Send a direct message to @d_cas.official on Instagram\"**\n- 캡션은 Instagram 안에서 보이므로 그대로 둬도 됩니다.\n\n### 확인 필요 (규칙 해석)\n\n**3. 카드 하단 표기 \"AI활용 이미지 · AI-assisted image\"**\n- 규칙(`SOCIAL_CONTENT_RULES.md:23`)은 \"하단에 정확히 **AI활용 이미지**\"입니다.\n- 현재 표기는 그 문구를 포함하지만 영어가 덧붙어 있습니다. 이것을 \"정확히\"에 맞는다고 볼지는 사용자 확인이 필요합니다.\n- 확인 전까지 안전한 선택은 카드 하단을 `AI활용 이미지`만 남기고 영어 병기는 캡션에 두는 것입니다. 캡션에는 이미 병기가 있습니다.\n\n### 선택 개선 (필수 아님)\n- **카드 6 \"For institutions serving learners aged 13+\"**: 초등부터 고등까지 운영하는 학교가 \"우리도 대상\"으로 읽거나 반대로 \"대상 아님\"으로 읽을 수 있습니다. \"**D-CAS is for learners aged 13+.**\"가 더 명확합니다.\n- **\"D-CAS\"가 어디서도 설명되지 않습니다**: 처음 보는 해외 기관은 무엇인지 알 수 없습니다. 다만 무엇이라고 정의할지는 제공 텍스트 밖의 내용이라 추가 문안은 제안하지 않습니다.\n- 표기 일관성: 카드는 \"AI-assisted image\", 캡션은 \"AI-assisted imagery\"입니다. 사소한 차이입니다.\n\n### 문제 없음\n- 영국식 철자(centres, recognised, enquire)가 일관되고 말레이시아·UAE 독자에게 자연스럽습니다.\n- 국가 예시가 말레이시아와 UAE뿐이고 중앙아시아 예시는 없습니다. 하지만 \"or elsewhere in these regions\"로 덮이므로 논리 문제는 아닙니다.\n- \"pilot\"에 가격, 무료 여부, 현지 공급 조건이 적혀 있지 않습니다. 추정 약속이 없어 적절합니다.\n\n이번 검토는 제공된 텍스트의 논리만 본 것입니다. 제안 링크 동작, 실제 렌더링된 이미지, 공개 게시 상태는 확인하지 않았고, 파일도 수정하지 않았습니다.",
+    "scope": "Provided copy logical review, not web/product QA"
+  },
+  {
+    "session": "73744b31-ee37-402a-b1d0-bbc0ca96cb39",
+    "requestedAt": "2026-11-30T14:07:47.0683798+09:00",
+    "completedAt": "2026-11-30T14:08:36.1432416+09:00",
+    "promptSha256": "6bae08ae03055c26cd429fb3756b18dcdc54a25e469be8ad052220c978118773",
+    "result": "**결론: 제공하신 문안의 논리만 보면 공개를 막는 문제는 없습니다.** 파일은 수정하지 않았고, 이미지 렌더와 웹 링크는 확인하지 않았습니다.\n\n**채택한 수정 확인**\n- card4: \"Write an essay or statement / only if it is requested.\"로 바뀌어, 에세이가 어디서나 필수라는 오해가 없어졌습니다. 블로그 3번의 \"Use them only when requested\"와도 맞습니다.\n- 블로그 문의: \"on Instagram\"이 들어가 문의 경로가 분명합니다.\n- card6과 블로그·캡션의 13+: `docs/marketing/SOCIAL_CONTENT_RULES.md:27`의 \"D-CAS는 만13세이상\"과 일치합니다. 초등 대상이라는 오해도 없습니다.\n- footer: 한국어 줄이 정확히 `AI활용 이미지` 한 줄이고 영어는 별도 줄이어서, 같은 파일 `:23`의 \"하단에 정확히 AI활용 이미지\" 규칙과 충돌하지 않습니다.\n\n**공개는 막지 않지만 정리하면 좋은 점**\n1. 영어 표기가 JSON에서는 \"AI-assisted image\", 블로그·캡션에서는 \"AI-assisted imagery\"로 다릅니다. 하나로 맞추길 권합니다.\n2. 블로그·캡션 끝의 `AI-assisted imagery · AI활용 이미지`는 한 줄로 붙어 있습니다. 규칙상 표기는 이미지 하단에 있어야 하므로, 캡션의 이 줄은 보조 표기일 뿐입니다. 이 줄로 이미지 하단 표기를 대신했다고 볼 수는 없습니다.\n3. card1 태그의 \"ENGLISH ·\"는 사용자에게 언어 라벨로 보일 수 있습니다. 필요 없다면 빼도 됩니다.\n\n**이번 범위에서 확인하지 않은 것**\n- 실제 렌더 이미지의 footer 문구와 두 줄 배치\n- 블로그 전용 가로 표지(1280×720)를 따로 만들었는지 (규칙 `:7`)\n- 제안서 링크가 실제로 열리는지, 배포본이 현재 작업 트리 버전과 같은지 (`proposal-v2 (1).html`에 아직 커밋하지 않은 변경이 있습니다)\n\n위 세 가지는 공개 전에 따로 확인해야 하고, 확인 전까지는 공개 준비 완료로 볼 수 없습니다.",
+    "scope": "Provided copy logical review, not web/product QA"
+  }
+]
