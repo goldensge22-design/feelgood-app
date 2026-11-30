@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T14:36:08.436Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "social-existing-refinement",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/social-public-refinement-20261130",
+      "scans": [
+        "CLAUDE_REQUEST.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "social-existing-refinement",
+      "path": "CLAUDE_REQUEST.md",
+      "sha256": "929db6c56b7ed38dc2ea7e73316a3c124bbd2d538e68a0f354c9ec9bf6a5c976",
+      "bytes": 3631,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

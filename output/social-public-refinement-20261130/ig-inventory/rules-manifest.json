@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T14:42:10.321Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "instagram-revised-publication",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/social-public-refinement-20261130",
+      "scans": [
+        "INSTAGRAM_REQUEST.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "instagram-revised-publication",
+      "path": "INSTAGRAM_REQUEST.md",
+      "sha256": "0356b6a5bbace75abccb9690a1ef55b0709604ee2eb69a9140c33e0b9858e5dd",
+      "bytes": 3053,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}
