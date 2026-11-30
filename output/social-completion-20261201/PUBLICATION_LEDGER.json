@@ -1,0 +1,96 @@
+{
+  "status": "claude-v2-production-pending-daily-cap-enforced-duplicate-cleanup-three-done",
+  "timezone": "Asia/Seoul",
+  "authorization": "User 2026-12-01: remove duplicate recent content, have Claude remake missing current-rule versions including English, and publish on Instagram and blog",
+  "scope": "Recent four themes only: essay, elementary parent observation, own path, institutional writing guidance; KO and EN",
+  "preserveLatest": {
+    "blogs": [
+      "224498067056",
+      "224498051034"
+    ],
+    "instagram": [
+      "DgYdSpNkn5D",
+      "DgYdbPMkogr"
+    ]
+  },
+  "instagramPending": [
+    "essay-en",
+    "parent-en",
+    "path-ko",
+    "path-en",
+    "institution-ko",
+    "institution-en"
+  ],
+  "blogsPending": [
+    "path-ko",
+    "institution-ko"
+  ],
+  "replaceAfterVerified": [
+    "DgXtEYVEuzY",
+    "DgXtVISknay"
+  ],
+  "retainActivePromotions": [
+    "DgWnz52kiVi",
+    "DgWhcAWkpqB",
+    "DgVBHTZklQ8"
+  ],
+  "unrelatedOldCompanyPosts": "No deletion authorized by inferred similarity; 2024/2025 posts excluded",
+  "published": [],
+  "deleted": [
+    "DgXtq-nkumA",
+    "DgXtbyMEsiU",
+    "DgXtjevEq1c"
+  ],
+  "dailyQuota": "Hard daily caps apply to catch-up too; no English blog production/publication.",
+  "claudeSession": "5dbaa99c-27ce-4bcb-a467-dbcfa05e0951",
+  "codexRole": "Publication preparation, upload, public verification and explicitly authorized duplicate cleanup; creative production delegated to Claude",
+  "dailyCap": {
+    "instagramKo": 2,
+    "instagramEn": 2,
+    "blogKo": 2,
+    "blogEn": 0,
+    "timezone": "Asia/Seoul",
+    "includesManualAndAutomatic": true
+  },
+  "today": {
+    "date": "2026-12-01",
+    "instagramKoUsed": 2,
+    "instagramEnUsed": 0,
+    "blogKoUsed": 2,
+    "allowedRemaining": [
+      "essay-en",
+      "parent-en"
+    ]
+  },
+  "nextDayReview": {
+    "date": "2026-12-02",
+    "instagram": [
+      "path-ko",
+      "path-en",
+      "institution-ko",
+      "institution-en"
+    ],
+    "blogKo": [
+      "path-ko",
+      "institution-ko"
+    ],
+    "status": "prepare-for-full-user-review-before-publication"
+  },
+  "duplicateCleanup": {
+    "verifiedAt": "2026-12-01T07:49:43.1001220+09:00",
+    "removedUnpromotedOlderCopies": [
+      "DgXtq-nkumA",
+      "DgXtbyMEsiU",
+      "DgXtjevEq1c"
+    ],
+    "retainedPromotedOriginals": [
+      "DgWnz52kiVi",
+      "DgWhcAWkpqB",
+      "DgVBHTZklQ8"
+    ],
+    "profileAbsenceVerified": true,
+    "latestKoTwoRetained": true,
+    "noNewPublicationDuringCleanup": true,
+    "basis": "Latest explicit user content-duplicate deletion instruction; active-promoted counterpart retained for each removed older non-ad copy"
+  }
+}
