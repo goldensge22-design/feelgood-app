@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T12:02:56.914Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "published-revision",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/social-live-revision-20261130",
+      "scans": [
+        "CLAUDE_REQUEST.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "published-revision",
+      "path": "CLAUDE_REQUEST.md",
+      "sha256": "ad335f3b03bc3da4c2d7bc3988f0744792419e33186d135b1f9eba22d15991a7",
+      "bytes": 26428,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

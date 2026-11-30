@@ -1,0 +1,25 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const names=new Set(['parent-activity','parent-journal','application-desk','application-discussion']);
+const name=process.argv[2];
+if(!names.has(name))throw Error('Unknown generated asset');
+const dir=path.join(path.dirname(fileURLToPath(import.meta.url)),'photos');
+fs.mkdirSync(dir,{recursive:true});
+const destination=path.join(dir,name+'-complete.png');
+if(fs.existsSync(destination))throw Error('Asset already exists');
+let input='';
+if(process.stdin.isTTY)process.stdin.setRawMode(true);
+process.stdin.setEncoding('utf8');
+process.stdout.write('READY_FOR_GENERATED_IMAGE\n');
+process.stdin.on('data',data=>{
+ input+=data;
+ const end=input.indexOf('__IMAGE_END__');
+ if(end<0)return;
+ const binary=Buffer.from(input.slice(0,end).replace(/\s/g,''),'base64');
+ if(binary.subarray(0,8).toString('hex')!=='89504e470d0a1a0a')throw Error('Invalid PNG');
+ fs.writeFileSync(destination,binary,{flag:'wx'});
+ if(process.stdin.isTTY)process.stdin.setRawMode(false);
+ process.stdout.write('SAVED '+name+' '+binary.length+' bytes\n');
+ process.exit(0);
+});
