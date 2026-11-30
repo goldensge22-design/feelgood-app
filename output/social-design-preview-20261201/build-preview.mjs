@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const root=path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1'));
+const plan=JSON.parse(fs.readFileSync(path.join(root,'CLAUDE_PLAN.json'),'utf8'));
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const css=`*{box-sizing:border-box}body{margin:0;background:#f3f2ee;color:#25313d;font:18px/1.95 'Noto Sans KR','Malgun Gothic',sans-serif}main{max-width:900px;margin:40px auto;background:white;padding:42px 56px;border-radius:12px}h1{font-size:36px;line-height:1.5;letter-spacing:-1.5px}h2{font-size:25px;line-height:1.6;margin:46px 0 18px;color:var(--accent)}p{margin:0 0 23px}img{display:block;max-width:100%;height:auto;margin:26px auto}blockquote{border-left:5px solid var(--accent);background:var(--light);padding:24px;margin:26px 0;white-space:pre-line}a{color:var(--accent)}.status{font-size:14px;letter-spacing:.08em;color:#697580}.caption{white-space:pre-wrap;background:#f8f8f5;padding:26px}.nav{display:flex;gap:14px;flex-wrap:wrap;margin:25px 0}.note{font-size:14px;color:#65717d}@media(max-width:680px){main{margin:0;padding:26px 20px;border-radius:0}h1{font-size:30px}}`;
+const doc=(title,body,i=0)=>`<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><style>${css}</style><body style="--accent:${i?'#24765B':'#2456A4'};--light:${i?'#F4F5E8':'#EFF4FB'}"><main><p class="status">검수용 · 사용자 승인 대기 · 미게시</p>${body}</main></body></html>`;
+const files=[];
+plan.blogs.forEach((blog,i)=>{
+ const emphasis=blog.emphasis??[];
+ const rich=t=>{let out=esc(t);for(const e of emphasis){out=out.replaceAll(esc(e.text),`<strong style="color:${esc(e.color)};font-weight:800">${esc(e.text)}</strong>`)}return out.replaceAll('\n','<br>')};
+ let body=`<h1>${rich(blog.title)}</h1><img src="images/blog-${i+1}-cover.png" alt="${esc(blog.title)}">`;
+ let inserted=false;
+ blog.blocks.forEach((b,j)=>{if(!inserted&&j>=Math.floor(blog.blocks.length/2)){body+=`<img src="images/blog-${i+1}-body.png" alt="본문 예시 이미지">`;inserted=true;}if(b.type==='h2')body+=`<h2>${rich(b.text)}</h2>`;else if(b.type==='quote')body+=`<blockquote>${rich(b.text)}</blockquote>`;else if(b.type==='cta')body+=`<p><a href="${esc(b.url)}">${rich(b.text)}</a></p>`;else body+=`<p>${rich(b.text)}</p>`;});
+ body+='<p class="note">FeelGood / NUVIA 자체 홍보 콘텐츠 · 이번 시안은 공개되지 않았습니다.</p>';
+ const file=`blog-${i+1}.html`;fs.writeFileSync(path.join(root,file),doc(blog.title,body,i));files.push({channel:'blog',file,title:blog.title});
+});
+plan.instagram.forEach((ig,i)=>{const file=`instagram-${i+1}.html`;let body=`<h1>${esc(ig.title)}</h1><p class="note">6장 구성 검수용 보드입니다. 개별 카드 게시 파일이 아니며 아직 공개하지 않았습니다.</p><img src="images/instagram-${i+1}.png" alt="${esc(ig.title)} 6장 시안"><h2>전체 캡션</h2><div class="caption">${esc(ig.caption)}</div><h2>카드별 문안</h2>`;ig.cards.forEach(c=>body+=`<h2>${c.number}. ${esc(c.title)}</h2><p>${esc(c.body).replaceAll('\n','<br>')}</p>`);fs.writeFileSync(path.join(root,file),doc(ig.title,body,i));files.push({channel:'instagram',file,title:ig.title});});
+fs.writeFileSync(path.join(root,'index.html'),doc('블로그 2편 · 인스타 2세트 디자인 검수',`<h1>내용에 맞춰, 다른 모습으로</h1><p>Claude 문안·디자인 기획 → Codex 이미지 제작. 사용자 승인 전 공개 게시하지 않습니다.</p>${files.map(f=>`<h2>${f.channel==='blog'?'블로그':'인스타'} · ${esc(f.title)}</h2><p><a href="${f.file}">전체 원고와 이미지 보기</a></p><img src="images/${f.file.replace('.html',f.channel==='blog'?'-cover.png':'.png')}">`).join('')}`));
+const hashes=fs.readdirSync(path.join(root,'images')).filter(n=>n.endsWith('.png')).map(file=>({file:'images/'+file,sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'images',file))).digest('hex')}));
+fs.writeFileSync(path.join(root,'REVIEW_MANIFEST.json'),JSON.stringify({status:'awaiting-user-review-not-published',scope:{blogs:2,instagramSets:2,instagramCardsPerBoard:6,language:'ko'},files,hashes,planNote:'Instagram images are six-panel visual review boards. Do not treat them as uploaded posts or individually exported final cards.'},null,2));
+console.log(JSON.stringify({files,images:hashes.length}));
