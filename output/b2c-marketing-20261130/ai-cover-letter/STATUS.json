@@ -5,7 +5,7 @@
     "count": 6,
     "width": 1080,
     "height": 1350,
-    "files": "card-01.png through card-06.png",
+    "files": "card-full-01.jpg through card-full-06.jpg",
     "visual_qa": "contact-sheet.png inspected: complete text and photo, no clipping; Korean only",
     "ai_disclosure": "AI활용 이미지"
   },
@@ -24,16 +24,23 @@
     "review_complete": true
   },
   "automation": {
-    "installed": false,
-    "reason": "Naver login/account and real editor publishing unverified; recurring cadence not set",
+    "installed": true,
+    "reason": "automation-3 ACTIVE; actual future execution tracked per run",
     "official_api": "Naver Blog writing Open API ended2020-05-06",
     "sources": [
       "https://developers.naver.com/notice/article/7527",
       "https://help.naver.com/service/5593/contents/15428?lang=ko&osType=PC"
     ]
   },
-  "rules_changed": false,
+  "rules_changed": true,
   "github_saved": false,
   "product_changes": false,
-  "notes": "User explicitly requested this content and Naver setup/publishing; no unpublished HomeAI feature claims. No Instagram publishing of this new carousel requested or performed. No credentials stored."
+  "notes": "Instagram and blog actually published and verified separately; dedicated channel assets; product code unchanged.",
+  "instagram": {
+    "published": true,
+    "url": "https://www.instagram.com/p/DgWfWcPElw1/",
+    "imageCount": 6,
+    "aiLabel": true,
+    "verifiedAt": "2026-11-30T12:57:54.8094225+09:00"
+  }
 }
