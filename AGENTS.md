@@ -1,5 +1,7 @@
 # FeelGood / NUVIA MASTER DEVELOPMENT RULES
 
+2026-11-30 사용자 확정 SNS·블로그 운영, 채널별 형식·서체·이미지 표기·키워드 분석·일일 게시 규칙: [SNS 콘텐츠 운영 규칙](docs/marketing/SOCIAL_CONTENT_RULES.md)을 따른다.
+
 이 파일은 저장소 전체에 적용되는 최상위 개발 규칙이다. 프로그램별로 더 구체적이고 검증된 규칙이 있으면 해당 범위에서는 구체 규칙을 우선한다. 우선순위는 `MASTER → PROGRAM → FEATURE → CURRENT TASK`이며, 현재 요청을 이유로 범위 밖 프로그램 전체를 일괄 리팩터링하지 않는다.
 
 ## 모든 작업의 기본 원칙
