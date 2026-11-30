@@ -1,4 +1,4 @@
-param([string]$Root=$PSScriptRoot)
+param([string]$Root=$PSScriptRoot,[switch]$DefinitionsOnly)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Drawing
 $copy=Get-Content (Join-Path $Root 'CLAUDE_COPY.json') -Raw|ConvertFrom-Json
@@ -24,6 +24,7 @@ function Photo($file,$w,$h){
  $im=[Drawing.Image]::FromFile($file);$scale=[Math]::Max($w/$im.Width,$h/$im.Height)
  $script:g.DrawImage($im,[Drawing.RectangleF]::new(-($im.Width*$scale-$w)/2,-($im.Height*$scale-$h)/2,$im.Width*$scale,$im.Height*$scale));$im.Dispose()
 }
+if($DefinitionsOnly){return}
 foreach($theme in @('early-talent-ai','ai-cover-letter')){
  $parent=$theme -eq 'early-talent-ai';$accent=if($parent){'#2F6E5F'}else{'#2F5BD3'};$light=if($parent){'#FFF4E6'}else{'#F3F6FB'};$ink='#16213E'
  $types=if($parent){@('photo-question','qa','checklist','compare','journal','process')}else{@('photo-question','compare','checklist','journal','process','photo-question')}
