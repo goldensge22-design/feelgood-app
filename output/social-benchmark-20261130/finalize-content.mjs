@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 const base = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1'));
+if(fs.existsSync(path.resolve(base,'../social-writing-rules-20261130/APPLICATION_AUDIT.json')))throw Error('These manuscripts have newer writing-rule edits. Use current content/ files; do not regenerate them from the historical baseline.');
 let src = fs.readFileSync(path.join(base,'CLAUDE_PLAN_RESPONSE.md'),'utf8');
 const replacements = [
  ['초등 시기의 강점은 대답보다 행동에서 먼저 보이니까요.','초등 시기에는 아이의 놀이와 행동에서도 관심과 강점의 단서를 살펴볼 수 있어요.'],
