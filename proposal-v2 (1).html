@@ -157,6 +157,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;height:62px;
 .proposal-walkthrough video{
   display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#102b51;
 }
+.dcas-guide-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.5vw,24px);}
+.dcas-guide-videos article{min-width:0;}
+.dcas-guide-videos h3{margin:0 0 10px;font-size:clamp(1rem,2.2vw,1.25rem);}
+@media(max-width:760px){.dcas-guide-videos{grid-template-columns:1fr;}}
 .walkthrough-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px;}
 .walkthrough-actions a{white-space:normal;overflow-wrap:anywhere;text-align:center;min-width:0;}
 .walkthrough-captures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;}
@@ -1618,6 +1622,37 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <figure><a target="_blank" rel="noopener noreferrer"><img alt="NUVIA PLANNER" loading="lazy" decoding="async"></a><figcaption>NUVIA PLANNER</figcaption></figure>
     </div>
   </section>
+  <div id="dcasResultGuides"></div>
+  <template id="dcasResultGuideKoTemplate">
+    <section class="proposal-walkthrough" lang="ko" aria-labelledby="dcasResultGuideTitle">
+      <h2 id="dcasResultGuideTitle">D-CAS 결과지 안내</h2>
+      <div class="dcas-guide-videos">
+        <article>
+          <h3 id="dcasYouthGuideTitle">중·고등학생용</h3>
+          <video controls playsinline preload="none" aria-labelledby="dcasYouthGuideTitle" src="proposal/videos/dcas-result-guide-youth-ko.mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="proposal/videos/dcas-result-guide-youth-ko.mp4">중·고등학생용 영상 열기</a></video>
+        </article>
+        <article>
+          <h3 id="dcasAdultGuideTitle">대학생·성인용</h3>
+          <video controls playsinline preload="none" aria-labelledby="dcasAdultGuideTitle" src="proposal/videos/dcas-result-guide-adult-ko.mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="proposal/videos/dcas-result-guide-adult-ko.mp4">대학생·성인용 영상 열기</a></video>
+        </article>
+      </div>
+    </section>
+  </template>
+  <template id="dcasResultGuideEnTemplate">
+    <section class="proposal-walkthrough" lang="en" aria-labelledby="dcasResultGuideTitle" hidden>
+      <h2 id="dcasResultGuideTitle">D-CAS Report Guides</h2>
+      <div class="dcas-guide-videos">
+        <article hidden>
+          <h3 id="dcasYouthGuideTitle">Middle and High School Students</h3>
+          <video controls playsinline preload="metadata" aria-labelledby="dcasYouthGuideTitle" data-guide-src="proposal/videos/dcas-result-guide-youth-en.mp4">Your browser does not support video playback.</video>
+        </article>
+        <article hidden>
+          <h3 id="dcasAdultGuideTitle">University Students and Adults</h3>
+          <video controls playsinline preload="metadata" aria-labelledby="dcasAdultGuideTitle" data-guide-src="proposal/videos/dcas-result-guide-adult-en.mp4">Your browser does not support video playback.</video>
+        </article>
+      </div>
+    </section>
+  </template>
   <section class="university-proposal-panel" id="universityProposalPanel" hidden aria-labelledby="universityProposalTitle">
     <div class="univ-proposal-head">
       <span class="univ-proposal-kicker" data-i18n="nv_cl_flow_tag">CAREER EVIDENCE FLOW</span>
@@ -3071,6 +3106,36 @@ function updateProposalWalkthrough(lang) {
   document.getElementById('walkthroughReport').href = report.href;
 }
 
+const dcasResultGuides = document.getElementById('dcasResultGuides');
+const dcasResultGuideTemplates = {
+  ko: document.getElementById('dcasResultGuideKoTemplate'),
+  en: document.getElementById('dcasResultGuideEnTemplate')
+};
+function updateDcasResultGuides(lang) {
+  const guideLanguage = lang === 'ko' ? 'ko' : 'en';
+  if (dcasResultGuides.firstElementChild?.lang === guideLanguage) return;
+  dcasResultGuides.querySelectorAll('video').forEach(video => video.pause());
+  dcasResultGuides.replaceChildren();
+  if (guideLanguage === 'en' && !document.getElementById('sec-school').classList.contains('active')) return;
+  dcasResultGuides.append(dcasResultGuideTemplates[guideLanguage].content.cloneNode(true));
+  if (guideLanguage === 'ko') return;
+  const section = dcasResultGuides.firstElementChild;
+  section.querySelectorAll('video').forEach(video => {
+    video.addEventListener('loadedmetadata', () => {
+      video.closest('article').hidden = false;
+      section.hidden = false;
+    }, {once:true});
+    video.src = video.dataset.guideSrc;
+  });
+}
+
+document.getElementById('sec-school').addEventListener('play', function (event) {
+  if (!event.target.matches('#proposalWalkthroughVideo, #dcasResultGuides video')) return;
+  this.querySelectorAll('#proposalWalkthroughVideo, #dcasResultGuides video').forEach(video => {
+    if (video !== event.target) video.pause();
+  });
+}, true);
+
 function availableLangs() {
   return I18N_CONFIG.languages.map(language => language.code).filter(code => window.LANG && window.LANG[code]);
 }
@@ -3168,6 +3233,7 @@ function setLang(lang) {
   if (sel) sel.value = lang;
   applyKoOnly(lang);
   updateProposalWalkthrough(lang);
+  updateDcasResultGuides(lang);
   updateHeroPromoVideo(lang);
   updateVideos(lang);
   updateReportLinks(lang);
@@ -3341,11 +3407,14 @@ function show(id, options) {
   options = options || {};
   if (SECTIONS.indexOf(id) < 0) id = 'home';
   if (id !== 'home') document.getElementById('heroPromoVideo').pause();
-  if (id !== 'school') document.getElementById('proposalWalkthroughVideo').pause();
+  if (id !== 'school') {
+    document.querySelectorAll('#proposalWalkthroughVideo, #dcasResultGuides video').forEach(video => video.pause());
+  }
   SECTIONS.forEach(s => {
     const sec = document.getElementById('sec-' + s);
     if (sec) sec.classList.toggle('active', s === id);
   });
+  if (id === 'school') updateDcasResultGuides(currentLang);
   document.querySelectorAll('#ntabs li').forEach(li => {
     const selected = li.dataset.s === id;
     li.classList.toggle('active', selected);
