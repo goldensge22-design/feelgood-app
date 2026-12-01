@@ -1,0 +1,960 @@
+{
+  "checkoutHead": "fc97bb2d3c048b8eb23090e559c0a0fd63285fd9",
+  "verifiedFiles": [
+    {
+      "path": "output/um-gecc-meeting-20261203/CLAUDE_FINAL_COPY_CHECK.md",
+      "sha256": "a1e946bb98364ec21dfa329aa0adea290ea086c21c673e384eecbd20886659f1",
+      "gitBlob": "161671ca12e5908a52aa42095e757873554ea605"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/CLAUDE_FINAL_REVIEW.md",
+      "sha256": "274f8c0e36290bb9ab65f8bafda6de3ebc1ddf124baf302a76821dfd84229a1b",
+      "gitBlob": "901b2e4867e690974d3cdc9d29d791c1012f5b6e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/CLAUDE_PLANNING_REQUEST.md",
+      "sha256": "c7478a07eb20191f0749ebf5c2f8711b260ce8f357af97ca65eb1df6bffaa164",
+      "gitBlob": "1504019f9cb26dd2e4beab6025a94cdeb34ac9f6"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/CLAUDE_RECHECK.md",
+      "sha256": "9a5779f2278e07c45137a3af6d1ee8e46cd6ebb1b37eef1686367659eaf6c37c",
+      "gitBlob": "61ac80f7600a75ab855ff967b7df17ccb3003f44"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/CLAUDE_REVIEW_HISTORY.md",
+      "sha256": "cdbbd9320c483b7da605ef4d82b93b42377f573966a31e4020b49122adf7d600",
+      "gitBlob": "dde366342f83e47a2ba28b47b125b3dee2bb7c84"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/CLAUDE_REVIEW_REQUEST.md",
+      "sha256": "4b6b062828dd2ddc52746db9301e4868e82d5a1beaec45cfff198b24c5d7e613",
+      "gitBlob": "ed6b997d8ee9e8a7133207aa645125326d4469f2"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/HANDOFF.md",
+      "sha256": "a49eba7d3b8a188ad777e002bed22f35dc9307f24c1405eef81ede33892516b6",
+      "gitBlob": "2b59bedf23d64431738c3365e81c85cccc142b7f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/SOURCE_EVIDENCE.md",
+      "sha256": "06c3b39454babc4c74689e03e3b2264e5f16c33fc92e6b4646f7190b21e8e4c5",
+      "gitBlob": "85413bdaa0027b7fc670019f6351e27154e4e27e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/STATUS.md",
+      "sha256": "4c2d897d6cd20efe799ba01ccd6c1aa1c2ac1daa1ad44801075319368461c47e",
+      "gitBlob": "b8e035ed23c20abb30a096c7a07063f1f0ba6fcb"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/UM_GECC_예상질문_한영답변.docx",
+      "sha256": "3fb4a07e5fd300ac13f16386a4531f8572b45602c82081cdb36224e9c70298e8",
+      "gitBlob": "8eade94b2acc7f03799493c4b0e93768630ef1b0"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/UM_GECC_한영_발표대본.docx",
+      "sha256": "95953ac91282fcf9bbf3f471812ed749e0b53db31939f8edd7ea653b39e6847e",
+      "gitBlob": "b022a779364de8648ae348d51d14a857e21a5807"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/apply-review-fixes.py",
+      "sha256": "2a6a57b99a20dc143518d48ba5fb1dce06647ecd3399b616c0110447332a6e1e",
+      "gitBlob": "32185808a64dff4ad2bc09d0acad7132dc46fd6e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/SCREENSHOT_PROVENANCE.json",
+      "sha256": "b610ed64d84253bf4b434a105e9b02c0e118389ffd9fb162ba86e99dd5143caf",
+      "gitBlob": "1d889de835c8b8cfb54c98520ddf2fea97a9b6ff"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/adult-video-contact.jpg",
+      "sha256": "7eb2856eb9322d1b421edc88d6d49a754099ef8d3a58eda0fb169dc27d90ef5f",
+      "gitBlob": "5c394197d18ff5809af614ba2073a2f0e4978ade"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/keyword-check.jpg",
+      "sha256": "98869a736f52b16e7c377cdbfa4e6d0599968efa4417e4b9947da4e095ec12a4",
+      "gitBlob": "b9188cc0cf3e86763584ada9e526ec77f161c617"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-evidence-en.jpg",
+      "sha256": "4d441db7509673cc5f725c9ead3cc82a72db9da55e82d697ce2398aebc8d5be9",
+      "gitBlob": "e65cef407396428829b71da98d67fa052f320467"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-evidence-ko.jpg",
+      "sha256": "2cbaacc1224d4b471726cac61810306918ca5c68988ea1796d672e5d805bde1b",
+      "gitBlob": "bc411cb027818a73fff37f63238860b602b8a3b4"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-keywords-en.jpg",
+      "sha256": "79ed0495fde8a04c3f2c3cdff39e9f60bd61e3410ceaa63f42c2b76d4bab60e0",
+      "gitBlob": "0d7f54d2bd52b667d81553ddc89fe2f84ca69820"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-keywords-ko.jpg",
+      "sha256": "942772de9fd80f9c98ab99185c855379db51bc58490d29d7271beef58b6ed440",
+      "gitBlob": "15fe9ca636edc0b9a5760287a28d762ac9dc4f3b"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-match-en.jpg",
+      "sha256": "b0f9460cda4caf93707cdf34875d951e56205cf67451a74b3f29dbc716961221",
+      "gitBlob": "6e791e433aaf70c094179f2560380293c7c0e583"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-match-ko.jpg",
+      "sha256": "2a19f0ecb4a909ee9fda2273432b65c640bcca526ce4a23e2bc2bddb779ed46f",
+      "gitBlob": "e4801f22b49288248ce0461f2cfc390a03c0c4b9"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-overview-en.jpg",
+      "sha256": "da45dd196e94551d3abaffe0e60c99763e769b12d475e9434d8ae6c9454a506d",
+      "gitBlob": "ad3f513dc2264e9a48925c0735e94dc408aee432"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-overview-ko.jpg",
+      "sha256": "7486f1b001d615cf187bb7eca8f0a4e37f68d6619bd3de6ea5df3b05f2103919",
+      "gitBlob": "e8fa8378cd4b2b39eb8c587e99c5e5ba3b98e457"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/university-video-contact.jpg",
+      "sha256": "c6805002990e8d6b1808711713c184f20cbd5206f9785db141dac5e1f0836e46",
+      "gitBlob": "6e7c541d862746cbd449db386186215bf1a550e9"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/walkthrough-adult-lab-en.png",
+      "sha256": "063a80d3fd7cb6de03ce9b5c568275922b644e552142362fc73fcfe5f00b355b",
+      "gitBlob": "3a5bb936613daacaa428f0c756d8fc9a687a25e1"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/walkthrough-adult-lab.png",
+      "sha256": "593aa5e45d915f74fbbe636575600f14ec18751da3e7165a962548f214418328",
+      "gitBlob": "e727076411287dd856a02034130e0ca47798e650"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/walkthrough-adult-planner-en.png",
+      "sha256": "11c24d4a461cba76ed262a83af094b4a347e1e1873eb61d59b725e743efcfd17",
+      "gitBlob": "34f1a72fbe6e19324524efb5167eec7e136f3f02"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/walkthrough-adult-report-en.png",
+      "sha256": "274cb04cf1adb09ef894e90a5356a3268dfa3839ded3c1afb4400f417504f7eb",
+      "gitBlob": "19b5dee19799d1e51c66eb046c4cc9d673be4fca"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/assets/walkthrough-adult-report-ko.png",
+      "sha256": "10669f46fbb53eaecad6242baf4c945e1cbbdd9703bec238e85c20af8d702b58",
+      "gitBlob": "28ab29a890844dbcf40494120447734938dd7239"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/build-documents.py",
+      "sha256": "31bdb63a9352f50f875d75e3a2985f8316e84e300d145a73113fe1ffe923a71e",
+      "gitBlob": "5568640be90c1fb6bfc74a401f5c8aa4a9ed6bf8"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/build-slides.mjs",
+      "sha256": "46f369c7432e2d4346a275fa12ec33beb561868f56f8102aa57484d1177984e4",
+      "gitBlob": "2cf4b35899d7552c50de75132c4efc08aba66c33"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/build-story.py",
+      "sha256": "84614649725a4c550a3a7c692c6213e3d4fe152b472c610d56217373d6b6bbf1",
+      "gitBlob": "59a18b1f4c660342a1f9e5194dfc5609911d3218"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-copy-inventory/RULE_INDEX.md",
+      "sha256": "c3230a093b34c01953c9700d4da93d589829559225124ecc12d524ef0289df6b",
+      "gitBlob": "2630cd548b072bddba89cf38241045a98de70190"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-copy-inventory/rules-manifest.json",
+      "sha256": "3621cf9f9e1c088f13e81180bf938c628f57fbb4e6bb2258e001c23d18d83a73",
+      "gitBlob": "d926dd8221cbb2557d09cb50c7b336b4607cca18"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-copy-sync.json",
+      "sha256": "347da84de70c1e6e7ebfc581efb632d3e57a73158b6a6cf446ee83180c26bed5",
+      "gitBlob": "5c93917d1352b25fa2b9de51273d8a7a08d08f22"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-copy/20261202-084627-024-922fd0e9.receipt.json",
+      "sha256": "d163a8775ebb048654bb3156785f910a32d16415f9a02a112c1a22a28a7c82fc",
+      "gitBlob": "8facf66d270bbaafbfbe3c103d8e7c55f13f0a62"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-copy/20261202-084627-024-922fd0e9.response.json",
+      "sha256": "9394fc4a0bd9473f43e3f06533bd6feecfdbbbe4fb39222fbcd862cb2ed00227",
+      "gitBlob": "0aa5376dab3352d5df921595ac2e4e3e12f8d29e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-copy/20261202-084627-024-922fd0e9.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-inventory/RULE_INDEX.md",
+      "sha256": "7a2c6f4c45b4099c63d900aac2d28c579d5d37dd33bdd9a07c68fb902bf9a7b6",
+      "gitBlob": "111ff9f03e4ef5f830c6e29f0bf49e5ba4183136"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-inventory/rules-manifest.json",
+      "sha256": "1f00215b1b5dfc4862c6a8de18ea28b2fbb39515bd84d086d1aaab27b255d8f2",
+      "gitBlob": "ea5c2d634f263449ec752ce393dfdcee2b497032"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-review/20261202-083748-297-2a6ece79.receipt.json",
+      "sha256": "dc9e4d3c1bf9b100195ddc95a58de8b44e8cdee6efea315ef2559af9d09fc028",
+      "gitBlob": "5c3ce4d6c5ca01a741ca787fdc9ea07db260dab4"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-review/20261202-083748-297-2a6ece79.response.json",
+      "sha256": "47b4e3ccef03b21f152b01d3f0097a98f0d8688cce47bd6a4d83548ddca7e028",
+      "gitBlob": "616142740a5d33fad9058500988bc4405fcd602a"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-review/20261202-083748-297-2a6ece79.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-final-sync.json",
+      "sha256": "d8f0a49e905ca6465ee15187e239cb3b46312134afce4fccca54865e06c0d213",
+      "gitBlob": "a9f0c0cfd741559f6748ea14583a1b3ad7389c90"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-inventory/RULE_INDEX.md",
+      "sha256": "f3d1e2cea124326ff7c010d0e809b3b24c089fc961b30d36acd349d6eb6c2942",
+      "gitBlob": "a9d64954fb3babcd0249620babdcde147372a4f4"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-inventory/rules-manifest.json",
+      "sha256": "9e15ed768a54543c3297960adf795fa1433eb958029ecece399ec2ee20c14a27",
+      "gitBlob": "28617821df9891f0283e5dffb1d6c88c63610189"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-planning-inventory/RULE_INDEX.md",
+      "sha256": "c7310a932a88c1ccfde3545d25551b2b250fb488248e68282f75ae7afd87cce1",
+      "gitBlob": "eb6dfe682ebc1501bf28aa02a7f0f8a342c0628a"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-planning-inventory/rules-manifest.json",
+      "sha256": "5dc0eb1f53f4758bf4e44a609a07e2ab9edd30565c69e9deb95eced5eea4ae0a",
+      "gitBlob": "067a8b69cc10390b8c471315d9daef2a10164ee1"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-planning-sync.json",
+      "sha256": "b9ce29ec15cbc0f3113bfb681e1a98f2006a045a8cabdb2b4e1b6c62a3f07921",
+      "gitBlob": "2d6c8024730ef3e35d7ba625d3ca8be4aaeb7392"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-planning/20261202-082956-622-15b429af.receipt.json",
+      "sha256": "1027b8c4bfa3dbdda2443d09527538cdf0578fd110b492dd5ca426eb4013b270",
+      "gitBlob": "33f3aaa47fc602aefc2398333cbc8ceef21d2a18"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-planning/20261202-082956-622-15b429af.response.json",
+      "sha256": "f7d1f8b56d428317c01fa87ca10027bc99e73cc9b585b7e89595d1ee3b142b6f",
+      "gitBlob": "41dc64cbc0333c5bb51abf6d55378d7a634084da"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-planning/20261202-082956-622-15b429af.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-recheck-inventory/RULE_INDEX.md",
+      "sha256": "1fd44d1669ff74faed7f726251a0c5e87ac1430145598b62ceee388927c48694",
+      "gitBlob": "0780b778805dff519ce6c5c0070db51ad92be643"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-recheck-inventory/rules-manifest.json",
+      "sha256": "4ac1e3f1450e3efa8d8d2045dda2ac3efcdd73b6f56a938dfe59bd381a5070c8",
+      "gitBlob": "6449e7dcb77225448cceedc14d5bcef86868fe27"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-recheck-sync.json",
+      "sha256": "1f92e1f6b8f1f22b51246a4560af66042a9742e3737b71b13d54cf0d2f297b7b",
+      "gitBlob": "1a73520a7d16d2a989f845fa062581a1bc812386"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-recheck/20261202-084158-594-df91e88e.receipt.json",
+      "sha256": "23058da728795baf5e44f8b99c4c1c5bbb9ce569f32f52656b4693b2fafdef37",
+      "gitBlob": "57e6a0b8efaa55692c997342a5e76f2e5d94377c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-recheck/20261202-084158-594-df91e88e.response.json",
+      "sha256": "3677b50aac6a8fa805ad56e5c983ebc219da2a80defa84163ab3bda76e666a69",
+      "gitBlob": "3d0c59ce18661484c0df1bc90eaeeee7fb7b58c4"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-recheck/20261202-084158-594-df91e88e.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-review-retry/20261202-082748-594-a7033eb7.receipt.json",
+      "sha256": "de0346d6e6d36b560d20b423c8a7a4b13ba945f44c6999ce355496800a02644e",
+      "gitBlob": "4cb58235d89b2fb7e624dcf99637788b47256428"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-review-retry/20261202-082748-594-a7033eb7.response.json",
+      "sha256": "7b96d4c38f4ca235a402f2875814e5138abaf5332033b724cbccd2261ab9b179",
+      "gitBlob": "1dc816b730f421cb1e23ea2d5ad79f4984f8b19d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-review-retry/20261202-082748-594-a7033eb7.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-review/20261202-082208-881-f8d5d34c.receipt.json",
+      "sha256": "f8986b35eb6539173bb3f6d56f9214afbe841b3c549d37d79825f5027938a186",
+      "gitBlob": "dbb78c1aac83d18a8d28fe0f8517f892804a18ab"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-review/20261202-082208-881-f8d5d34c.response.json",
+      "sha256": "3bf6a2c9fccdccc8e0388d50e09692cab0c655f74eec058d6aebd4ad8965bfb1",
+      "gitBlob": "358d9cc801be7959ef2c0577bd037286621d38f2"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-review/20261202-082208-881-f8d5d34c.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/claude-sync.json",
+      "sha256": "7bb6fd8067a856200acb65a6853266f57f25475c705a3f7ec1b8e27f5d094cb0",
+      "gitBlob": "df97316b4b8cda7fbd9bb3a86308d55141b1d9ab"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/content.json",
+      "sha256": "9d961222af0cde0d100765b032e8a6cff536a47c92d21d290dfb811f17d68eeb",
+      "gitBlob": "94eda3719e04c56720495fedccc29342bfd39285"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/final-copy-check.py",
+      "sha256": "eae8b62ce0d81d9cad9def9244dff11efc5cf12d7bf6fe19bdb7f9a91ba0d13b",
+      "gitBlob": "002aaf98c4d6328a118b6df909265a4213f0c4cf"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/preserve-task.ps1",
+      "sha256": "5d88342cc59b49b9858640fcf2988f8b8961e8279d38a5398f9f97a2b2ada371",
+      "gitBlob": "53e117ccc3a910f47fe3479758bec8efd234e1fc"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/debug-title.png",
+      "sha256": "8238a567883729ffb349d613f85a175cc32b0301cb22190457bf2e5cdfc3f682",
+      "gitBlob": "a8687979624007c6d630ca6c22553ea830844f06"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/debug-word.png",
+      "sha256": "79cfa51f8effb12458fddb094aa24e3ac5315112ac308f069c8a33d38ec68255",
+      "gitBlob": "60214e97e15eb4b52f1976b2287170264f386c3c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en-overview-01.jpg",
+      "sha256": "12af9855105277cdcc09abf75958465ff0f2c63b7a422f17756d3a3712dbed9f",
+      "gitBlob": "da550162a7d5c616818bc790a2be4163cbcb2ea2"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en-overview-05.jpg",
+      "sha256": "5a2a0d44c5915253d2c2bf00cc10f3671e3bdd4be1ae87c8ad4bac7b06cf2a29",
+      "gitBlob": "9170dd73ce397dc2727ffe6ac66a8091e611135e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en-overview-09.jpg",
+      "sha256": "af2a22e84da222bc7b1fa1883dbb1050bd4a91407850ee69cd680a04f51eaae5",
+      "gitBlob": "24aa05024766c028a29f1a79ad3ea56258545b7a"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en-overview-13.jpg",
+      "sha256": "ac03c13766f7e39324bbe8b204f17f61e6ee7c9d133ff33d15e913de49998114",
+      "gitBlob": "cd0f63b3d82f01950692bc9abfbc9b63c21f9f9b"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-1.layout.json",
+      "sha256": "1d716ef85367721885aa532811b9fc16e94e2c29a3f2d9172b06c8b8466f1e90",
+      "gitBlob": "fd938ebc5c88a7f2c5aaf9bf857e7fe83e1186f5"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-1.png",
+      "sha256": "0fb5d5f2ba5d2fec741ddef3c92c790b3eef9b9584eb6505d0068bc7811c0589",
+      "gitBlob": "1aaff20b8d1580dff704fb4de32968ea35259d26"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-10.layout.json",
+      "sha256": "40c2df6e25693d18d5d30dfa92fb67ec68746d1c1b99b96394a7bdd99586567f",
+      "gitBlob": "ef8a249b354aefb242392a49f790419478f1d4a0"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-10.png",
+      "sha256": "b89addf9869d5f0c278d5eee7b99196fe4418ec16f0ec3ee5c37ab0dbc8cbe23",
+      "gitBlob": "877a0ecf65709b98f7a11d37fc809a55cab84da7"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-11.layout.json",
+      "sha256": "b1be61f3c1dd9f9cfed8a61cf8352b2de4ca7106986849b653a42098995ad155",
+      "gitBlob": "b28a40271097d5664bb0b50df0b826c40228fd45"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-11.png",
+      "sha256": "9382ad45187aceb50e23428bf6901289b448e9d1ae1b96f0283b849db9fcea68",
+      "gitBlob": "4a41641818105404abac06504b8491b17b482c19"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-12.layout.json",
+      "sha256": "fe4f5e6c3bc86a5720953d11a81631b9be305d27ffd8cb9b5943c18d3f3fc33c",
+      "gitBlob": "f057385752605b1137e9f83e0ea676e3d564f36d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-12.png",
+      "sha256": "8c2bf60315dcd60e13b3436052628e1099de04808a943e4689bd972b33c14457",
+      "gitBlob": "797cf0cde7a36c4d1fc5613e9e20acdfbb652203"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-13.layout.json",
+      "sha256": "089ce83e5e50c76dbbd0a4ef8ef8719898efb3966569cf82577e0d01f57ebf80",
+      "gitBlob": "b28591c019826b4f7fc8b1858febbed941c251b8"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-13.png",
+      "sha256": "411e6230b7ebe380e3b4d9a4fd3a28c5b8022649f0c8032e63976afaef272e13",
+      "gitBlob": "4ae065a1e4b256a4d009ffb6f6e51d1b17eb8583"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-14.layout.json",
+      "sha256": "a0b8e83c19d24b492d9b82937728e8dd106b9dc86eb6f3730d29e328dc315a2b",
+      "gitBlob": "1c484e740b1be403e068785f06a046c30546682c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-14.png",
+      "sha256": "04f4c3d6394c620e68c7f4a17df0724c9bf2f4ddb743b4a5bd53454997a3b9a5",
+      "gitBlob": "98f931a4eb8035169fa821ae76c1551cc0bf082b"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-2.layout.json",
+      "sha256": "181f0ea42da22a119abde2b15b1d28eb4b369f261f4d245d18c4c4777f247797",
+      "gitBlob": "1107e80cedb5ff838c8591e5a8e475ab55c33cf8"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-2.png",
+      "sha256": "d7635cbf940b1b05995d198db6ad5f4390b63809e14c9a6b037ce64e0ed2f6fa",
+      "gitBlob": "47647563da2f0c9e94609e4b7909b0f8ad0d7055"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-3.layout.json",
+      "sha256": "8ac2efd422baa21fe7ee7bd41db46db0a2953057e84be2cb024b3739c2643ab8",
+      "gitBlob": "9662ec057e8a2110f7eb5dcf6531804fe0126ed3"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-3.png",
+      "sha256": "dff185e5e51876c3ebd2bd9f6984be5d310d1727a24b46d95515abc40163d1bf",
+      "gitBlob": "f90459b136aac028155ee70d0f81a1ca532e1d8e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-4.layout.json",
+      "sha256": "d2ad9d6e561f22e38ac051c4287c11f14fd68e8ff3f1bf94fa0ff0047ccc2600",
+      "gitBlob": "f81c78b6d4f35f159cca8a6124c273ba3df18e36"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-4.png",
+      "sha256": "f6c4ea3da4dccc7b8bc7a4b9fdd2b1f4efa169e9d8223e77c68b05cd40180628",
+      "gitBlob": "4293913ed14f4008866a1aca9043750a2961d412"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-5.layout.json",
+      "sha256": "f1a951436e4287ed804ab6bd4b825473a20ce678d7d6a644ea06e2e00446623d",
+      "gitBlob": "8e66c57169bbfa59c94f1c8c4e1789d1ccc094d6"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-5.png",
+      "sha256": "7d2d6a814be26484d3f1100748fc2385edb70c2399503b65bb2b361499e936d8",
+      "gitBlob": "fb8b3e2c6b8b7427a42751efd8b54f4ef64c4c9f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-6.layout.json",
+      "sha256": "fbdeaf97e0bf824163c3fd8db28ef9bd9c7a4feed6cfdb86cafc689202cc9a58",
+      "gitBlob": "591a66ecbae6981cf63b21acc74aebd47cf6ec84"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-6.png",
+      "sha256": "a9b35a132efae7ff2470b3f44d921f9b36e678788a48b3fc87d848284fac715e",
+      "gitBlob": "32a63e96eb8517728666a8b165061d573c744251"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-7.layout.json",
+      "sha256": "98fa8d402fde0e26a56d3a18c4cdf0ec27019c410570f8626655fa7dc3659587",
+      "gitBlob": "4547d461642829e9d64c61fc132ab5c2d88af1d4"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-7.png",
+      "sha256": "f9d7b47a4b556af6bdc603c9f44bfe26cec817eda4371e066da77d57cce449d5",
+      "gitBlob": "5d9963c2c502248704f164f03ae5d1fd387505fa"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-8.layout.json",
+      "sha256": "2042a2aa96ddc9f338c19b9193e36f35f516b5913a5172b62e97eb6c55594b6c",
+      "gitBlob": "58d1168626736079b5db32a6cc1f1a192e12cfaa"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-8.png",
+      "sha256": "4a4d9278ba71dfd310ef6888ec4f4ba5b2b40d89ebfbca219fea339d98891e66",
+      "gitBlob": "0124084568e1ea8c06587d888f17b9bdbbb7143d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-9.layout.json",
+      "sha256": "5cdd66d579b05760344fead79c85b0d11c590e31e9aec1673932599117539a5a",
+      "gitBlob": "790adb7e8f7a97d00e711d716e1915393aefb08c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/en/slide-9.png",
+      "sha256": "35036a41b6c72ef10d5a815b0527ad5adcb1e2701406348401a8481c37c7cc1f",
+      "gitBlob": "16d194c90341516b3f06b7dd03ecdfbd9bad8a30"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-01.png",
+      "sha256": "568409284eacba04852f4a8870c2b8caf2ea67c280ba0468956db3e4b890727f",
+      "gitBlob": "b01211128c26349d97ddc49d4cb6ec62c0ddf533"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-02.png",
+      "sha256": "e275cd5abd4008b6531fc8b10766452e900ed736a375160d4594ac2bbf77d1b4",
+      "gitBlob": "dfc5e1a0a1159fcbe0a2b4dba4ed03a934c3988a"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-03.png",
+      "sha256": "06ed82cc1504579d0195adf838fe4b9a75096512acae3d53be942400a535302a",
+      "gitBlob": "50bb68ea1fddd6a814ee4e22b5e8e2fbda9f261d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-04.png",
+      "sha256": "527185bafbee808af25bb9bc14138087999b1a980eb208ce6376c0af40c4649a",
+      "gitBlob": "61120f2f001c45d2222c24f5c9bd7da44786170c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-05.png",
+      "sha256": "070ddfa476326d7fa92ee1b49c6ec548ea269b621a61500de333d1aeb28bf27b",
+      "gitBlob": "8f67bb8fc5c24d00fee9ab23f255e28e7fd37cff"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-06.png",
+      "sha256": "0ce9002431045b284d76816d7fa2b47743b908a1ccc50105be91266f94250943",
+      "gitBlob": "6639a6294c38d68c223d56e9e691ceb94cc27380"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-07.png",
+      "sha256": "70ef9744e65948e569ecdcb850da4c3fcff2a5722c6a86e5bbdf11787c3e6da4",
+      "gitBlob": "cb7d083d083b4dcd014b6c4a4ba1716b73ee59d8"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-08.png",
+      "sha256": "d81787e387ae9f5ea4493610016bbc2b2cf7cfcb9649ea59c6598cd65c457a5e",
+      "gitBlob": "4b344bc1e17fd3dd167b0d0844eb176d907f7894"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-09.png",
+      "sha256": "2c34f45761f61b3d98f57584b5fe9c3f9ba16fda6ed142a3fe997951c3682aaf",
+      "gitBlob": "51e826ea1c1e942509edf5cc31c4601c9513f1f6"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-10.png",
+      "sha256": "2b801a3c0e329d7467603a0a8d1f5c8b4daa6c49691a2510fdd7970916da7f33",
+      "gitBlob": "d204e31a70c86f5c2499939eed49f51810204e02"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-11.png",
+      "sha256": "1418f356ca4576144d003d2cf5b81e35d9e56c211c124db4e865f427be5d33ee",
+      "gitBlob": "1322f2cc4f86a91305a78b3dde124fbaff2249ce"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-12.png",
+      "sha256": "99fb5df3e366c02fcfdda17e79f9e34ced7ec37085c2ef4287fa286e69976d38",
+      "gitBlob": "3e519f8136ea95dc311fbd993c66c9c3e8be6797"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-13.png",
+      "sha256": "999e0d94ea2e9fdfa8fab9090f459848097b65f357affb3c55f64cc2c25a89a4",
+      "gitBlob": "b9005916df045a84cadd8cda710c96eccca39f3c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/faq-pages.txt",
+      "sha256": "2e0d11caa2cd519861fcb9d9358312e356c7be25f4a938e376477544748b5e72",
+      "gitBlob": "20f7486d4389405b5eb3cba7ade95833087ef181"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko-overview-01.jpg",
+      "sha256": "2d3466ba24cb38c9a9eeb025de32e78bedcbf7fc2c97cd45a1e3759af1c0554c",
+      "gitBlob": "b4dcca4a032414faccd55873aba442bc50e0548d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko-overview-05.jpg",
+      "sha256": "3762f843db6f11ed4a408015b0a7a6a1071b01e9507a595b29b3969980c57a9c",
+      "gitBlob": "dbbbfc6b07bbf6edbdd46583f3bf9d7cf9e3b72f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko-overview-09.jpg",
+      "sha256": "83cf232092b10c7ee451682d241b1815804e1044926d6b5a7d8a9e56dc9aec08",
+      "gitBlob": "3a91f2b842e00a5e8df3a74339b37022d57070fe"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko-overview-13.jpg",
+      "sha256": "869e3f905f78c9a39a1432016763162895a2ef01404509c3ae47fa97ddb08d11",
+      "gitBlob": "f77f878a4a038b76de07157baecee36366d6b162"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-1.layout.json",
+      "sha256": "d1931e41f330f4603af6293051ccb2fc0fcad9f8da1e716143a193deef2df3e9",
+      "gitBlob": "12b031246678f509931d4b2e5e2103038a08f3d8"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-1.png",
+      "sha256": "38a2b23c483d7ad4a9ea6ef5eaf691d24fe4565cb3ca3621ea71d08c4ef38a38",
+      "gitBlob": "374112572c6a58a5353b3662c2c594be4a082bd4"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-10.layout.json",
+      "sha256": "20eeb4f7a8df419e5a871244bd6507d6346e162ecd08fe6274680fde137662e0",
+      "gitBlob": "d5ce98ddf436bc04eef54f55c79c58ce3e634d26"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-10.png",
+      "sha256": "9defa3d34e2861369ebe753d3aa548f412fcc66414132fcdc2709d6b0692e100",
+      "gitBlob": "36e64ef69808f14a9bde118de51c9411e77ce882"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-11.layout.json",
+      "sha256": "4f404c850ea4b6db8f231cc34cab8d8754324e4360443eadefae1d74afdcb76f",
+      "gitBlob": "fc9b5e0eb7043faa09fc575128e8560d138c2762"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-11.png",
+      "sha256": "3ff986ecc8858e6b85f33dbbf774520a60e11816ea5399e98cd3835e04414fca",
+      "gitBlob": "a93a5363fd0e83308e59b2c76e4ff21ce2ce9877"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-12.layout.json",
+      "sha256": "69b3a2a0fc6ee11ce2aed414930144d4f3cb1ab1ca08358d97bfc5df8a43bd3b",
+      "gitBlob": "280918f7ee34b94e1e7c0d11aa00d6e7cf2a9f6b"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-12.png",
+      "sha256": "64d0c79324e8e18395ece2509a95421d45092c980862f6b32026ec2f27b8f319",
+      "gitBlob": "9e8a23dd5834d8c0e6e0c4cff09a16aae856f0b9"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-13.layout.json",
+      "sha256": "77219c69f7e3a90a250399220cf1176490cfc680b2b1cb3b0497fe68b57b2279",
+      "gitBlob": "7d3650831779ac1e05568bcc527e3d91b02a0c41"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-13.png",
+      "sha256": "9ff2cb0fe6e91e1eaf4a8ebdcc42924eb8c2381424a3d74bc03d87e516c79d3e",
+      "gitBlob": "4f291c423e7868f225191d3812ce10b1e7f96a80"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-14.layout.json",
+      "sha256": "7a2c30f680fe23c2bd0f122e518f8eaecf8884390859cd7ce332c94903a451af",
+      "gitBlob": "f91c8d3fe4da0dabd1c1ed5eb4b29897138a0f03"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-14.png",
+      "sha256": "175c22c9cb61794c05474d0b5534324c049f95c0420babb56b9d8405b361cc60",
+      "gitBlob": "970e238c731fe23e8868d8f3d79cb5842befc946"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-2.layout.json",
+      "sha256": "7eef366c62efcaebd817e56bd24d7614d1dbdd352684ea6624b270a8ac13f002",
+      "gitBlob": "1f5fdc92f56c0dc7e2f29adbcc8d166532033505"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-2.png",
+      "sha256": "e280844d6669a764fb672c374046c646a4a2e958528e636fdcb7d1a7afb3129d",
+      "gitBlob": "317c9769c6e229ceae5cb9868e251d5207a768f3"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-3.layout.json",
+      "sha256": "1e3273ac43daf1d467a3e3a65a4ebdad26399b102e38a6307559d3b980fb3545",
+      "gitBlob": "0e6b674a98fc8969f11a02cb3401ba955fd1145f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-3.png",
+      "sha256": "facb12a505c192316552047986c86e985a8d211a1855b03efb7c3b42ed935fe1",
+      "gitBlob": "fee5eb0f90ef8eb429889ef39e947fee79f8693c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-4.layout.json",
+      "sha256": "ad8b2b39a0dc91e4b0774cd7c80ecee4d8173f34b5350781d41145a668eb3be9",
+      "gitBlob": "b2e9ea82be17fed6dc10c186b9b6246c749e7844"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-4.png",
+      "sha256": "327e63a3a4459aa1346eb1b2c0e3883cb9a55d7f8fafe2280582cd2ec50187eb",
+      "gitBlob": "2935353f3860fccb7639b4c6a09252b301edb69e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-5.layout.json",
+      "sha256": "38a7f554eb7419b53b2b26e28fc41d6f1a35c7cbc35cc7b1155a348312bc47be",
+      "gitBlob": "8af48411004a16137fea5d86a5ca09d02f1ccd5b"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-5.png",
+      "sha256": "f00fecf61b80ee0bdc2d119679f542f0bb7780f1f6e076dd95706160f6c03f27",
+      "gitBlob": "c1990bb6f8d3c14b138977d4a03f524b39865eef"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-6.layout.json",
+      "sha256": "a68060034ec9bf2a1b28bfff3fdab4de01f08bc5d8b61bb036bcc29551c2f3ad",
+      "gitBlob": "16c201d4e8fa7d792dc776a514fe05d89585edeb"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-6.png",
+      "sha256": "5a209012879bb18754b2aa5ef3ca833dc0e27db3b4de06b44b71169dc092b29c",
+      "gitBlob": "a12e30c1bf2dc4761eb51ab7d33e2cf95781dd92"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-7.layout.json",
+      "sha256": "ca7c9409af833fe979895a8f93ab3d6e08a59b7168f6aee179fc2c0b2d58e1c7",
+      "gitBlob": "bfafa0efcf9ec5080c8c5fe28d9967d2249b88cf"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-7.png",
+      "sha256": "74f24cceb593820d2ac54468b94b45a8ee9a71a42b03e94599d571091a66c9b0",
+      "gitBlob": "8180c3b1c1d5121db5ceb01ae27caa53fe669506"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-8.layout.json",
+      "sha256": "c41aed20f98bb339bfee3fa9943150e6f27c0bf87eba53f1022bf07eb1514c0d",
+      "gitBlob": "9be9d44430e1ec7d9cf2ce4d7575613d1ef11323"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-8.png",
+      "sha256": "fd4893c77d790858fa58091c2c4f599cfcebe2ae1b6a13c162ef362c354c5bb6",
+      "gitBlob": "790d37e4df65de298e1661b67eeccba4fc840737"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-9.layout.json",
+      "sha256": "4a3e676d744e425ad0e4b4d1d2bfdba08c45035fecee9c16fd8df5f8a142ea56",
+      "gitBlob": "cc42f83d53eefce1f6d9ddb116dacbb8a0cf7719"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/ko/slide-9.png",
+      "sha256": "0f0715a9cca25cbcf72a5d8a4e6615ec4119d4e14867dfe64c74ea54c6d8e419",
+      "gitBlob": "e93146982afa8a4256a411bf29dfb6fbc9673b46"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/render-report.json",
+      "sha256": "02f863c0e4684e1249f8a15524f77393eabfdc106183fe8943c3afb34b25d256",
+      "gitBlob": "acbe3175fa3dd50ba8440d36c271294b071bea9a"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-01.png",
+      "sha256": "fa0a8be08f013021a92c4204dd4b0507ca64d9b3755d352740e5888c3a2917c8",
+      "gitBlob": "8a83144ff2b1a576453d25c25047042a14f9657e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-02.png",
+      "sha256": "59e90c161364410b53a6a5fec4dab941d0d9efc5abf0fdcedb1cd85cef449540",
+      "gitBlob": "02e6662c28e4f762c452028dafe6ad8aa7055fe9"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-03.png",
+      "sha256": "f267273cf3160b7cc01dd0e597d174f76805bd68c5966898575ec58d0a011d8c",
+      "gitBlob": "499f9a4372129d2e8ccee6437f46674a3a1944cd"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-04.png",
+      "sha256": "967b7a9503ed00618b100d77ceb08fc8d410c2fed93e6d972fc3b4888d185559",
+      "gitBlob": "3928d8a6747feeff0b1496c0d85829f97403ab06"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-05.png",
+      "sha256": "6acbc9bf887ec4ce5018cf8711ad4462b80000f1ac11f1c6e3706db9d6d7c20b",
+      "gitBlob": "b16324b512306c9a46558e53b060ab9ec55a8cc3"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-06.png",
+      "sha256": "112aef60163c39c921ac27b70197417ce658c0fb61a3e1ea3a373e226f801ffe",
+      "gitBlob": "9495e7e39cb03971c9095b5a40d61b1b9e7b41c6"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-07.png",
+      "sha256": "059334d371a85048f26eb55b0a52ae295ed493ac6e6e3213f13a777b8a6f4126",
+      "gitBlob": "c8e2c81bd840328acb00af699918602074b3a1bd"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-08.png",
+      "sha256": "a32a21519992b8f2bde88582e268ceb3395d01f95267f56ee65290c5836c954b",
+      "gitBlob": "5975c8a1100240d92f8bb03a5f670535b8dcc5f3"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-09.png",
+      "sha256": "c47ea9fdb46ac5251abfb41c27c9698ec564699dfd98d4aa8e789de27ad606c1",
+      "gitBlob": "67aae2ad8f9ea43437e2a5c9b8cd6e6178f96bff"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-10.png",
+      "sha256": "d6f241bb945def7e0fcc65fc881bec421ee86f35324fbe329d116d9f0365fbeb",
+      "gitBlob": "628bcaad4df91d9891d2630da766906aae782783"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-11.png",
+      "sha256": "6e8ef38c0f25532cfeab13423a9fb7a1b6306b544e15b48301d0f95ce16e4e2a",
+      "gitBlob": "cbce686e6c8ae11e0d632317eca7efd4bc21518e"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-12.png",
+      "sha256": "02e8cb4d0c1890a538fabb9bc148e4fdc96aa0cc52a03181f926ac54dd30d6e3",
+      "gitBlob": "d72d7b091b33eadf2e6bbd9e6c427a5e0e3156d5"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-13.png",
+      "sha256": "c3b60fa98239611c5abe49570c18975ed595338c093e0334b7a84387356bc164",
+      "gitBlob": "6fefa95231bd67dcb61148890ca5e5c6c8cda7d0"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-14.png",
+      "sha256": "2d859aec284e151e5f561b03b6b519f06dac8a3a7545a7abb5be3d0f274852d0",
+      "gitBlob": "19a6c13e395356d7bf166349f99c2ea49e250751"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/qa-final/script-pages.txt",
+      "sha256": "9177d0c0db57f9fc4b04eeb79530086eb45fd3f4833ae7b5aafd0fa84601ba2e",
+      "gitBlob": "303c1d36f8d7f04476d7081e376384ac730abd18"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/render-checks.py",
+      "sha256": "8e6735ed85633e4ca39fb95713dc2af6c125b5953f665654bafbd4038a19ed8a",
+      "gitBlob": "be7132f4bd0dcf8ab19b347e4d62d4bd866d37a5"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/render-word.ps1",
+      "sha256": "571bf7367c043eb00a07af209dd72cbe997a33166d4da6026de6dd71f6bcca4c",
+      "gitBlob": "34568916230c7eaf3905dffd168f188702a9f2d9"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-1.png",
+      "sha256": "5939392bc7ec668cdb72bb10af35bbaccd2161d5387064a8aeed5d87e4f319be",
+      "gitBlob": "d1d8fe46b64c84ec21a3454f0fd882026decd84c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-10.png",
+      "sha256": "a2a20561175a02164e1f3b5c0ac560c2fea59ad5cea2f9f4b24926f4f2362a4b",
+      "gitBlob": "66de09918f185820bf29ac4c7f8fdd91aec4516f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-11.png",
+      "sha256": "da1114018eae78301cc1b927ac1194ab076c788b0679fca267b330011d880bd1",
+      "gitBlob": "6a0c4dd423cc0234e60209ab562ae10c5279fbdb"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-12.png",
+      "sha256": "0f3281117e8214243f2698623283b38f7f418e05c3ca9a109b3d1e05ae6ef01b",
+      "gitBlob": "547f60749b36ddd79c8e52c7ce55e504815d0239"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-13.png",
+      "sha256": "ce79b898b960114436dadef8655e4dfd414e6ed444cd2a0419e09b8da482adfa",
+      "gitBlob": "116c669ca14fae178e74e9649e2d820a698fee0d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-2.png",
+      "sha256": "71b4b9970f8ab9eb00a34c88a89d59b734370a98ab2ac30bd0eaf4eff09d428d",
+      "gitBlob": "fc6f151750bda8d48219adf6363bc9b86908520f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-3.png",
+      "sha256": "e22a4df4718f58fe8ffe8b0bd7bfe8e242325c857de4729c71a47b9fdac38f9f",
+      "gitBlob": "352be19feb39a68b6f0d7c0a77aa3580757f6be6"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-4.png",
+      "sha256": "178454b8bc93c47d0845c35f35c8ac7def07856b76104d4b63681444df20109f",
+      "gitBlob": "10e84de75c6d9cfe763b28cdc3bc488c0d1a0b8c"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-5.png",
+      "sha256": "7b40d45c3e3b2690c8dc282e011bc3b612f64a79db05a7de0e42735cbdcbd9c3",
+      "gitBlob": "b04951babb7c2f089303d7decdd46c352a45184d"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-6.png",
+      "sha256": "bc7ac2f220e581cc64f365a6230345f323fb3b9794e2bde00d2b57fae5be7165",
+      "gitBlob": "aa2d4bc4daa1e0119347887ebd2c3ce9d09184b8"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-7.png",
+      "sha256": "7cf1bd39546ce4a35b63b61051a00f7dfabcac62e46922d7f913e1cfb380b8a4",
+      "gitBlob": "b811279ab2d55d9ddf437621ba1807003e3fe797"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-8.png",
+      "sha256": "08d0ef2feeee7ccd86d2c7d9dd12631aeb45fb48011bc070dbad47ebabc8789d",
+      "gitBlob": "44edd4d6c5350b591252d6b57d227867bec236dd"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변-page-9.png",
+      "sha256": "d1b224335cfc2b65c5fc6c240001475f577440e56cd7681a43fe70ee83a8e736",
+      "gitBlob": "32685042ddab094475fa688b53e7190913141a75"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_예상질문_한영답변.pdf",
+      "sha256": "4f11579384f7304b328b84d9f989513857fb8a075d1012429740c5eae256a621",
+      "gitBlob": "fd49fc1b2b69a78757efeba7928e7c4bfbd6710f"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본-page-1.png",
+      "sha256": "729a32fb9e3f805b9498677d0a8cb89acb489ab9410eb573f05a213806e4dd8f",
+      "gitBlob": "4c208539f6813d1597148fb351a92f77d05146df"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본-page-2.png",
+      "sha256": "8815bf88f633dd9fc742a57bdedd102aaeec3aeadd3db61a6b08f114fabe7d5e",
+      "gitBlob": "85490dfe539b9430ea57a264435a22292449e197"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본-page-3.png",
+      "sha256": "467dc39c3f9a55464fdbac794adac8b013be1bbf9ba42f4086c1f78c9cdbe343",
+      "gitBlob": "e197cbe681896f73fbe4e5bfae6643db520702f9"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본-page-4.png",
+      "sha256": "58bc56eb9739f7a1a7d0024f751e930df0f80e87b7ee23fc4554596cf7ce53a7",
+      "gitBlob": "1d1d098d11d33311502aab08cd45b1d81e20ce13"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본-page-5.png",
+      "sha256": "c10983ad20746289ad8aff63319384058592815f185982a718a2d35137ba7cc1",
+      "gitBlob": "c82d9d80b079ca9bd564f3f2d10784c9d934af19"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본-page-6.png",
+      "sha256": "27ed8c223a43e7d40a84402096adc6d5bcf0a952030cd8cd4f75d26498be849a",
+      "gitBlob": "02397ad39d6fb55b274db6a0aa74b0b1ff7f5b63"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/rendered/UM_GECC_한영_발표대본.pdf",
+      "sha256": "db5ccc8749d8b491b6a32e1087addfa7896c24084845630ab8fec9f2a28ac1ab",
+      "gitBlob": "c84bfb976612eda4e3687546a58f30a89e5a7883"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/revise-visual-slides.mjs",
+      "sha256": "114bdd08accd81e6ee7c587367c6ab33700e80c00b1428bbdb027965d8d06269",
+      "gitBlob": "6ed6d6db935dcb17bcc6082c181b549f23869ce6"
+    },
+    {
+      "path": "output/um-gecc-meeting-20261203/visual-story.json",
+      "sha256": "67b6a116ac2e4ae76db5e9214b8e7604161c11ebe274c01b67b56b2a5c191cae",
+      "gitBlob": "a2de2ec4a1182f8d70842faddd6f36f1ec7da8cf"
+    }
+  ],
+  "deployment": false,
+  "branch": "codex/um-gecc-meeting-20261203",
+  "normalIndexUnchanged": true,
+  "scope": "output/um-gecc-meeting-20261203",
+  "checkoutBranch": "codex/enterprise-scoring-rules",
+  "remoteVerified": true,
+  "verifiedAt": "2026-12-02T08:50:16.0369598+09:00",
+  "repository": "https://github.com/goldensge22-design/feelgood-app",
+  "base": "b4b6776cde0c9dc3eb5777e0bf1097f778b73c6e",
+  "commit": "b1c80a524cb25af6506e1f9a85b639a4ff33b194"
+}
