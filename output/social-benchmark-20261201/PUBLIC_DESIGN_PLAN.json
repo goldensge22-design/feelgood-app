@@ -1,0 +1,140 @@
+{
+  "status": "private-sample-plan-ready",
+  "scopeActuallyRead": [
+    "output/social-benchmark-20261201/BENCHMARK_EVIDENCE.json (Codex observation record: 4 accounts, 13 posts, 19 cards, checked 2026-12-01 08:33–08:40 KST). I only checked this record for logical consistency. I did not view Instagram myself.",
+    "output/social-design-preview-20261201/images/instagram-2.png (KO 6-card existing version)",
+    "output/social-simple-20261201/reference-preserved/parent-en-board.png (EN version approved and published today)",
+    "output/social-simple-20261201/reference-preserved/essay-en-board.png (EN version approved and published today)",
+    "Not read: AD_EVIDENCE_PRIVATE.json, CLAUDE_REVIEW.md, ad insights/spend/targeting, personal data, email, other projects"
+  ],
+  "benchmarkFindings": [
+    {
+      "candidatePrinciple": "The photo carries the subject. Keep the face and the action away from the text so the scene reads before the words.",
+      "sourceUrls": [
+        "https://www.instagram.com/univ20/p/Dff_q7Fo0p9/",
+        "https://www.instagram.com/biglittlefeelings/p/DQFeMftkt4l/"
+      ],
+      "observedMetric": "Recorded values: 1.6K likes/8 comments/95 reposts; 118K likes/7.1K comments/2.5K reposts. The second post is an old pinned post from a large account with a comment CTA. Views and reach are not public.",
+      "keep": "Full-bleed real-photo look; the existing marble-run scene; text kept in calm areas of the photo",
+      "avoid": "Long cover sentences; text covering faces or the action",
+      "notYetRule": true
+    },
+    {
+      "candidatePrinciple": "Bold headline of 2–3 lines plus at most one short empathy question. Only one key word gets the accent color.",
+      "sourceUrls": [
+        "https://www.instagram.com/biglittlefeelings/p/DcCRDDHEpLs/",
+        "https://www.instagram.com/univ20/p/DgM8saGE72u/"
+      ],
+      "observedMetric": "26K likes/760 comments/2K reposts; 12K likes/66 comments/1.2K reposts",
+      "keep": "The existing heavy deep-green headline with one orange accent word",
+      "avoid": "Dark overlays, tiny italic paragraphs, highlighting many words",
+      "notYetRule": true
+    },
+    {
+      "candidatePrinciple": "One shared left edge and the same headline size and position on every card make a clear reading order and a steady rhythm between cards.",
+      "sourceUrls": [
+        "https://www.instagram.com/nurturedfirst/p/DSoMZrNDdAP/",
+        "https://www.instagram.com/nurturedfirst/p/DgX3DbdEUi6/",
+        "https://www.instagram.com/univ20/p/Dff_q7Fo0p9/"
+      ],
+      "observedMetric": "106K/561/1.3K (old pinned post); 6.2K/179/96 (6-hour observation, includes critical comments)",
+      "keep": "Shared left alignment; the cover's question continues into the body card",
+      "avoid": "Dense serif paragraphs, black text strips, guilt framing. Switching to serif across the board is also excluded.",
+      "notYetRule": true
+    },
+    {
+      "candidatePrinciple": "On body cards, a single photo plus one short quote or label is enough.",
+      "sourceUrls": [
+        "https://www.instagram.com/univ20/p/DgM8saGE72u/",
+        "https://www.instagram.com/biglittlefeelings/p/DeAL5g6D375/"
+      ],
+      "observedMetric": "12K/66/1.2K; 47K/913/3.3K (different social topic)",
+      "keep": "One fictional quote line; restrained color",
+      "avoid": "Collages of several photos, doodle arrows, layered tape/paper decoration, reusing stills or real interviews",
+      "notYetRule": true
+    },
+    {
+      "candidatePrinciple": "Ads, low-response posts and early observations are used only for comparison",
+      "sourceUrls": [
+        "https://www.instagram.com/biglittlefeelings/p/Df-S05zmVka/",
+        "https://www.instagram.com/careet.official/p/DgJg8b8nNXF/",
+        "https://www.instagram.com/careet.official/p/DfGkImfiJ4C/",
+        "https://www.instagram.com/univ20/p/DgWtgnbjdQD/",
+        "https://www.instagram.com/univ20/p/DgXP5OVo1ll/"
+      ],
+      "observedMetric": "74–164 likes or 12–17 hours of exposure. Not evidence of high response.",
+      "keep": "Placing the headline in the lower-left or upper-left so it clears the face is an observation only",
+      "avoid": "Discount/sale headlines, calendar grids",
+      "notYetRule": true
+    }
+  ],
+  "sample": {
+    "type": "private4panel-preview",
+    "titleKo": "아이가 또 꺼낸 놀이",
+    "titleEn": "The play they pick again",
+    "exactImagePrompt": "A private design concept board, 2 columns x 2 rows, four equal 4:5 portrait panels separated by thin 12px light warm-gray gutters, no outer frame text. Photorealistic warm natural-light lifestyle photography, cohesive palette of honey wood, cream, soft green; typography is heavy rounded bold sans-serif in deep forest green (#1F4D2E) with exactly one accent word per panel in warm orange (#E2621B); all text left-aligned to one shared left margin (about 7% of panel width), headline placed in the same top-left position and similar size on every panel, sitting directly on calm, softly lit background areas of the photo with no boxes, no white panels, no dark overlays, no paper scraps, no tape, no hand-drawn arrows, no doodles, no circles, no logos, no page numbers. Photos fill each whole panel edge to edge; faces and hands never covered by text; the photo occupies most of the panel visually. Same Korean elementary-age child (about 8, short black hair, green-and-cream striped long-sleeve shirt) and same parent (sweater, hair in low bun) in a sunlit wooden-floor living room, an original handmade marble run made of kraft paper tubes and green-dotted paper cups. Each panel has a small rounded cream pill label at bottom center with dark text exactly: AI활용 이미지.\n\nTOP-LEFT panel (Korean cover): wide low-angle photo, the child kneeling on the floor reaching to place a glass marble at the top of the paper-tube marble run, focused smile; parent's knees and hands softly blurred at the right edge, lower half dominated by the marble run in warm light. Top-left text, three lines: line 1 small deep green: 초등 학부모 · 놀이 관찰 ; headline two lines very large bold: 아이가 '또' 꺼낸 / 놀이 — the single character 또 in orange, rest deep green; below it one medium line: 오늘은 무엇이 보였나요?\n\nTOP-RIGHT panel (Korean body): closer photo, the child's hands rebuilding the marble run, adding a second loop of paper tube, concentration visible in profile on the right side, a marble resting on the floor. Top-left text: tiny orange label: 창작 예시 ; headline two lines large bold deep green: 다시 할 때 / 방법을 바꿔요 — the word 바꿔요 in orange; one quote line medium deep green: “이번엔 두 번 돌게 할래.” ; one small line below: 무엇을 바꿨는지 봐 주세요\n\nBOTTOM-LEFT panel (English cover): the same scene and composition as the top-left panel, mirrored nothing, identical lighting. Top-left text: small line: For parents of elementary kids ; headline two lines very large bold: The play they / pick again — the word again in orange, rest deep green; one medium line: What did you notice today?\n\nBOTTOM-RIGHT panel (English body): the same scene and composition as the top-right panel. Top-left text: tiny orange label: Fictional example ; headline two lines large bold deep green: Again, but / a new way — the word new in orange; one quote line: “Next time I'll make it go around twice.” ; one small line: Notice what they changed.\n\nAll Korean and English text must be rendered exactly as written, crisp, correctly spelled, no extra words, no prices, no product names, no app screens, no captions besides those listed.",
+    "cards": [
+      {
+        "position": "top-left",
+        "lang": "ko",
+        "role": "cover",
+        "photo": "Child placing a marble at the top of the paper marble run",
+        "text": [
+          "초등 학부모 · 놀이 관찰",
+          "아이가 '또' 꺼낸 놀이 (accent: 또)",
+          "오늘은 무엇이 보였나요?"
+        ],
+        "label": "AI활용 이미지"
+      },
+      {
+        "position": "top-right",
+        "lang": "ko",
+        "role": "body",
+        "photo": "Hands adding a second loop to the marble run",
+        "text": [
+          "창작 예시",
+          "다시 할 때 방법을 바꿔요 (accent: 바꿔요)",
+          "“이번엔 두 번 돌게 할래.”",
+          "무엇을 바꿨는지 봐 주세요"
+        ],
+        "label": "AI활용 이미지"
+      },
+      {
+        "position": "bottom-left",
+        "lang": "en",
+        "role": "cover",
+        "photo": "Same scene as the KO cover",
+        "text": [
+          "For parents of elementary kids",
+          "The play they pick again (accent: again)",
+          "What did you notice today?"
+        ],
+        "label": "AI활용 이미지"
+      },
+      {
+        "position": "bottom-right",
+        "lang": "en",
+        "role": "body",
+        "photo": "Same scene as the KO body",
+        "text": [
+          "Fictional example",
+          "Again, but a new way (accent: new)",
+          "“Next time I'll make it go around twice.”",
+          "Notice what they changed."
+        ],
+        "label": "AI활용 이미지"
+      }
+    ]
+  },
+  "adoptionGate": "user approval of completed sample required",
+  "limitations": [
+    "This plan is a logical review of Codex's observation record. I did not view the Instagram posts myself, and no views or reach data were available.",
+    "Response levels are confounded by account size, pinned status, post age, comment CTAs, topic, ads and critical comments. That design choices caused the response is unverified.",
+    "Several records are 6–21-hour early observations, so the counts may change.",
+    "The following are execution hypotheses, not research conclusions: the photo-to-text ratio, a 2–3-line headline, one accent word per card, the 7% left margin and the 12px gutter.",
+    "Only 4 sample panels. This is not the finished 6-card set or a post for publication. Image generation, user approval, rule adoption and posting have not been done.",
+    "The AI image tool may misrender text (Korean in particular) or vary the person/scene between panels. Codex must check exact text and label accuracy after generation.",
+    "The headline still carries the existing approved message's 'observe strengths' framing, but the cover deliberately leaves out the word '강점' (strength) to avoid an efficacy claim. Whether that wording is acceptable is for the user to judge.",
+    "I kept the existing deep-green/orange colors and heavy sans-serif. No serif switch or full reset is proposed. I did not copy any other brand's photos, layouts or unique phrasing."
+  ]
+}

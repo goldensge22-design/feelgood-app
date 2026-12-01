@@ -1,0 +1,135 @@
+{
+  "status": "prompts-ready",
+  "actuallyReadImages": [
+    "output/social-design-preview-20261201/images/instagram-1.png",
+    "output/social-design-preview-20261201/images/instagram-2.png",
+    "output/social-simple-20261201/contactsheet/essay-en-contact.png",
+    "output/social-simple-20261201/contactsheet/parent-en-contact.png"
+  ],
+  "imageJobs": [
+    {
+      "id": "essay-en",
+      "referenceImage": "output/social-design-preview-20261201/images/instagram-1.png",
+      "exactPrompt": "Create one landscape contact board (about 6:5, e.g. 1536x1280) of six separate Instagram cards in a 3-column x 2-row grid. Every card is a 4:5 portrait panel of identical width and height, separated by thin uniform ivory (#F7F3EA) gutters, with a thin ivory outer frame. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right. Style: warm, natural-light, photorealistic editorial photo filling each entire panel as the background, with no dark overlay and no plain white panels. Very large, heavy, bold sans-serif headlines (Pretendard/Noto Sans Black feel) in near-black #151515. Emphasis words go in coral red #E8462E or royal blue #2346D8 exactly as marked. Body text is a medium-weight sans-serif. Each panel has a small page number at the top right (01/06 ... 06/06). Each panel also has, centered at its bottom, a white rounded pill label with exactly the Korean text \"AI활용 이미지\". Render all text exactly as written, correctly spelled, with no other words, logos, URLs or watermarks.\nPanel 1 (01/06): Sunny library aisle by tall windows. A young woman with a hair bun, seen from behind, rests her cheek on her hand before an open laptop. Top text block on the bright upper area: small blue kicker \"For college students & job seekers\". Headline \"AI polished it.\" / \"Is your story\" / \"still in it?\" with \"your story\" in coral red. Body: \"Between smooth lines, find what you really did.\"\nPanel 2 (02/06): A young man with curly hair by a window, chin on hand, gazing at a laptop. A white coffee cup sits on a small round table. Left-aligned headline \"Smooth,\" / \"but not you?\" with a short royal-blue rule beneath. Body: \"What's missing isn't wording.\" / \"It's proof of what you did.\" with \"proof\" in bold royal blue.\nPanel 3 (03/06): Close-up of white lined paper on a beige desk with a spiral notebook corner at the top right. A hand writes with a coral marker. Headline \"Turn adjectives\" / \"into actions\". Small coral label \"Fictional example\". On the paper, in neat handwriting: \"I'm a good communicator.\" struck through with a red line. Below it in bold: \"→ When opinions split, I listed the pros and cons and shared them.\" with \"listed the pros and cons\" in royal blue, underlined with one blue stroke. No curved connector arrow.\nPanel 4 (04/06): Interview room with soft blinds. A young man in a dark jacket gestures while explaining. The shoulder of an interviewer is blurred in the foreground, and a clipboard is on the table. A large coral opening quotation mark sits at the top left. Headline \"What did you\" / \"actually do\" / \"back then?\" with \"actually do\" in coral red. Body: \"A line that can't answer this\" / \"is the line to fix.\" with \"line to fix\" in bold royal blue.\nPanel 5 (05/06): Top-down view of a laptop on a wooden desk. Three pale-yellow sticky notes are stacked diagonally, and a hand places the third. Handwritten notes: note 1 \"Team project:\" / \"opinions split in two\". Note 2 \"Listed pros & cons,\" / \"re-split roles\". Note 3 in coral ink: \"Listening first,\" / \"then summing up, worked\". Below the notes, a small coral label \"Fictional example · Give AI only your facts\". Headline \"Give AI\" / \"fact notes first\" with \"fact notes\" in royal blue.\nPanel 6 (06/06): Dusk city view through a large window, in purple-orange twilight. A young woman seen from behind gently closes a laptop. Small white text at the top: \"More examples: blog link in caption\". Large white headline \"Today, just\" / \"one adjective\" with \"one adjective\" in coral red. White body: \"Swap it for one action\" / \"that shows it.\" with \"one action\" in bold sky blue.",
+      "caption": "AI polished your essay. Is your story still in it?\n\nIf a line sounds great but you can't say what you actually did, start there:\n· Mark the lines built on adjectives.\n· Next to each, ask: “What did I actually do back then?”\n· Give AI your plain fact notes first, not a request for bigger words.\n\nCheck the official prompt, word limit and AI-use policy of the place you're applying to. Card examples are fictional.\n\nIf you've taken D-CAS (ages 13+), treat it as a starting point for self-understanding and compare it with your own fact notes.\n\nBefore-and-after examples are in our Korean guide:\nhttps://blog.naver.com/feelgood9933/224498067056\n\nFeelGood / NUVIA self-promotional content\nAI활용 이미지\n#personalstatement #coverletter #AIwriting #collegeessay #jobseekers #careerprep",
+      "cards": [
+        {
+          "number": 1,
+          "title": "AI polished it. / Is your story / still in it?",
+          "body": "Between smooth lines, find what you really did. (kicker: For college students & job seekers)",
+          "emphasis": "your story = coral red; kicker blue",
+          "retain": "Library window light, back-view student with a hair bun, laptop, top headline block",
+          "trim": "Leave out the small marked-up paper at the bottom right"
+        },
+        {
+          "number": 2,
+          "title": "Smooth, / but not you?",
+          "body": "What's missing isn't wording. / It's proof of what you did.",
+          "emphasis": "proof = royal blue; short blue rule under the headline",
+          "retain": "Pensive young man at the window, laptop, white cup, left-aligned headline",
+          "trim": "None (already clean)"
+        },
+        {
+          "number": 3,
+          "title": "Turn adjectives / into actions",
+          "body": "I'm a good communicator. (struck through) → When opinions split, I listed the pros and cons and shared them.",
+          "emphasis": "Red strike; 'listed the pros and cons' in blue with one underline; coral 'Fictional example'",
+          "retain": "Paper close-up, hand with coral marker, before→after rewrite",
+          "trim": "Remove the curved arrow between the lines; keep only the '→' prefix"
+        },
+        {
+          "number": 4,
+          "title": "What did you / actually do / back then?",
+          "body": "A line that can't answer this / is the line to fix.",
+          "emphasis": "actually do = coral; line to fix = blue; big coral quote mark",
+          "retain": "Interview scene, gesturing speaker, blurred foreground, quote mark",
+          "trim": "None"
+        },
+        {
+          "number": 5,
+          "title": "Give AI / fact notes first",
+          "body": "Notes: Team project: opinions split in two / Listed pros & cons, re-split roles / Listening first, then summing up, worked. Label: Fictional example · Give AI only your facts",
+          "emphasis": "fact notes = royal blue; third note in coral ink",
+          "retain": "Three sticky notes on the laptop with the hand placing one",
+          "trim": "Shorter note text; one-line label"
+        },
+        {
+          "number": 6,
+          "title": "Today, just / one adjective",
+          "body": "Swap it for one action / that shows it. (top: More examples: blog link in caption)",
+          "emphasis": "one adjective = coral; one action = sky blue",
+          "retain": "Dusk window, laptop closing, white text on twilight",
+          "trim": "No URL in the image"
+        }
+      ]
+    },
+    {
+      "id": "parent-en",
+      "referenceImage": "output/social-design-preview-20261201/images/instagram-2.png",
+      "exactPrompt": "Create one landscape contact board (about 6:5, e.g. 1536x1280) of six separate Instagram cards in a 3-column x 2-row grid. Every card is a 4:5 portrait panel of identical width and height, separated by thin uniform warm-cream (#FFF6E6) gutters, with a thin cream outer frame. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right. Style: golden-hour, sunlit, photorealistic home photography filling each entire panel as the background, with a cozy wood-and-cream palette, no dark overlay and no plain white panels. Very large, heavy, bold rounded sans-serif headlines in deep forest green #1F4A2E. Emphasis goes in warm orange #E0612A or leaf green #2E7D32 exactly as marked. Handwritten-style text is used only where stated. Decorations stay minimal: no sparkle dashes, no extra arrows, no extra doodles. Each panel has, centered at its bottom, a white rounded pill label with exactly the Korean text \"AI활용 이미지\". Render all text exactly as written, correctly spelled, with no other words, logos, URLs or watermarks.\nPanel 1: Sunlit living-room floor. A homemade marble run of cardboard tubes and polka-dot paper cups winds forward. A child's hand drops a glass marble at the start, and a parent's knee and hand rest nearby. Top-centered: small green kicker \"For parents of elementary kids\". Headline \"In the age of AI,\" / \"what will my child\" / \"love?\" with one hand-drawn orange oval circling \"love?\". Body: \"The answer is in small moments\" / \"of today's play.\" No other handwritten notes or arrows.\nPanel 2: Torn kraft-paper sheet on a wooden table. Headline \"Watch for\" / \"these moments\" with one short orange brush underline. On the left, three handwritten lines, each with its key phrase on a soft yellow highlighter band: \"When they pick it up again, unasked\", \"When they're stuck and try a new way\", \"When they tell you first after playing\". Highlighted phrases: \"pick it up again\", \"try a new way\", \"tell you first\". On the right are three photos, each held by one small piece of tape: a child stacking colored paper cups, small hands folding a paper airplane, and a child holding up a crayon drawing of a winding marble track. No connecting arrows.\nPanel 3: Warm sunlit room. A mother and a boy in a striped shirt, seen from behind, kneel by the marble run. Headline \"After praise,\" / \"one question\". Small orange label \"Fictional example\". Two white speech bubbles: the first is tagged \"Parent\" on a small yellow tab and reads \"Which part was\" / \"the most fun?\" with \"the most fun?\" in bold green. The second is tagged \"Child\" and reads \"When the marble\" / \"spins around!\" with \"spins around!\" in bold orange.\nPanel 4: Open spiral notebook on a wooden table. The left page shows a child's crayon drawing of a looping marble track with a little red flag. A hand writes with a pencil on the right page, and a few crayons lie nearby. Headline \"Their words,\" / \"exactly\" with \"exactly\" in green and one orange underline. Small orange label \"Fictional example · No interpretation\". Three handwritten notebook lines: \"Liked: paper-tube marble path\" / \"Said: \"Next time I'll make it go around twice.\"\" (quote on a yellow highlight) / \"Next: build one more tunnel\". No sparkle marks and no paper roll.\nPanel 5: Bright window with a twine line holding three clothespinned photos: a cardboard marble path, a child's colored-pencil maze drawing, and a curved path of stones outdoors. Below each is a small paper tag: \"Mon: marble path\", \"Wed: drawing a maze\", \"Sat: stone path\". Headline \"Many days,\" / \"side by side\" with \"Many days,\" in orange. Bottom text: bold green \"Don't decide from one moment\", then body \"Interests can change as they grow.\"\nPanel 6: Golden-hour park path lined with autumn trees. A mother and a small child with a backpack walk away hand in hand. Small dark text at the top: \"More examples: blog link in caption\". Headline \"Tonight,\" / \"one question\" with \"one question\" in orange. Body: \"“What was the most fun today?”\" then \"One line from your child\" / \"is the start.\" with \"One line from your child\" in bold green.",
+      "caption": "In the age of AI, what will your child love?\n\nThe answer is often close by, in the play they choose again on an ordinary afternoon.\n\nSmall tips to keep noticing:\n· After praise, ask one question: “Which part was the most fun?”\n· Write down one thing your child said, word for word.\n· Put a few days side by side before drawing any conclusion.\n\nIf their interest changes, keep the old lines. The change is part of the picture too. Card examples are fictional.\n\nTalk examples and a simple note format are in our Korean guide:\nhttps://blog.naver.com/feelgood9933/224498051034\n\nFeelGood / NUVIA self-promotional content\nAI활용 이미지\n#parenting #playbasedlearning #raisingkids #childinterests #parentjournal #elementaryparents",
+      "cards": [
+        {
+          "number": 1,
+          "title": "In the age of AI, / what will my child / love?",
+          "body": "The answer is in small moments / of today's play. (kicker: For parents of elementary kids)",
+          "emphasis": "Orange hand-drawn oval around 'love?'",
+          "retain": "Floor marble run of tubes and cups, child's hand with marble, sunlight, centered headline",
+          "trim": "Remove the '또 꺼낸 놀이!' note and its arrow"
+        },
+        {
+          "number": 2,
+          "title": "Watch for / these moments",
+          "body": "When they pick it up again, unasked / When they're stuck and try a new way / When they tell you first after playing",
+          "emphasis": "Yellow highlight on the three key phrases; orange underline",
+          "retain": "Kraft paper, three photos, handwritten list",
+          "trim": "Remove the curved arrows; one small tape per photo instead of large washi"
+        },
+        {
+          "number": 3,
+          "title": "After praise, / one question",
+          "body": "Parent: Which part was the most fun? / Child: When the marble spins around!",
+          "emphasis": "'the most fun?' green; 'spins around!' orange; 'Fictional example' orange",
+          "retain": "Mother and child from behind, two speech bubbles, marble run",
+          "trim": "None"
+        },
+        {
+          "number": 4,
+          "title": "Their words, / exactly",
+          "body": "Liked: paper-tube marble path / Said: \"Next time I'll make it go around twice.\" / Next: build one more tunnel",
+          "emphasis": "'exactly' green with orange underline; yellow highlight on the child's quote",
+          "retain": "Notebook with crayon track drawing, pencil hand, crayons",
+          "trim": "Remove the sparkle marks and the paper roll at the top right"
+        },
+        {
+          "number": 5,
+          "title": "Many days, / side by side",
+          "body": "Don't decide from one moment / Interests can change as they grow. Tags: Mon: marble path / Wed: drawing a maze / Sat: stone path",
+          "emphasis": "'Many days,' orange; 'Don't decide from one moment' green",
+          "retain": "Clothesline of three photos with day tags, window light",
+          "trim": "Remove the sparkle dashes and the yellow underline swoosh"
+        },
+        {
+          "number": 6,
+          "title": "Tonight, / one question",
+          "body": "“What was the most fun today?” / One line from your child is the start. (top: More examples: blog link in caption)",
+          "emphasis": "'one question' orange; 'One line from your child' green",
+          "retain": "Park walk at golden hour, hand in hand",
+          "trim": "Remove the sparkle dashes; no URL in the image"
+        }
+      ]
+    }
+  ],
+  "qaChecklist": [
+    "Pass exactPrompt unchanged to a single image_gen call per board. Do not add, translate or rephrase any text, scenes or decorations.",
+    "Check every visible English string against cards[] character by character. If any word is wrong, missing or extra, regenerate with the same prompt. Do not do local text overlay without Claude's instruction.",
+    "Check that all 12 panels show exactly 'AI활용 이미지' in a bottom pill on each panel, with no broken Hangul.",
+    "Check that all 12 panels are equal 4:5, the gutters are uniform, and the 6 panels have distinct photos (no repeated crops, no white or navy panels).",
+    "Check that the photos are full-bleed warm and photoreal, the headlines heavy and large, and the emphasis colors match each reference board.",
+    "Check that the trimmed decorations are absent and the retained compositions (notes, bubbles, notebook, clothesline) are present.",
+    "No price, no D-CAS or test recommendation in the parent set, no AI auto-feature claims, no privacy-caution copy, and no URL inside any image.",
+    "Check that the cards and captions match. The caption brand line is 'FeelGood / NUVIA', and the URLs are the existing KO blog posts.",
+    "Run the PUBLISH_HANDOFF export (crop to 1080x1350) only after a measured panel grid. Then check edges for gutter bands.",
+    "Status remains generation-pending. Nothing may be posted until the user approves the finished boards and crops."
+  ]
+}
