@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T23:37:36.371Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-final-story",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_FINAL_REVIEW.md",
+        "visual-story.json",
+        "content.json",
+        "revise-visual-slides.mjs",
+        "build-documents.py",
+        "SOURCE_EVIDENCE.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-final-story",
+      "path": "CLAUDE_FINAL_REVIEW.md",
+      "sha256": "274f8c0e36290bb9ab65f8bafda6de3ebc1ddf124baf302a76821dfd84229a1b",
+      "bytes": 2395,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-story",
+      "path": "SOURCE_EVIDENCE.md",
+      "sha256": "06c3b39454babc4c74689e03e3b2264e5f16c33fc92e6b4646f7190b21e8e4c5",
+      "bytes": 3019,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-story",
+      "path": "build-documents.py",
+      "sha256": "0d8812a07a7bf5d46d9b169e9784583eff9855c603ecc391f6abcec0695a01fe",
+      "bytes": 8890,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-story",
+      "path": "content.json",
+      "sha256": "8cbd7089d780236a2b57179ccf01220362cc12c9dffd1cedb9fe981d5f8aeaba",
+      "bytes": 51772,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-story",
+      "path": "revise-visual-slides.mjs",
+      "sha256": "e5393af9cff53b8e39a1a6c077a18485890eaae641c7b2090e5d1aebb7e55920",
+      "bytes": 8292,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-story",
+      "path": "visual-story.json",
+      "sha256": "7c5ea95ab9a447090d0995feac19f9aa7422a571dcf0bb43bcb6c061c46ee153",
+      "bytes": 25880,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

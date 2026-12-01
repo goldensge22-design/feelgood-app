@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T23:29:42.428Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-visual-planning",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_PLANNING_REQUEST.md",
+        "content.json"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-visual-planning",
+      "path": "CLAUDE_PLANNING_REQUEST.md",
+      "sha256": "c7478a07eb20191f0749ebf5c2f8711b260ce8f357af97ca65eb1df6bffaa164",
+      "bytes": 4718,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-planning",
+      "path": "content.json",
+      "sha256": "28174904edb41ebeccb5fd1224dafefe00ea68608a66f377b8b92e093ac2ffb5",
+      "bytes": 37167,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

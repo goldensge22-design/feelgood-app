@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T23:46:22.974Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-final-copy",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_FINAL_COPY_CHECK.md",
+        "visual-story.json",
+        "content.json",
+        "revise-visual-slides.mjs",
+        "assets/SCREENSHOT_PROVENANCE.json"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-final-copy",
+      "path": "CLAUDE_FINAL_COPY_CHECK.md",
+      "sha256": "a1e946bb98364ec21dfa329aa0adea290ea086c21c673e384eecbd20886659f1",
+      "bytes": 1050,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-copy",
+      "path": "assets/SCREENSHOT_PROVENANCE.json",
+      "sha256": "b610ed64d84253bf4b434a105e9b02c0e118389ffd9fb162ba86e99dd5143caf",
+      "bytes": 1367,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-copy",
+      "path": "content.json",
+      "sha256": "9d961222af0cde0d100765b032e8a6cff536a47c92d21d290dfb811f17d68eeb",
+      "bytes": 52018,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-copy",
+      "path": "revise-visual-slides.mjs",
+      "sha256": "114bdd08accd81e6ee7c587367c6ab33700e80c00b1428bbdb027965d8d06269",
+      "bytes": 8200,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-final-copy",
+      "path": "visual-story.json",
+      "sha256": "67b6a116ac2e4ae76db5e9214b8e7604161c11ebe274c01b67b56b2a5c191cae",
+      "bytes": 25920,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

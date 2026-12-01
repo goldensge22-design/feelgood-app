@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T23:41:51.543Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-corrected-final",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_RECHECK.md",
+        "visual-story.json",
+        "content.json",
+        "revise-visual-slides.mjs",
+        "build-documents.py",
+        "SOURCE_EVIDENCE.md",
+        "CLAUDE_REVIEW_HISTORY.md",
+        "assets/university-keywords-en.jpg",
+        "assets/university-keywords-ko.jpg"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "CLAUDE_RECHECK.md",
+      "sha256": "9a5779f2278e07c45137a3af6d1ee8e46cd6ebb1b37eef1686367659eaf6c37c",
+      "bytes": 2138,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "CLAUDE_REVIEW_HISTORY.md",
+      "sha256": "cdbbd9320c483b7da605ef4d82b93b42377f573966a31e4020b49122adf7d600",
+      "bytes": 40788,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "SOURCE_EVIDENCE.md",
+      "sha256": "06c3b39454babc4c74689e03e3b2264e5f16c33fc92e6b4646f7190b21e8e4c5",
+      "bytes": 3019,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "assets/university-keywords-en.jpg",
+      "sha256": "79ed0495fde8a04c3f2c3cdff39e9f60bd61e3410ceaa63f42c2b76d4bab60e0",
+      "bytes": 74330,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "assets/university-keywords-ko.jpg",
+      "sha256": "942772de9fd80f9c98ab99185c855379db51bc58490d29d7271beef58b6ed440",
+      "bytes": 69158,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "build-documents.py",
+      "sha256": "31bdb63a9352f50f875d75e3a2985f8316e84e300d145a73113fe1ffe923a71e",
+      "bytes": 9260,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "content.json",
+      "sha256": "d723dfe4d2432b9d44e9b3751791b54b7c6f3f99c7360a1d6503fd66f4f14f2e",
+      "bytes": 52018,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "revise-visual-slides.mjs",
+      "sha256": "bc611fdc62b6b0c353f53e71db3774037f21c973d6b0a064dd1e52a662c3a37c",
+      "bytes": 8276,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-corrected-final",
+      "path": "visual-story.json",
+      "sha256": "07653ad98c35c6dca43f63dc81ada72bfc5321f1024d082db9ef16c8c99634d2",
+      "bytes": 25920,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}
