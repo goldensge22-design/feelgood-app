@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T23:54:11.335Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-reframe-review",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_REFRAME_REVIEW.md",
+        "reframe-story.json",
+        "reframe-content.json",
+        "reframe-slides.mjs",
+        "REFRAME_EVIDENCE.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-reframe-review",
+      "path": "CLAUDE_REFRAME_REVIEW.md",
+      "sha256": "1d941c941edbfd768f086666cabdfe4336b01f610f369b05433755c415284e26",
+      "bytes": 1873,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-review",
+      "path": "REFRAME_EVIDENCE.md",
+      "sha256": "6e90867c308f27933a8827e662d6c636a45870d466ddff7958b679632e6d13d9",
+      "bytes": 3182,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-review",
+      "path": "reframe-content.json",
+      "sha256": "4cbd761d0b25b2d07b925d8e24cc6fa1654f0a50036cf7ef4f24e21e40532529",
+      "bytes": 65248,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-review",
+      "path": "reframe-slides.mjs",
+      "sha256": "e3277cf73119cb43cce32f7a65276698af4a10d1ab265d7d4ab5bf2a2b6313b4",
+      "bytes": 10516,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-review",
+      "path": "reframe-story.json",
+      "sha256": "dcec827722e50a3832b6037b917e95d298c59e69949377276725c8216e61d12a",
+      "bytes": 32911,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

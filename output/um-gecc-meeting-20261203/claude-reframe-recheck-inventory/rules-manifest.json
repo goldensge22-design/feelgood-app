@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T23:56:59.429Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-reframe-recheck",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_REFRAME_RECHECK.md",
+        "reframe-story.json",
+        "reframe-content.json",
+        "REFRAME_EVIDENCE.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-reframe-recheck",
+      "path": "CLAUDE_REFRAME_RECHECK.md",
+      "sha256": "edf6d4f5416664d4ad5809b489157534b67f96beffe3592c8380551ec0270aeb",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-recheck",
+      "path": "REFRAME_EVIDENCE.md",
+      "sha256": "6e90867c308f27933a8827e662d6c636a45870d466ddff7958b679632e6d13d9",
+      "bytes": 3182,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-recheck",
+      "path": "reframe-content.json",
+      "sha256": "1dc8ff4e3e2a67d645d03f4780653574bbe1671a32988eb708f9f41a1a7592c0",
+      "bytes": 65233,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-reframe-recheck",
+      "path": "reframe-story.json",
+      "sha256": "549cd851a88ec0465a9de7edca54f7c0e1cab221a91ad5e2068843978c95bc66",
+      "bytes": 32865,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

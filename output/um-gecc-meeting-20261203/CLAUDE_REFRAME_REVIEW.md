@@ -1,0 +1,9 @@
+# Review implemented meeting reframe
+
+Read reframe-story.json, reframe-content.json, reframe-slides.mjs and REFRAME_EVIDENCE.md in full. Do not edit files, invoke web, or spawn agents. Return concise mandatory fixes with exact bilingual wording, or PASS for supplied-evidence narrative/copy only. Prior planning session b080ea8d-0917-49f7-bf2c-01c4bd8244fc is recorded locally but not itself a QA pass.
+
+Check user's actual priorities: 40-year institute operation/research background, real Korean university activity photos including HANSEO UNIVERSITY AVIATION SECURITY, what D-CAS/PASS is near front, GENERAL university use as main story, UM existing-project connection as just one later example. No invented institute founding date/NUVIA product age, psychometric metrics, Malaysian validation, university-wide endorsement, employment guarantees, live product QA or integrations.
+
+Codex has viewed four source photos. IMPORTANT correction to earlier photo suggestion: img-06.jpg contains legible student handwriting and a report, so it is NOT used. Final gallery uses unchanged existing public Hanseo blurred PNG, Dongseo img-03.jpg and BUFS img-07.jpg. Dong-eui is a sourced text record on the same slide. No AI images. Korean company institute name is retained only where needed, no invented official English name.
+
+The local PPTX build has 17 slides. The existing Spaces document cannot reconnect in current tools, so these are revisions to the authorised offline delivery, not a newly created cloud deck. Codex performs PowerPoint rendering/all-slide visual QA separately. You may inspect the public source image files if available but do not claim final render inspection. Do not inspect or share the raw HTML, report links or actual student material. In particular, do not overstate the clinical or hiring status of an assessment beyond what our sources establish.

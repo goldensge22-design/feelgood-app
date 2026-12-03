@@ -1,0 +1,15 @@
+# 3 December meeting revision
+
+User requirement: introduce 40-year institute operation/research background, the assessment and real university activities including Hanseo; make general university use the main proposal and UM/GECC linkage one later example.
+
+Implemented 17-slide KO/EN narrative: background; real university activities with Hanseo Department of Aviation Security first; PASS/D-CAS explanation and unchanged synthetic report; general university modules/workflow, role exploration, projects, records and portfolio examples; UM example in slides13–15; pilot and discussion. University activity source is the company's updated public linked proposal, not independent outcome verification. No product/results/video changes. 규칙 변경 없음.
+
+Actual Claude planning: b080ea8d-0917-49f7-bf2c-01c4bd8244fc, response received current. Adopted 17-slide order and bilingual positioning. Rejected img-06 use because Codex viewed it and found personal handwriting/report. No official English institute name invented. Actual implementation review: 464683db-5255-483d-8a7a-6bf0393a9584, three mandatory changes. Removed company proposal URL from public PPT notes, kept English Hanseo scope to department, verified exact photo/caption association against primary live HTML. Recheck e53cd51e-2eff-4624-be1d-14eb9b68efc9: all three pass for supplied-evidence copy. Claude did not independently browse or visually QA final renders. Codex performed those checks.
+
+Final offline files: download-files/UM_GECC_{Korean,English}_Meeting_Ready2.pptx and corresponding PDFs. Both opened in installed Microsoft PowerPoint,17slides each, exported all34slides. All34 individually viewed; affected slides2/3/7/12/17 re-viewed after copy edits. Final gallery caption overlap found in EN and fixed by reducing photo height and moving native title/body boxes; both final slide3 renders re-viewed. Package/font/layout/import checks passed, receipts .reframe-build/{ko,en}-meeting-ready2-validation.json.
+
+Word: UM_GECC_예상질문_한영답변_수정본.docx (22answers +8questions,13pages), UM_GECC_한영_발표대본_수정본.docx (17pages). Both rendered via Microsoft Word; all30pages individually viewed. After final wording edits five changed script pages were re-viewed; other25pages had identical rendered PNG hashes. No blank pages. Private script/FAQ remain internal meeting preparation materials.
+
+Cloud: existing Spaces documents could not reconnect (External document is no longer open; reconnect tool unavailable). Their14slide versions are NOT updated. No duplicate cloud decks created. Deliver local download copies for today's meeting. Public website not modified/deployed; no email sent.
+
+Copy and preservation receipts record final destination hashes. Original branch/HEAD/normal index are preserved. C duplicate cleanup deferred while current deliverables are in active use and user review is pending. Excluded from Git/ZIP: raw link-proposal HTML and unused img-06 with personal writing; intermediate Ready/Updated attempts are not delivered.
