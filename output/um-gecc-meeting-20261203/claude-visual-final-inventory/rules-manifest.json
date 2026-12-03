@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:08:20.662Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-visual-final",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_VISUAL_FINAL_REVIEW.md",
+        "visual-upgrade-slides.mjs",
+        "VISUAL_ASSET_PROVENANCE.json",
+        "VISUAL_IMAGE_GENERATION.json"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-visual-final",
+      "path": "CLAUDE_VISUAL_FINAL_REVIEW.md",
+      "sha256": "7b5d27d5b58e239cd1249656d8e81c27f19ea323695f60868971aa7ccac06231",
+      "bytes": 2364,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-final",
+      "path": "VISUAL_ASSET_PROVENANCE.json",
+      "sha256": "c52ddd1d1e40b9dfcf51f40aecd09c728c14a223fb6a8ea7ffcadf2073f9b100",
+      "bytes": 2735,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-final",
+      "path": "VISUAL_IMAGE_GENERATION.json",
+      "sha256": "791a7f195c6021fa4fc32bff823cdae6ea3f0aa7dec8e01ca2371c59c3815997",
+      "bytes": 1471,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-final",
+      "path": "visual-upgrade-slides.mjs",
+      "sha256": "227c7a780d6bb4012a849ed7b91432438a76643f0429a7c18fb9e967d9c11239",
+      "bytes": 13919,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

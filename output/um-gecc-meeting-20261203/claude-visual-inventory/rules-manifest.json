@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:01:23.222Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-visual-upgrade",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_VISUAL_UPGRADE.md",
+        "reframe-story.json",
+        "reframe-slides.mjs"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-visual-upgrade",
+      "path": "CLAUDE_VISUAL_UPGRADE.md",
+      "sha256": "aa4a873d6cbacf9579647df22f814b351abf2dbf7f10cd236782ffac60a4dc5d",
+      "bytes": 2265,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-upgrade",
+      "path": "reframe-slides.mjs",
+      "sha256": "7455d5a8c66ea2228528fc9cf303caf6c7436960721293ced43e3f154ec33b3d",
+      "bytes": 10518,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-upgrade",
+      "path": "reframe-story.json",
+      "sha256": "549cd851a88ec0465a9de7edca54f7c0e1cab221a91ad5e2068843978c95bc66",
+      "bytes": 32865,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}

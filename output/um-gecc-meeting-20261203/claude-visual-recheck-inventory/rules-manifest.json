@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:10:56.393Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "um-gecc-visual-recheck",
+      "path": "C:/Users/golde/GitHub/feelgood-app/output/um-gecc-meeting-20261203",
+      "scans": [
+        "CLAUDE_VISUAL_RECHECK.md",
+        "visual-upgrade-slides.mjs",
+        "VISUAL_IMAGE_GENERATION.json",
+        "VISUAL_QA.md"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "um-gecc-visual-recheck",
+      "path": "CLAUDE_VISUAL_RECHECK.md",
+      "sha256": "38e302c5f72923171f0c724d94ff129e6589a3f36498246393f70e57b0cc0f68",
+      "bytes": 1725,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-recheck",
+      "path": "VISUAL_IMAGE_GENERATION.json",
+      "sha256": "cf1e8af11f72186d9b2822ba7a8eeb1669902a4a085d3e52860bb730800c7929",
+      "bytes": 1478,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-recheck",
+      "path": "VISUAL_QA.md",
+      "sha256": "5b2e996565787b18ec481dd34d33db71c0748c11174ac8b41580d6f020452f35",
+      "bytes": 2896,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "um-gecc-visual-recheck",
+      "path": "visual-upgrade-slides.mjs",
+      "sha256": "e7c2c702821cc6b57717597cf9ac52887f51faa32e74a7dd943ffb36c88393a9",
+      "bytes": 14092,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [],
+  "copies": [],
+  "warnings": []
+}
