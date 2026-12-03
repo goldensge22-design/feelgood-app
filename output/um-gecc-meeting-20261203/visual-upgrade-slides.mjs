@@ -39,8 +39,14 @@ export async function revise({presentation,input}) {
   if(i===0){
    for(const im of [...s.images.items])im.delete();
    s.background.fill=N;
-   picture(s,'brain-puzzle-cover.png',640,0,640,720,'AI illustration of a brain jigsaw fitting together',{left:0.07,top:0,right:0,bottom:0});
-   rect(s,0,0,640,720,N);
+   if(input.campusCover){
+    picture(s,'um-campus-building-angys.jpg',0,0,1280,720,'Dewan Tunku Canselor, Universiti Malaya campus exterior');
+    rect(s,0,0,1280,720,'#14263F/78');
+    s.images.add({blob:assetBytes.get(img+'brain-puzzle-cover.png'),contentType:'image/png',position:{left:752,top:210,width:500,height:480},fit:'cover',geometry:'ellipse',alt:'AI illustration of a brain jigsaw fitting together',crop:{left:0.07,top:0,right:0,bottom:0}});
+   }else{
+    picture(s,'brain-puzzle-cover.png',640,0,640,720,'AI illustration of a brain jigsaw fitting together',{left:0.07,top:0,right:0,bottom:0});
+    rect(s,0,0,640,720,N);
+   }
    tx(s,'FeelGood / NUVIA',62,62,560,40,19,'#FFFFFF',true);
    tx(s,v.title,62,183,565,235,ko?38:34,'#FFFFFF',true).name='Title';
    tx(s,v.subtitle,64,462,560,100,19,'#CCD9E6');
