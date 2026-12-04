@@ -1,0 +1,53 @@
+{
+  "scope": {
+    "reviewed_files": [
+      "output/social-benchmark-20261201/digital-production-v2/parent-ko-01.png",
+      "output/social-english-ui-fix-20261203/parent-en-01.png"
+    ],
+    "source_dimensions_observed": "1092x1440 (both)",
+    "target_dimensions": "1080x1920 (9:16)",
+    "status": "prompts_only_not_produced_not_published"
+  },
+  "layout_spec_1080x1920": {
+    "scale_of_existing_composition": "≈0.88 (961x1267), centered horizontally (≈60px side extension each side)",
+    "unsafe_top_band": "y 0–270: extended warm wall/curtain only, no text or faces",
+    "brand_line": "y ≈300–330",
+    "audience_pill": "y ≈345–410",
+    "headline": "y ≈425–700",
+    "subcopy": "y ≈720–850",
+    "faces": "y ≈1050–1260",
+    "phone": "y ≈1290–1480",
+    "ai_footer_pill": "y ≈1480–1530, bottom-center, fully inside safe area",
+    "unsafe_bottom_band": "y 1536–1920: extended sofa/blanket/floor only, no text, faces, hands or phone",
+    "side_margin": "keep all text and faces ≥64px from left/right edges"
+  },
+  "recommended_production_method": "Preferred (pixel-exact text): use image_gen only to outpaint the background plate to 1080x1920 with the same room and lighting. Then composite the original PNG scaled to 0.88 at the layout_spec position with a soft feather of about 40px on its outer edges, so the original text, faces, phone and footer stay unchanged. Use the full image_gen EDIT prompts below only if compositing isn't possible, and run text QA on the result.",
+  "prompts": {
+    "parent-ko-01": "EDIT the provided reference image (parent-ko-01.png). Reframe it into a vertical 9:16 canvas of exactly 1080x1920 pixels. Minimum reframing only: do not redesign. Scale the entire existing composition uniformly to about 88% and center it so its top edge sits about y=290 and its bottom edge about y=1540. Extend the scene outward with the SAME warm evening living room: above, the soft cream wall and sheer curtain; on the left, the same potted plant, table lamp and bookshelf; on the right, the same window and curtain with warm bokeh lights; below, more of the same beige sofa and cream knit blanket. Keep identical lighting, color temperature, grain and depth of field. Do not add any new objects, people, text, logos, icons, badges or calls to action. Keep the same Korean mother in the cream knit sweater and the same boy in the green-and-cream striped long-sleeve shirt, with identical faces, expressions, hair, pose and hands. Keep the same light-beige smartphone held with its BACK facing the camera (dual camera lens visible). Never show the phone screen or any app interface. Reproduce ALL existing text exactly, character for character, with the same font weight, size relationships, colors and order, centered: line 1 'FeelGood / NUVIA' (dark green, orange slash); line 2, a cream rounded pill reading '초등 학부모 · 집에서 기록' (dark green); headline line 3 '흘려보내던 아이의 말,' (extra-bold dark green); headline line 4 '이제 휴대폰에', where '휴대폰' is orange and '이제' and '에' are dark green; subcopy line 5 '놀이와 아이의 말을 남기며' and line 6 '재능지도를 함께 그려 가요.' (bold dark green). Keep the bottom-center cream rounded pill reading exactly 'AI활용 이미지' in dark text, placed just below the phone at about y=1480–1530. Nothing important may appear in the top 270px or the bottom 384px. Those bands contain only the extended wall above and the sofa/blanket below. Keep all text and faces at least 64px from the left and right edges. No spelling changes, no added or removed words, no translation, no extra punctuation.",
+    "parent-en-01": "EDIT the provided reference image (parent-en-01.png). Reframe it into a vertical 9:16 canvas of exactly 1080x1920 pixels. Minimum reframing only: do not redesign. Scale the entire existing composition uniformly to about 88% and center it so its top edge sits about y=290 and its bottom edge about y=1540. Extend the scene outward with the SAME warm evening living room: above, the soft cream wall and sheer curtain; on the left, the same potted plant, table lamp and bookshelf; on the right, the same window and curtain with warm bokeh lights; below, more of the same beige sofa and cream knit blanket. Keep identical lighting, color temperature, grain and depth of field. Do not add any new objects, people, text, logos, icons, badges or calls to action. Keep the same Korean mother in the cream knit sweater and the same boy in the green-and-cream striped long-sleeve shirt, with identical faces, expressions, hair, pose and hands. Keep the same light-beige smartphone held with its BACK facing the camera (dual camera lens visible). Never show the phone screen or any app interface. Reproduce ALL existing text exactly, character for character, with the same font weight, size relationships, colors and order, centered: line 1 'FeelGood / NUVIA' (dark green, orange slash); line 2, a cream rounded pill reading 'For parents · Recording at home' (dark green); headline line 3 'Your child’s words,' (extra-bold dark green, curly apostrophe); headline line 4 'saved on your phone', where 'phone' is orange and 'saved on your' is dark green; subcopy line 5 'Log their play and words,' and line 6 'and sketch their talent map together.' (bold dark green). Keep the bottom-center cream rounded pill reading exactly 'AI-assisted image' in dark text, placed just below the phone at about y=1480–1530. Nothing important may appear in the top 270px or the bottom 384px. Those bands contain only the extended wall above and the sofa/blanket below. Keep all text and faces at least 64px from the left and right edges. No spelling changes, no added or removed words, no translation, no extra punctuation."
+  },
+  "qa_checklist": [
+    "Output is exactly 1080x1920 px (check the file metadata, not just how it looks).",
+    "KO text matches the source exactly: 'FeelGood / NUVIA', '초등 학부모 · 집에서 기록', '흘려보내던 아이의 말,', '이제 휴대폰에' (only '휴대폰' in orange), '놀이와 아이의 말을 남기며', '재능지도를 함께 그려 가요.'",
+    "EN text matches the source exactly: 'FeelGood / NUVIA', 'For parents · Recording at home', 'Your child’s words,', 'saved on your phone' (only 'phone' in orange), 'Log their play and words,', 'and sketch their talent map together.'",
+    "AI footer: KO reads exactly 'AI활용 이미지'; EN reads exactly 'AI-assisted image'; footer is bottom-center, inside y ≤ 1536, and not covered by hands or the phone.",
+    "No broken, merged or made-up Hangul; no doubled letters; no different punctuation or line breaks; the line order is unchanged.",
+    "Color hierarchy is kept: dark green for main text, orange only on '휴대폰' / 'phone' and the brand slash, cream pills.",
+    "Faces, hands and phone are not distorted; same people as the source; no extra fingers; identity looks the same.",
+    "Phone shows its back with the camera lens visible; no screen, no app UI and no notification visible anywhere.",
+    "No new objects, logos, badges, prices, CTAs, URLs or claims were added.",
+    "Safe area: nothing important in the top 270 px or bottom 384 px; text and faces at least 64 px from the sides. Check against Meta's Stories safe-zone overlay preview.",
+    "Extended areas show no visible seams, repeated textures or lighting mismatch around the edges of the original artwork.",
+    "Compare KO and EN side by side: same framing, scale and position, so they work as a pair.",
+    "The new versions are reviewed before any source or duplicate file is deleted."
+  ],
+  "concerns": [
+    "Reels safe area: Reels covers about the bottom 35% (y > ~1248), which would hide the phone and the AI footer. Limit this cover to Stories / 9:16 feed, or make a separate Reels version scaled to about 0.70 (headline gets smaller). The current prompts are built for the Stories safe area (14% top, 20% bottom).",
+    "Text accuracy: image_gen EDIT may redraw the text, and Korean characters are especially likely to come out wrong. Prefer outpainting the background and placing the original pixels on top (see recommended_production_method). If you generate the full image, compare every word against the source.",
+    "88% scaling makes the subcopy smaller (about 40px tall). It should still be readable on a phone, but check on a real device.",
+    "Footer rules: the project rule fixes the Korean footer as exactly 'AI활용 이미지'. The English 'AI-assisted image' is the approved language-specific version. Don't swap or translate either one.",
+    "Removing superseded duplicates is out of scope for this review. Under the project rules, delete only after the new versions are approved and their storage location is confirmed. Never delete these two source files as 'duplicates', because they are the approved masters.",
+    "If the 4:5 feed slot is also used: the sources are 1092x1440 (about 0.758), not exactly 4:5 (0.8). Treat that as a separate step if needed; it's not part of this request.",
+    "The image shows an AI-generated child. The existing AI footer covers disclosure; no other change is recommended."
+  ]
+}
