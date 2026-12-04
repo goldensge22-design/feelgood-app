@@ -29,3 +29,7 @@
 - [ElevenLabs API 키 관리](https://elevenlabs.io/app/developers/api-keys)
 - [ElevenLabs API 인증 문서](https://elevenlabs.io/docs/api-reference/authentication)
 - [ElevenLabs Studio 문서](https://elevenlabs.io/docs/eleven-creative/products/studio)
+
+## 2026-12-04 립싱크 부분 보정
+
+기존 영상에서 일부 발화만 고칠 때는 [현행 립싱크 부분 보정 규칙](../VIDEO_LIPSYNC_PARTIAL_REPAIR.md)을 적용한다. Sync Labs에서 승인 구간과 원음을 고정하고 필요한 범위만 보정하며, 검수한 출력은 ElevenLabs Studio에서 본편에 적용한다.
