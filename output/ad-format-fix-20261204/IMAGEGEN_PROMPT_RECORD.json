@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "mode": "edit",
+  "codex_prompt_delta": [
+    "Exact1080x1920 requested",
+    "For Reels overlay requested tighter x80..980,y260..1240 essential safe area; whole composition about70% rather than Claude88%Stories baseline",
+    "Preserve source photograph/people/hands/phone BACK, all exact existing copy and color hierarchy; no invented app UI",
+    "Belowy1250 only sofa/blanket, no new objects/claims/badges/border"
+  ],
+  "actual_output": "941x1672; exact pixel-size export1080x1920",
+  "exact_copy": {
+    "en": [
+      "FeelGood / NUVIA",
+      "For parents · Recording at home",
+      "Your child’s words,",
+      "saved on your phone",
+      "Log their play and words,",
+      "and sketch their talent map together.",
+      "AI-assisted image"
+    ],
+    "ko": [
+      "FeelGood / NUVIA",
+      "초등 학부모 · 집에서 기록",
+      "흘려보내던 아이의 말,",
+      "이제 휴대폰에",
+      "놀이와 아이의 말을 남기며",
+      "재능지도를 함께 그려 가요.",
+      "AI활용 이미지"
+    ]
+  },
+  "limits": "Image tool did not exactly meet requested safe-zone pixel positions; visual text and source-message check passed. Native all-placement overlay validation not claimed complete.",
+  "references": {
+    "en": "output/social-english-ui-fix-20261203/parent-en-01.png",
+    "ko": "output/social-benchmark-20261201/digital-production-v2/parent-ko-01.png"
+  },
+  "claude_base": "CLAUDE_FORMAT_PLAN.json"
+}
