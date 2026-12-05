@@ -1,6 +1,6 @@
 {
   "date_kst": "2026-12-05",
-  "status": "AWAITING_FULL_BUNDLE_USER_APPROVAL",
+  "status": "HOLD_IMAGE_ANATOMY_REPAIR_AND_RECHECK",
   "user_approved": false,
   "published": false,
   "counts": {
@@ -17,5 +17,12 @@
     "Chrome actual observation Dec5: Instagram public profile shows login modal; Naver blog shows login link; both require owner authentication. No editor/draft/publication created."
   ],
   "public_urls": [],
-  "technical_qa": "PASS_WITH_NOTES: actualClaude04cb9ac0 full28images and archived6posts; all28 measured dimensions/hashes pass. No ad derivative approval."
+  "technical_qa": "FAIL_HOLD: actual Claude session 07cff2ee-b106-4ae5-b5ac-ba1783f09572 opened all28 full-size assets. B KO2 v3 repair verified. Additional shadow geometry defects and B KO5 anatomy uncertainty require correction. Copy punctuation deviations require reconciliation. No publication.",
+  "anatomy_blocking_issues": [
+    "20261204-a-blog-cover-1280x720.png: the rabbit hand-shadow on the wall has nothing casting it, and it sits outside the beam's direction",
+    "20261204-a-play-choice-ko-04-v2.png and 20261204-a-play-choice-en-04-v2.png: the rabbit shadow falls on the same side as the flashlight (lower left), and its silhouette (snout, paw, body) does not match the child's V-hand",
+    "20261204-a-play-choice-ko-01.png: the headline adds ',' and '.' that are not in the approved exact_text",
+    "20261204-b-decision-ko-01.png: the subline adds '.' that is not in the approved exact_text",
+    "20261204-b-decision-ko-05-v2.png: HOLD. The chin-hand forearm continuity cannot be confirmed (rule 6: undeterminable structure means HOLD)"
+  ]
 }

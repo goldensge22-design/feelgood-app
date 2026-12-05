@@ -1,0 +1,284 @@
+{
+  "status": "FAIL_HOLD",
+  "status_note": "I opened all 28 selected full-size PNGs one at a time with the Read image tool. I did not use contact sheets. I could not zoom further than the native image. Two blocking physical-shadow defects remain, on A KO/EN card 4 and the A blog cover. Two KO cover cards add punctuation that is not in the approved copy. Several items stay uncertain, including B KO card 5's chin hand. The fix to B KO card 2 (v3) holds up when inspected on its own. Nothing here is a release PASS. I wrote, published and scheduled nothing.",
+  "images_actually_viewed": [
+    "20261204-a-play-choice-ko-01.png",
+    "20261204-a-play-choice-ko-02-v2.png",
+    "20261204-a-play-choice-ko-03-v3.png",
+    "20261204-a-play-choice-ko-04-v2.png",
+    "20261204-a-play-choice-ko-05-v2.png",
+    "20261204-a-play-choice-ko-06-v2.png",
+    "20261204-a-play-choice-en-01-v2.png",
+    "20261204-a-play-choice-en-02-v2.png",
+    "20261204-a-play-choice-en-03-v2.png",
+    "20261204-a-play-choice-en-04-v2.png",
+    "20261204-a-play-choice-en-05-v2.png",
+    "20261204-a-play-choice-en-06-v2.png",
+    "20261204-b-decision-ko-01.png",
+    "20261204-b-decision-ko-02-v3.png",
+    "20261204-b-decision-ko-03-v2.png",
+    "20261204-b-decision-ko-04-v2.png",
+    "20261204-b-decision-ko-05-v2.png",
+    "20261204-b-decision-ko-06-v2.png",
+    "20261204-b-decision-en-01-v2.png",
+    "20261204-b-decision-en-02-v2.png",
+    "20261204-b-decision-en-03-v2.png",
+    "20261204-b-decision-en-04-v2.png",
+    "20261204-b-decision-en-05-v2.png",
+    "20261204-b-decision-en-06-v2.png",
+    "20261204-a-blog-cover-1280x720.png",
+    "20261204-a-blog-body-1280x720-v2.png",
+    "20261204-b-blog-cover-1280x720.png",
+    "20261204-b-blog-body-1280x720-v2.png"
+  ],
+  "per_image": [
+    {
+      "file": "20261204-a-play-choice-ko-01.png",
+      "anatomy": "PASS. Child: the right arm runs shoulder→elbow→wrist→hand to the flashlight, and the left hand rests on the floor. Parent: both hands hold the phone and connect to the sweater sleeves.",
+      "objects": "PASS. The phone shows its back. The flashlight sits on the cushion. The boat rests on the floor.",
+      "text_language_crop": "FAIL (copy). The headline reads '아이가 고른 놀이엔,' / '이유가 있어요.' with a comma and period that are not in the approved exact_text ('아이가 고른 놀이엔' / '이유가 있어요'). The other lines and the 'AI활용 이미지' footer are correct. Nothing is clipped.",
+      "issues": [
+        "Added punctuation in the headline does not match the approved copy"
+      ]
+    },
+    {
+      "file": "20261204-a-play-choice-ko-02-v2.png",
+      "anatomy": "PASS. Parent: the lower-left hand connects to the visible sweater cuff, and the right hand holds the phone's right edge with its arm hidden behind the body. Child: arms on the rug, hands hidden behind the phone, which is plausible occlusion.",
+      "objects": "UNCERTAIN. The phone face toward the camera is a blank reflective glass screen, not the back the prompt asked for. It shows no UI.",
+      "text_language_crop": "PASS. The text matches exactly. Footer correct. Nothing is clipped.",
+      "issues": [
+        "The phone front (a blank screen) is visible instead of the back. No UI is shown."
+      ]
+    },
+    {
+      "file": "20261204-a-play-choice-ko-03-v3.png",
+      "anatomy": "PASS. Raised hand → yellow sleeve → shoulder. Flashlight hand → second sleeve. No extra hands.",
+      "objects": "UNCERTAIN. A shadow with two ears and a snout appears on the cushion in strong daylight. It roughly follows the flashlight direction, but its shape does not match the spread-finger hand.",
+      "text_language_crop": "PASS. The text matches exactly. The footer is close to the bottom edge but not clipped.",
+      "issues": [
+        "Shadow shape does not match the hand pose, and a visible flashlight shadow in bright daylight is questionable (uncertain)"
+      ]
+    },
+    {
+      "file": "20261204-a-play-choice-ko-04-v2.png",
+      "anatomy": "PASS (occlusion). One V-hand with curled fingers is visible and connects to the near sleeve. The far arm is hidden behind the body. Parent: no hands visible.",
+      "objects": "FAIL (physical shadow). The only light is the flashlight at the lower left, pointing up. The rabbit shadow falls to the LEFT of the hands, toward the light, when it should fall away from it. The shadow also has a snout, front paw and long body that the V-hand pose cannot produce.",
+      "text_language_crop": "PASS. The text matches exactly. Footer correct.",
+      "issues": [
+        "The shadow falls on the wrong side of the light source and its silhouette does not match the hands. Definite physical inconsistency."
+      ]
+    },
+    {
+      "file": "20261204-a-play-choice-ko-05-v2.png",
+      "anatomy": "PASS. Child: both gesturing hands look normal, with no fusion visible. Parent: the left hand connects to the bottom-center cuff and the right hand to the right-side sleeve.",
+      "objects": "PASS. The back of the sage-green phone is visible with its camera. The flashlight sits on the table.",
+      "text_language_crop": "PASS. The text matches exactly. The '메모 예시' label is in an orange pill. Footer correct.",
+      "issues": []
+    },
+    {
+      "file": "20261204-a-play-choice-ko-06-v2.png",
+      "anatomy": "PASS. Child's hands are clasped in her lap. Parent's right hand holds the phone, and the left arm is hidden behind the child.",
+      "objects": "PASS with a note. The parent's seating support is ambiguous: the bench ends at her hip.",
+      "text_language_crop": "PASS. The text matches exactly. Footer correct.",
+      "issues": []
+    },
+    {
+      "file": "20261204-a-play-choice-en-01-v2.png",
+      "anatomy": "PASS. Same structure as KO-01. Reaching arm and floor hand are continuous. Parent's two hands are on the phone.",
+      "objects": "PASS",
+      "text_language_crop": "PASS. The headline is on 2 lines instead of the specified 3, with identical words. No Korean. Footer 'AI-assisted image'.",
+      "issues": []
+    },
+    {
+      "file": "20261204-a-play-choice-en-02-v2.png",
+      "anatomy": "PASS. Child's chin-on-hand: the hand connects through the wrist to the sleeve cuff below. Parent's two hands hold the phone with their sleeves.",
+      "objects": "PASS. Phone back with lens.",
+      "text_language_crop": "PASS. The text and line breaks match exactly.",
+      "issues": []
+    },
+    {
+      "file": "20261204-a-play-choice-en-03-v2.png",
+      "anatomy": "PASS. Flashlight hand → sleeve. Raised hand → sleeve.",
+      "objects": "UNCERTAIN. A dog/fox-profile shadow appears on the floor in daylight. Its shape does not match the index-up hand.",
+      "text_language_crop": "PASS. Exact text. No Korean. Footer correct.",
+      "issues": [
+        "Shadow shape does not match the hand (uncertain)"
+      ]
+    },
+    {
+      "file": "20261204-a-play-choice-en-04-v2.png",
+      "anatomy": "PASS (occlusion). Same structure as KO-04.",
+      "objects": "FAIL (physical shadow). Same defect as KO-04: the light is at the lower left, but the shadow falls on the light side, and the full rabbit body shape does not match the hand.",
+      "text_language_crop": "PASS. Exact text, with curly quotes. Footer correct.",
+      "issues": [
+        "Shadow direction and silhouette inconsistent with the light source and the hands. Definite physical inconsistency."
+      ]
+    },
+    {
+      "file": "20261204-a-play-choice-en-05-v2.png",
+      "anatomy": "PASS. Child's hands look normal. Parent has two cuffs and two hands, each connected.",
+      "objects": "PASS. Phone back.",
+      "text_language_crop": "PASS. Exact text. No Korean.",
+      "issues": []
+    },
+    {
+      "file": "20261204-a-play-choice-en-06-v2.png",
+      "anatomy": "PASS. Child's hands are clasped. Parent's phone hand → forearm → elbow.",
+      "objects": "PASS. Phone back.",
+      "text_language_crop": "PASS. Exact text.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-ko-01.png",
+      "anatomy": "PASS. Both hands hold the phone between the knees and both connect to the hoodie sleeves.",
+      "objects": "PASS. Phone back. Tote strap on the shoulder.",
+      "text_language_crop": "FAIL (copy). The subline reads '다음의 나를 위해 이유를 남겨요.' with a period that is not in the approved exact_text. Headline and footer are correct.",
+      "issues": [
+        "Added period in the subline does not match the approved copy"
+      ]
+    },
+    {
+      "file": "20261204-b-decision-ko-02-v3.png",
+      "anatomy": "PASS (verified independently, not assumed). There is no hand under the chin or near the face. The phone hand (subject's right) runs from the left sleeve through the wrist to the fingers over the phone back. The resting left forearm on the table runs sleeve → wrist → relaxed hand. Two hands total, both connected.",
+      "objects": "PASS. Phone back with lens. Mug on a coaster with a correct contact shadow.",
+      "text_language_crop": "PASS. The text matches exactly. Footer correct. Nothing is clipped.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-ko-03-v2.png",
+      "anatomy": "PASS. Near hand → cuff → forearm. Far hand on the phone, with its arm hidden by the body. Plausible for a profile view.",
+      "objects": "PASS. Phone back and edge.",
+      "text_language_crop": "PASS. The text matches exactly.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-ko-04-v2.png",
+      "anatomy": "UNCERTAIN (left student). Two gesturing hands seem to come from the same sleeve area, so I cannot clearly separate two forearms. Woman: chin hand → wrist → forearm, with the elbow hidden by the cup. Glasses student: chin hand → forearm → sleeve.",
+      "objects": "PASS. Laptop is closed. Cups have no artifacts.",
+      "text_language_crop": "PASS. The text matches exactly.",
+      "issues": [
+        "Left student's two-hand forearm separation is unclear (uncertain, not a definite extra limb)"
+      ]
+    },
+    {
+      "file": "20261204-b-decision-ko-05-v2.png",
+      "anatomy": "HOLD. Chin hand (subject's left) plus phone hand (subject's right) makes two hands, with no extra hand. But the chin-hand forearm toward an elbow at the lower right is dark-on-dark hoodie fabric. I can see a plausible diagonal ridge but cannot confirm shoulder→elbow→wrist continuity, and the wrist bends sharply under the chin.",
+      "objects": "PASS. Phone back (navy case) held at chest height.",
+      "text_language_crop": "PASS. The text matches exactly.",
+      "issues": [
+        "The chin-hand forearm connection cannot be verified at native resolution (HOLD under rule 6: undeterminable means HOLD)"
+      ]
+    },
+    {
+      "file": "20261204-b-decision-ko-06-v2.png",
+      "anatomy": "PASS. Both hands on the phone, each connected to a sleeve. Knees up.",
+      "objects": "PASS. Phone back.",
+      "text_language_crop": "UNCERTAIN. There are small dark marks just under the baseline of '읽어' in '다시 읽어요' that may be a glyph artifact. The other text and the footer are correct.",
+      "issues": [
+        "Possible stray glyph marks under '읽어' (needs a magnified check)"
+      ]
+    },
+    {
+      "file": "20261204-b-decision-en-01-v2.png",
+      "anatomy": "PASS. Two hands on the phone, connected.",
+      "objects": "PASS",
+      "text_language_crop": "PASS. The headline is on 2 lines instead of the specified 3, with identical words. No Korean.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-en-02-v2.png",
+      "anatomy": "PASS. Right hand → left-side cuff. Left hand → right-side sleeve. No chin hand.",
+      "objects": "PASS. Phone back.",
+      "text_language_crop": "PASS. Exact text.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-en-03-v2.png",
+      "anatomy": "PASS. Same structure as KO-03.",
+      "objects": "PASS",
+      "text_language_crop": "PASS. The last line wraps onto 2 lines with identical words.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-en-04-v2.png",
+      "anatomy": "PASS. Left student: one gesturing hand → sleeve, other arm hidden. Woman: both hands on the cup. Glasses student: chin hand → forearm with the elbow on the table, other hand on the table.",
+      "objects": "PASS",
+      "text_language_crop": "PASS. Exact text.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-en-05-v2.png",
+      "anatomy": "PASS. Both hands hold the phone at chest height. Not the chin-hand pose (differs from KO-05).",
+      "objects": "PASS. Phone back.",
+      "text_language_crop": "PASS. Exact text.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-decision-en-06-v2.png",
+      "anatomy": "PASS. Two hands on the phone, each connected to a sleeve.",
+      "objects": "PASS",
+      "text_language_crop": "PASS. Exact text.",
+      "issues": []
+    },
+    {
+      "file": "20261204-a-blog-cover-1280x720.png",
+      "anatomy": "PASS for the people. The child holds the flashlight with both hands. The parent's hands are not visible.",
+      "objects": "FAIL (physical shadow). A large hand-shadow rabbit is on the wall, but no hand is in or near the beam. The child's hands are on the flashlight and the parent's hands are out of view. The beam also points lower-left, away from where the rabbit is.",
+      "text_language_crop": "PASS. The text matches exactly. Footer correct.",
+      "issues": [
+        "The rabbit hand-shadow has nothing casting it. Definite physical defect."
+      ]
+    },
+    {
+      "file": "20261204-a-blog-body-1280x720-v2.png",
+      "anatomy": "PASS. Child's hands are on her knees. Parent's two hands are on the phone.",
+      "objects": "PASS with a note. The boat is decorated (life ring, bunting, colored sail), unlike the plain boat on the IG cards. This is a continuity note, not a defect.",
+      "text_language_crop": "PASS. All 4 lines and the label match exactly.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-blog-cover-1280x720.png",
+      "anatomy": "PASS. Phone hand → forearm → sleeve. Other hand in the hoodie pocket.",
+      "objects": "PASS. Phone back.",
+      "text_language_crop": "PASS. Exact text.",
+      "issues": []
+    },
+    {
+      "file": "20261204-b-blog-body-1280x720-v2.png",
+      "anatomy": "PASS with a minor uncertainty. Left student: two gesturing hands from two sleeves. Woman: chin hand → wrist, with the forearm and elbow hidden by the cup. Right student: arms crossed on the table.",
+      "objects": "PASS",
+      "text_language_crop": "PASS. Exact text. The footer overlaps the table, not a face.",
+      "issues": []
+    }
+  ],
+  "blocking_issues": [
+    "20261204-a-blog-cover-1280x720.png: the rabbit hand-shadow on the wall has nothing casting it, and it sits outside the beam's direction",
+    "20261204-a-play-choice-ko-04-v2.png and 20261204-a-play-choice-en-04-v2.png: the rabbit shadow falls on the same side as the flashlight (lower left), and its silhouette (snout, paw, body) does not match the child's V-hand",
+    "20261204-a-play-choice-ko-01.png: the headline adds ',' and '.' that are not in the approved exact_text",
+    "20261204-b-decision-ko-01.png: the subline adds '.' that is not in the approved exact_text",
+    "20261204-b-decision-ko-05-v2.png: HOLD. The chin-hand forearm continuity cannot be confirmed (rule 6: undeterminable structure means HOLD)"
+  ],
+  "uncertain_items": [
+    "20261204-b-decision-ko-05-v2.png: low-contrast dark sleeve between the chin hand and the elbow. No extra hand is present (two hands total).",
+    "20261204-b-decision-ko-04-v2.png: the left student's two gesturing hands may share one sleeve region",
+    "20261204-b-decision-ko-06-v2.png: possible stray dark glyph marks under '읽어'",
+    "20261204-a-play-choice-ko-03-v3.png and 20261204-a-play-choice-en-03-v2.png: hand-shadow shape does not match the hand, and the shadow is shown in bright daylight",
+    "20261204-a-play-choice-ko-02-v2.png: the phone front (a blank glass screen with no UI) is shown instead of the back",
+    "20261204-b-blog-body-1280x720-v2.png: the woman's chin-hand forearm is mostly hidden by the cup"
+  ],
+  "required_corrections": [
+    "a-blog-cover: remove the rabbit shadow, or make it come from hands actually placed in the beam (for example, the parent's hands in the light path), and aim the beam at the shadow. Keep the text, faces, boat and layout.",
+    "a KO-04 / EN-04: make the shadow fall on the side away from the flashlight, opposite the light, and match its outline to the actual hand pose. Alternatively, move the light source so the shadow geometry works. Keep the text and the people.",
+    "a KO-01: re-render the headline without the added ',' and '.', or get Claude and the user to approve the punctuated copy explicitly",
+    "b KO-01: remove the period after '남겨요', or get the punctuated copy approved explicitly",
+    "b KO-05: inspect the chin-hand forearm at higher magnification. If continuity cannot be shown, simplify to the EN-05 pose (both hands on the phone, no chin hand) and keep the text and scene unchanged.",
+    "b KO-06: magnify '다시 읽어요' and remove any stray marks",
+    "After any fix, re-inspect the full image and its KO/EN counterpart at full size. Do not carry over any earlier PASS."
+  ],
+  "verification_limits": [
+    "I did not compute SHA256 or pixel dimensions myself. Those come from DIMENSION_QA.json (all 28 are 1080x1350 or 1280x720 with hash_pass). I opened the files by the exact names in SELECTED_ASSETS.json.",
+    "I could not magnify past native resolution, so fine finger detail is judged at the native view.",
+    "I did not compare 20261204-b-decision-ko-02-v3.png pixel by pixel against v2. I judged v3 on its own."
+  ],
+  "user_approval_required": true
+}
