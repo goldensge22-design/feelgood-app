@@ -1,0 +1,486 @@
+{
+  "package_status": "COMPLETE_EDITORIAL_PACKAGE_PROPOSED; NOT_USER_APPROVED; 0_IMAGES_GENERATED_BY_THIS_RESPONSE; NOT_SCHEDULED; NOT_PUBLISHED; NO_AD_LAUNCH",
+  "request_context": "Revised from the 2026-12-03 package for the 2026-12-04 request. The user's full-bundle approval sets the publication date and slot, after Codex checks the daily cap (IG KO2, IG EN2, blog KO2).",
+  "files_read": [
+    "docs/marketing/SOCIAL_CONTENT_RULES.md (all 261 lines; v2.9 ad-aware sizing, v2.8 editorial axis, v2.3 approved design, v2.2 footers, v1.3/v1.6 writing rules)",
+    "output/social-nextday-20261204/CLAUDE_EDITORIAL_PACKAGE.json (lines 1-1304: both topics, blog blocks, all cards, blog image prompts, start of image_jobs)",
+    "output/social-nextday-20261204/CLAUDE_DEC5_PREFLIGHT.json (all lines)"
+  ],
+  "corrections_applied": [
+    "Preflight 8a (hindsight memory claim) removed from blog B and both B captions. Replaced with a practical tip: write on the day you decide so the reason is kept in your own words from that moment and can later be compared with the result.",
+    "Preflight 8b (choice-overload claim) removed from blog A and both A captions. Two options are now framed as this article's suggested starting method, because one picked and one skipped play are easy to note and easy to watch.",
+    "Other unsupported generalisations softened: 'behaviour tells more than words', 'more is seen in how they choose', 'becomes a clue', 'becomes real evidence', and 'keeping them apart makes explaining easier' are now possibilities or suggestions.",
+    "Preflight 9: B6 definite effect replaced with the proposed fix: 'may start to see… use it as a reference'.",
+    "Preflight 4/5/6 (held screen cards A5, B5 in KO and EN): screen composites removed entirely. They are replaced by editorial practical-action cards showing only the back of the phone and suggested note content (A5: child's words vs parent's guess; B5: how to fill 'If I did it again'). No UI labels are quoted and no saved or filled app state is depicted.",
+    "Preflight 7: the 4-line and 5-line formats are explicitly labelled as suggested note orders ('메모 예시' / '제안하는 메모 순서' / 'Note example' / 'Suggested note order'), not built-in fields. Blog B no longer says '휴대폰 플래너에 다섯 줄로' and no longer quotes the '나의 기록', '나의 공간' or '다음에도 쓸 전략' UI labels.",
+    "No visible screens in any photo: every phone shows only its back, and B4 laptops are closed.",
+    "Preflight 10: the 'trim if over 1,600' instruction is deleted. The target is 1,400-2,200 characters excluding spaces, with no padding.",
+    "Text-fit fixes for 1080 width: long headlines and lines are re-broken (A3 tags stacked, A4 text moved to the full-width upper area, A6 sequence split into 2 lines, B4 columns stacked, EN headlines split into 3 lines where needed)."
+  ],
+  "design_system": {
+    "approved_reference": "output/social-benchmark-20261201/public-sample/parent-ko-en-preview-v3.png (approved per rules v2.3; not viewed in this response): full-bleed real photo, bold large headline, one selective accent, faces and hands kept clear of text",
+    "parents_topic_palette": "deep green #1F4D2E text; orange #E2621B accent (#F28A3C on dark scenes; #D9541A for blog text)",
+    "adults_topic_palette": "navy #1B2A4A text; coral #E8604C accent (warm white #FFF8F0 on dark scenes; #C8452F for blog text)",
+    "typography_hierarchy": "Noto Sans KR Black 96px headline (no smaller than 88px; wrap before shrinking); 32-36px body; 27-28px role labels; 24px footer pill. Blog covers: 76px Black headline and 28px footer.",
+    "perspective_variety_A": "1 eye-level wide / 2 low rug-level with foreground bokeh / 3 top-down split / 4 dim child-height 3/4 / 5 shallow-DOF hand close-up / 6 balcony side view",
+    "perspective_variety_B": "1 blue-hour lounge wide / 2 low table-height side / 3 golden-hour profile / 4 eye-level group / 5 low-angle stairs / 6 airy window seat"
+  },
+  "export_spec": {
+    "ig_feed_cards": "Exact 1080x1350 px (4:5) PNG for all 24 cards. Verify actual output pixels separately from the size requested from the tool. Do a content-identical exact-size export only if needed.",
+    "safe_area": "All text, faces, hands, the phone and the footer pill stay inside the frame. Side margins are at least 76px, top margin at least 90px, and the footer pill bottom edge is at least 40px above the frame bottom. Nothing may be clipped. Inspect at mobile preview size.",
+    "blog_images": "Exact 1280x720 (16:9). These images are separate from the IG cards.",
+    "ad_derivatives": "No 9:16 assets in this package. A 1080x1920 derivative is made separately later, and only for a creative the user chooses for paid use, with its own safe-area review. No ad is launched or proposed here.",
+    "footers": "KO images: exactly 'AI활용 이미지'. EN images: exactly 'AI-assisted image'. No Korean glyphs in EN images."
+  },
+  "filename_versioning": "Unchanged prompts and text keep their stable job IDs. Any card or blog image whose text or visual changed uses a '-v2' filename, so no superseded generation is mistaken for the current version.",
+  "topics": [
+    {
+      "id": "D4-A-play-choice-reason",
+      "title_ko": "아이가 고른 놀이엔 이유가 있어요",
+      "title_en": "The play they pick has a reason",
+      "blog_title": "“이거 할래!” 아이가 고른 놀이, 그 이유를 물어본 적 있나요?",
+      "blog_html": "<p><img src='20261204-a-blog-cover-1280x720.png' alt='불 꺼진 거실 벽에 손 그림자 토끼를 비추는 아이와 부모'></p><p>주말 오후, “그림자 놀이 할래, 상자 배 만들래?” 하고 물었더니 아이가 망설임 없이 손전등을 집어 듭니다. 왜 그걸 골랐냐고 물으니 “불 끄면 재밌잖아.” 짧은 대답이지만, 지금 아이가 무엇에 끌리는지가 조금 담겨 있어요.</p><p>이 글에서는 아이에게 놀이를 고르게 하고, <strong style='color:#D9541A'>고른 것과 그 이유를 휴대폰 메모로 남기는 방법</strong>을 소개합니다. 메모가 몇 주 모이면 아이가 무엇에 마음이 가는지 아이와 함께 돌아볼 수 있어요. 오늘 저녁 바로 해 볼 수 있도록 간단하게 정리했습니다.</p><h2>결과지에서 온 놀이 제안, 고르는 건 아이</h2><p>플래너는 결과지에 나타난 아이의 인지적 특성을 바탕으로 <strong style='color:#1F4D2E'>놀이·활동카드를 자동으로 제안</strong>합니다. 제안은 출발점이에요. 그중 무엇을 할지는 아이가 고르고, 함께 놀고 돌아보는 일은 부모와 아이가 합니다.</p><p>카드가 아이를 대신 설명해 주지도, 재능을 정해 주지도 않아요. 아이가 직접 고르고 해 본 경험을 아이의 말로 하나씩 더해 가는 과정입니다.</p><h2>처음엔 두 가지만 들려주세요</h2><p>제안된 카드 가운데 <strong style='color:#D9541A'>두 가지만 골라 말로 들려주세요</strong>. 이 글에서 두 가지를 권하는 이유는 간단해요. 고른 놀이 하나와 고르지 않은 놀이 하나를 한 줄씩 적기 쉽고, 부모도 아이의 첫 반응에 집중하기 편하기 때문입니다. 익숙해지면 아이와 상의해 방법을 바꿔도 좋아요.</p><p>짝은 이렇게 지어 볼 수 있어요(창작 예시이며, 실제 제안 카드와는 다를 수 있어요). ‘그림자 인형극 / 상자 배 만들기’, ‘거실 보물찾기 / 소리 맞히기 놀이’, ‘블록으로 다리 만들기 / 그림 보고 이야기 이어 말하기’.</p><p>둘 다 싫다고 하면 “그럼 뭐 하고 싶어?”라고 물어 주세요. 그 대답도 그날의 메모가 됩니다.</p><h2>“왜?”는 한 번만, 그다음은 지켜보기</h2><p>이유는 한 번만 물어요. “그냥”이라고 해도 괜찮습니다. 그대로 적어 두면 돼요. 이유를 여러 번 묻는 대신 <strong style='color:#D9541A'>놀이를 시작하고 처음 몇 분 동안 무엇부터 하는지</strong> 봐 주세요. 손전등을 벽에 비춰만 보는지, 바로 토끼 그림자를 만드는지, 이야기부터 지어내는지요.</p><p>말로 한 이유와 실제로 한 행동을 함께 적어 두면, 나중에 다시 읽을 때 그날 장면을 떠올리기 좋아요.</p><h2>놀이가 끝나면 휴대폰 메모에 네 줄</h2><p>앱에 정해진 입력칸이 있다는 뜻이 아니라, 이 글에서 제안하는 메모 순서예요. 편한 곳에 아이와 함께 적어 보세요.</p><p>(창작 예시)</p><ol><li>고른 놀이: 그림자 인형극 (고르지 않은 놀이: 상자 배 만들기)</li><li>고른 이유: “불 끄면 재밌잖아.”</li><li>처음 한 행동: 손으로 토끼를 만들고 이름을 붙임</li><li>다음에 해 볼 것: “내일은 토끼가 배를 타게 할래.”</li></ol><p><img src='20261204-a-blog-body-1280x720-v2.png' alt='놀이를 마친 아이와 부모가 거실 바닥에 앉아 있는 사진 위의 네 줄 메모 창작 예시'></p><p><strong style='color:#D9541A'>고르지 않은 놀이도 함께 적어 두세요</strong>. 무엇을 지나쳤는지도 다음에 고를 때 참고할 수 있어요. 마지막 줄은 아이에게 직접 물어 아이의 말로 채워 보세요. 부모의 평가보다 아이의 다음 계획이 담기는 줄이 됩니다.</p><h2>아이 말은 그대로, 내 짐작은 따로</h2><p>적다 보면 “어두운 데서 하는 놀이를 좋아하나 봐”처럼 부모의 해석이 함께 들어갈 때가 있어요. 아이가 한 말은 따옴표 안에 그대로, 부모의 짐작은 물음표를 붙여 따로 적어 보세요.</p><p>예를 들어 ‘아이 말: “불 끄면 재밌잖아.” / 내 짐작: 어두운 데서 하는 놀이가 좋은가?’처럼요. 짐작은 결론이 아니라 다음 놀이에서 확인해 볼 질문으로 남겨 두면 됩니다.</p><h2>몇 주 뒤, 선택을 나란히 놓고 보기</h2><p>메모가 몇 개 모이면 아이와 함께 다시 읽어 보세요. ‘어두운 데서 하는 놀이를 자주 골랐네’, ‘만든 다음엔 꼭 이야기를 붙이네’처럼 반복되는 모습이 보일 수도 있고, 매번 다를 수도 있어요. 어느 쪽이든 있는 그대로 적어 두면 됩니다.</p><p>이건 아이를 한 유형으로 정하는 표가 아니라, <strong style='color:#1F4D2E'>다음에 함께 해 볼 놀이를 고르는 힌트</strong>예요. 메모가 많다고 재능이 정해지지 않고, 메모가 검사 결과를 바꾸지도 않습니다. 아이와 함께 고르고, 해 보고, 아이의 말로 다시 읽는 일을 이어 가 보세요.</p><p>오늘 저녁, 놀이 두 가지를 들려주고 <strong style='color:#D9541A'>아이가 고른 것과 그 이유를 첫 메모로</strong> 남겨 보세요.</p><p>(글 속 대화, 놀이 짝, 메모는 창작 예시입니다.)</p>",
+      "caption_ko": "놀이를 아이에게 고르게 해 보면, 무엇을 골랐는지와 함께 어떻게 고르는지도 지켜볼 수 있어요.\n\n플래너는 결과지에 나타난 아이의 인지적 특성을 바탕으로 놀이·활동카드를 자동으로 제안해요. 처음엔 그중 두 가지만 말로 들려주세요. 고른 것 하나, 고르지 않은 것 하나를 메모하기에도 간단해요.\n\n둘 다 싫다고 해도 괜찮아요. “그럼 뭐 하고 싶어?”에 대한 대답이 오늘의 메모가 돼요.\n\n메모 팁 하나. 아이가 한 말은 따옴표 안에 그대로, 부모의 짐작은 물음표를 붙여 따로 적어 두세요. 짐작은 다음 놀이에서 확인해 볼 질문으로 남겨요.\n\n몇 주 뒤 아이와 함께 다시 읽어 보면, 다음에 해 볼 놀이를 고르는 힌트가 될 수 있어요. 아이를 한 유형으로 정하는 기록은 아니에요.\n\n저장해 두고, 오늘 저녁 두 가지 놀이를 들려줘 보세요.\n\n(카드 속 대화와 메모는 창작 예시입니다.)",
+      "caption_en": "When you let your child choose the play, you can watch how they choose as well as what they pick.\n\nThe planner automatically suggests play and activity cards based on the cognitive traits in your child's report. To start, read just two of them aloud. One picked and one skipped play are simple to note down.\n\nIf your child says no to both, that's fine. Their answer to “Then what do you want to do?” becomes today's note.\n\nOne note tip: write your child's words exactly, in quotes, and write your own guess separately with a question mark. Keep the guess as a question to check in the next play.\n\nRead the notes again together a few weeks later. They may hint at what to try next. They are not a way to label your child.\n\nSave this, and offer two plays this evening.\n\n(Dialogue and notes on the cards are fictional examples.)",
+      "hashtags_ko": [
+        "#초등학부모",
+        "#놀이관찰",
+        "#아이와놀이",
+        "#놀이기록",
+        "#초등놀이",
+        "#엄마표놀이",
+        "#아빠표놀이",
+        "#필굿누비아"
+      ],
+      "hashtags_en": [
+        "#parenting",
+        "#playbasedlearning",
+        "#raisingkids",
+        "#kidsplay",
+        "#childobservation",
+        "#playideas",
+        "#NUVIA"
+      ],
+      "cards_ko": [
+        {
+          "filename": "20261204-a-play-choice-ko-01.png",
+          "exact_text": [
+            "초등 학부모 · 놀이 선택 관찰",
+            "아이가 고른 놀이엔",
+            "이유가 있어요",
+            "오늘, 그 이유를 물어봤나요?",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Eye-level wide shot, warm late-afternoon light, Korean living room, honey-wood floor, plain cream wall. A Korean girl about 7 (high ponytail, mustard-yellow cardigan, white T-shirt) kneels between a small flashlight on a cushion (left) and an open cardboard box boat with a paper sail (right), reaching for the flashlight with a decided smile. Her parent (late 30s, oatmeal sweater) sits at the right edge holding a plain smartphone, only its back visible. People fill the lower 45%. Upper area is calm wall for centered text: 27px Noto Sans KR Bold deep green #1F4D2E '초등 학부모 · 놀이 선택 관찰'; headline Noto Sans KR Black 96px deep green, two lines '아이가 고른 놀이엔' / '이유가 있어요', only '고른' in orange #E2621B; 35px deep green '오늘, 그 이유를 물어봤나요?'. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers faces or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, printed cards or worksheets, no panels, dark overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-ko-02-v2.png",
+          "exact_text": [
+            "결과지에서 온",
+            "놀이 제안",
+            "결과지의 인지적 특성을 바탕으로",
+            "놀이·활동카드가 자동으로 제안돼요.",
+            "그중 두 가지를 아이에게 들려주세요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Low-angle shot from rug level, soft morning window light. Foreground left: the same Korean girl about 7 (high ponytail, mustard-yellow cardigan), shoulder and ponytail softly out of focus, listening. Mid-ground right: her parent (oatmeal sweater) sits cross-legged facing the camera, reading ideas aloud from a plain smartphone held up so only its back faces the camera, with a warm expression. Upper-left 50% is a calm pale wall for left-aligned text at a 76px margin: Noto Sans KR Black 96px deep green #1F4D2E '결과지에서 온' / '놀이 제안', with '놀이 제안' in orange #E2621B; 35px deep green, three lines: '결과지의 인지적 특성을 바탕으로' / '놀이·활동카드가 자동으로 제안돼요.' / '그중 두 가지를 아이에게 들려주세요.'. No report sheets, scores, charts or badges. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers faces or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, printed cards or worksheets, no panels, dark overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-ko-03-v2.png",
+          "exact_text": [
+            "창작 예시",
+            "고르지 않은 것도",
+            "기록이에요",
+            "고른 놀이",
+            "그림자 인형극",
+            "고르지 않은 놀이",
+            "상자 배 만들기",
+            "지나친 놀이도 적어 두고,",
+            "다음에 고를 때 참고해요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Top-down overhead shot (about 80 degrees) of a honey-wood floor in warm afternoon light, divided into left and right halves by a long cushion. Left half: the same Korean girl about 7 (high ponytail, mustard-yellow cardigan), seen from above, holding a small flashlight and making a hand shape. Right half: an untouched open cardboard box boat with a paper sail. The top 30% is plain floorboards for text. Top-left label, 27px orange #E2621B: '창작 예시'. Centered headline, Noto Sans KR Black 96px deep green #1F4D2E: '고르지 않은 것도' / '기록이에요', with '고르지 않은' in orange. In the middle band, text sits directly on the floor in each half: left '고른 놀이' (28px bold orange) above '그림자 인형극' (34px bold deep green); right '고르지 않은 놀이' (28px bold orange) above '상자 배 만들기' (34px bold deep green). Lower center, 35px deep green: '지나친 놀이도 적어 두고,' / '다음에 고를 때 참고해요.'. No phone. All text, faces and hands stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers the face or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No screens or app UI, no paper notebook, printed cards or worksheets, no panels, dark overlays, arrows, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-ko-04-v2.png",
+          "exact_text": [
+            "창작 예시",
+            "“왜 이거 골랐어?”",
+            "한 번만 물어요",
+            "“불 끄면 재밌잖아.”",
+            "‘그냥’도 그대로 남겨요.",
+            "처음 몇 분, 무엇부터 하는지 봐 주세요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Early evening, ceiling lights off, soft blue window light. Medium shot at child height from behind-left: a warm flashlight beam casts a clear hand-shadow rabbit on the cream wall at mid-frame. The same Korean girl about 7 (high ponytail, mustard-yellow cardigan), in 3/4 profile at the lower right, makes the rabbit with both hands, delighted. Her parent smiles behind her. No phone. The upper 45% is dim calm wall for centered text in warm cream #FFF4E0 with light orange #F28A3C accent: 27px label '창작 예시'; Noto Sans KR Black 92-96px '“왜 이거 골랐어?”' / '한 번만 물어요', with '한 번만' in accent; 42px bold '“불 끄면 재밌잖아.”'; 35px '‘그냥’도 그대로 남겨요.' / '처음 몇 분, 무엇부터 하는지 봐 주세요.'. Text never covers the shadow rabbit, faces or hands. Use only natural dimness, never a rectangular overlay. All text, faces and hands stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No screens or app UI, no paper notebook, printed cards or worksheets, no panels, doodles, logos, prices, URLs or extra words. Render Korean and curly quotes exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-ko-05-v2.png",
+          "exact_text": [
+            "메모 예시",
+            "아이 말은 그대로,",
+            "내 짐작은 따로",
+            "아이 말 · “불 끄면 재밌잖아.”",
+            "내 짐작 · 어두운 데서 하는 놀이가 좋은가?",
+            "짐작은 물음표로 남기고, 다음 놀이에서 확인해요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Close-up with shallow depth of field at a kitchen table at dusk under a warm pendant light. Lower-right foreground: a parent's hands (oatmeal sweater cuffs) hold a plain smartphone in a sage-green case, seen strictly from its back, thumb resting on the edge. Background, softly blurred: the same Korean girl about 7 (high ponytail, mustard-yellow cardigan) talking with her hands, a flashlight beside her. Upper 55% is a calm warm wall for left-aligned text at a 76px margin: 27px orange #E2621B label '메모 예시'; Noto Sans KR Black 96px deep green #1F4D2E '아이 말은 그대로,' / '내 짐작은 따로', with '그대로' in orange; two rows directly on the photo, 34px with bold orange labels and deep green text: '아이 말 · “불 끄면 재밌잖아.”' and '내 짐작 · 어두운 데서 하는 놀이가 좋은가?'; then 30px deep green '짐작은 물음표로 남기고, 다음 놀이에서 확인해요.'. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers faces or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screen or app UI, no paper notebook, printed cards or worksheets, no panels, dark overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-ko-06-v2.png",
+          "exact_text": [
+            "몇 주 뒤,",
+            "선택을 나란히",
+            "고른 놀이 · 고른 이유",
+            "처음 한 행동 · 다음에 해 볼 것",
+            "재능을 정하는 표가 아니라,",
+            "다음 놀이를 고르는 힌트예요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Side view in soft late-morning light on a sunny apartment balcony with plants. The same Korean girl about 7 (high ponytail, mustard-yellow cardigan) and her parent (oatmeal sweater) sit close on a low wooden bench in the right half, looking together at a plain smartphone the parent holds; the camera sees only its back. The finished cardboard boat and the flashlight lie on the floor in front. Left 50% is calm bright wall and sky for left-aligned text at a 76px margin: Noto Sans KR Black 96px deep green #1F4D2E '몇 주 뒤,' / '선택을 나란히', with '나란히' in orange #E2621B; 32px bold deep green '고른 놀이 · 고른 이유' / '처음 한 행동 · 다음에 해 볼 것'; lower 35px deep green '재능을 정하는 표가 아니라,' / '다음 놀이를 고르는 힌트예요.'. No report sheets, charts or badges. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers faces or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, printed cards or worksheets, no panels, dark overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        }
+      ],
+      "cards_en": [
+        {
+          "filename": "20261204-a-play-choice-en-01-v2.png",
+          "exact_text": [
+            "For parents of elementary kids",
+            "The play",
+            "they pick",
+            "has a reason",
+            "Did you ask about it today?",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Same scene as the KO cover: eye-level wide shot, warm late-afternoon Korean living room, honey-wood floor, cream wall. A Korean girl about 7 (high ponytail, mustard-yellow cardigan) kneels between a flashlight on a cushion (left) and a cardboard box boat with a paper sail (right), reaching for the flashlight with a decided smile. Her parent (oatmeal sweater) sits at the right edge holding a plain smartphone, only its back visible. People fill the lower 45%. Centered text on the calm upper wall: 27px bold deep green #1F4D2E 'For parents of elementary kids'; heavy sans (Noto Sans Black) 96px deep green, three lines 'The play' / 'they pick' / 'has a reason', with only 'pick' in orange #E2621B; 35px 'Did you ask about it today?'. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers faces or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no paper notebook, printed cards, panels, overlays, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-en-02-v2.png",
+          "exact_text": [
+            "Play ideas",
+            "from the report",
+            "Play and activity cards are suggested",
+            "automatically based on the cognitive",
+            "traits in the report. Read two aloud",
+            "to your child.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Low-angle shot from rug level in soft morning light. Foreground left: the same Korean girl about 7 (high ponytail, mustard-yellow cardigan), softly out of focus, listening. Mid-ground right: her parent (oatmeal sweater), cross-legged and facing the camera, reads aloud from a plain smartphone held so only its back faces the camera. Upper-left 50% is a calm pale wall for left-aligned text at a 76px margin: heavy sans 96px deep green #1F4D2E 'Play ideas' / 'from the report', with 'Play ideas' in orange #E2621B; 35px deep green, four lines 'Play and activity cards are suggested' / 'automatically based on the cognitive' / 'traits in the report. Read two aloud' / 'to your child.'. No report sheets, scores or badges. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no paper notebook, printed cards, panels, overlays, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-en-03-v2.png",
+          "exact_text": [
+            "Fictional example",
+            "What they skip",
+            "counts too",
+            "Picked",
+            "Shadow puppets",
+            "Not picked",
+            "Cardboard boat",
+            "Jot down the one they skipped,",
+            "and look at it when choosing next.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Top-down overhead shot (about 80 degrees) of a honey-wood floor in warm afternoon light, divided into halves by a long cushion. Left: the same Korean girl about 7 (high ponytail, mustard-yellow cardigan), holding a flashlight and making a hand shape. Right: an untouched cardboard box boat with a paper sail. Top 30% is plain floorboards for text. Top-left label, 27px orange #E2621B: 'Fictional example'. Centered heavy sans 96px deep green #1F4D2E: 'What they skip' / 'counts too', with 'skip' in orange. In the middle band, directly on the floor: left 'Picked' (28px bold orange) above 'Shadow puppets' (34px bold deep green); right 'Not picked' (28px bold orange) above 'Cardboard boat' (34px bold deep green). Lower center, 35px deep green: 'Jot down the one they skipped,' / 'and look at it when choosing next.'. No phone. All text, the face and hands stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No screens or app UI, no paper notebook, printed cards, panels, arrows, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-en-04-v2.png",
+          "exact_text": [
+            "Fictional example",
+            "“Why this one?”",
+            "Ask just once",
+            "“It’s more fun with the lights off.”",
+            "“Just because” is fine too.",
+            "Then watch what they do first.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Early evening, lights off, soft blue window light. Medium shot at child height from behind-left: a flashlight beam casts a hand-shadow rabbit on the cream wall at mid-frame. The same Korean girl about 7 (high ponytail, mustard-yellow cardigan), in 3/4 profile at the lower right, makes the rabbit with both hands, delighted. Her parent smiles behind her. No phone. The upper 45% is dim calm wall for centered text in warm cream #FFF4E0 with light orange #F28A3C accent: 27px label 'Fictional example'; heavy sans 92-96px '“Why this one?”' / 'Ask just once', with 'just once' in accent; 40px bold '“It’s more fun with the lights off.”'; 35px '“Just because” is fine too.' / 'Then watch what they do first.'. Text never covers the shadow, faces or hands. Use only natural dimness, never a rectangular overlay. All elements stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No screens or app UI, no notebook, printed cards, panels, doodles, logos, prices, URLs or extra words. Render English and curly quotes exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-en-05-v2.png",
+          "exact_text": [
+            "Note example",
+            "Their words,",
+            "your guess,",
+            "kept apart",
+            "Their words · “It’s more fun with the lights off.”",
+            "Your guess · Do they like playing in the dark?",
+            "Keep guesses as questions to check next play.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Close-up with shallow depth of field at a kitchen table at dusk under a warm pendant light. Lower-right foreground: a parent's hands (oatmeal sweater cuffs) hold a plain smartphone in a sage-green case, seen strictly from its back. Background, softly blurred: the same Korean girl about 7 (high ponytail, mustard-yellow cardigan) talking with her hands, a flashlight beside her. Upper 58% is a calm warm wall for left-aligned text at a 76px margin: 27px orange #E2621B label 'Note example'; heavy sans 96px deep green #1F4D2E 'Their words,' / 'your guess,' / 'kept apart', with 'kept apart' in orange; two rows, 32px with bold orange labels and deep green text: 'Their words · “It’s more fun with the lights off.”' and 'Your guess · Do they like playing in the dark?'; then 30px deep green 'Keep guesses as questions to check next play.'. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screen or app UI, no notebook, printed cards, panels, overlays, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-a-play-choice-en-06-v2.png",
+          "exact_text": [
+            "Weeks later,",
+            "line up",
+            "their picks",
+            "What they picked · Why",
+            "What they did first · What to try next",
+            "Not a chart that labels talent,",
+            "just a hint for the next play.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Side view in soft late-morning light on a sunny apartment balcony with plants. The same Korean girl about 7 (high ponytail, mustard-yellow cardigan) and her parent (oatmeal sweater) sit on a low wooden bench in the right half, looking at a plain smartphone the parent holds; the camera sees only its back. The cardboard boat and flashlight lie on the floor in front. Left 55% is calm wall and sky for left-aligned text at a 76px margin: heavy sans 96px deep green #1F4D2E 'Weeks later,' / 'line up' / 'their picks', with 'line up' in orange #E2621B; 30px bold deep green 'What they picked · Why' / 'What they did first · What to try next'; lower 35px deep green 'Not a chart that labels talent,' / 'just a hint for the next play.'. All text, faces, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers faces or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no notebook, printed cards, report, charts, panels, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        }
+      ]
+    },
+    {
+      "id": "D4-B-decision-reason-record",
+      "title_ko": "그때 왜 그렇게 정했더라?",
+      "title_en": "Why did I choose that again?",
+      "blog_title": "“그냥 그렇게 했어요” 대신, 내가 고른 이유를 남기는 결정 기록",
+      "blog_html": "<p><img src='20261204-b-blog-cover-1280x720.png' alt='저녁 무렵 유리창 앞에서 휴대폰을 들고 생각에 잠긴 대학생'></p><p>조별 과제 첫 회의에서 “역할부터 나눌까, 같이 초안부터 쓸까?”를 두고 잠시 고민한 적이 있나요? 몇 주 뒤 누군가 “그때 왜 그렇게 했어?”라고 물으면, 결과는 떠올라도 그때의 이유는 바로 생각나지 않을 때가 있습니다.</p><p>이 글은 결정한 순간을 <strong style='color:#C8452F'>휴대폰 메모 다섯 줄</strong>로 남기고, 2주 뒤 다시 읽으며 내가 어떻게 판단하는지 돌아보는 방법을 다룹니다. 앱에 정해진 양식이 있다는 뜻이 아니라, 이 글에서 제안하는 메모 순서예요.</p><h2>결과지에서 온 활동카드, 고르는 것부터 결정</h2><p>플래너는 결과지에 나타난 인지적 특성을 바탕으로 활동카드를 자동으로 제안합니다. 그중 무엇을 해 볼지 <strong style='color:#1B2A4A'>고르는 것부터가 나의 결정</strong>이에요. 인지적 특성은 나를 규정하는 답이 아니라, 활동 방식을 고를 때 참고하는 맥락입니다.</p><p>카드를 고르고, 해 보고, 내 말로 적고, 다시 읽는 일은 내가 합니다. 아래 다섯 줄은 그 과정을 남기는 한 가지 방법이에요.</p><h2>결정 메모 다섯 줄</h2><p>이 메모는 <strong style='color:#C8452F'>결과가 나오기 전, 결정한 날 적는 것</strong>을 권해요. 그날 적어 두면 무엇을 보고 골랐는지를 그 시점의 내 말로 남길 수 있고, 나중에 결과와 나란히 놓고 비교할 수 있습니다. 창작 예시로 적어 보면 이렇습니다.</p><p>(창작 예시)</p><ol><li>상황: 조별 과제 첫 회의</li><li>고민한 선택지: 역할부터 나누기 / 다 같이 초안부터 쓰기</li><li>고른 것과 이유: 초안부터. 지난 과제에서 각자 쓴 부분이 이어지지 않았기 때문</li><li>실제로 한 일: 첫날 함께 목차와 첫 문단을 씀</li><li>다시 한다면: (2주 뒤에 채우기)</li></ol><p>두 번째 줄에는 실제로 고민한 선택지를 두 개 이상 적어요. 하나만 적으면 무엇과 비교해서 골랐는지가 남지 않습니다.</p><h2>결과보다 이유가 남아야 하는 까닭</h2><p><strong style='color:#5B6478'>결과만 남긴 메모</strong>: “초안을 같이 썼다.”<br><strong style='color:#C8452F'>이유까지 남긴 메모</strong>: “지난번 각자 쓴 파트가 안 맞아서, 첫날은 함께 쓰기로 했다.”</p><p>앞 문장은 누가 썼어도 같은 문장이지만, 뒤 문장에는 내가 무엇을 보고 판단했는지가 들어 있습니다. 숫자나 성과를 지어내지 말고, 실제로 있었던 일과 그때 생각한 이유만 적어요.</p><p><img src='20261204-b-blog-body-1280x720-v2.png' alt='세미나실 테이블에서 이야기하는 대학생들 사진 위의 결과만 남긴 메모와 이유까지 남긴 메모 비교 창작 예시'></p><h2>2주 뒤, 다섯 번째 줄 채우기</h2><p>정해 둔 날 메모를 다시 열어 ‘다시 한다면’을 채웁니다. 잘했다·못했다를 채점하는 대신 세 가지로 나눠 보세요.</p><ul><li>유지할 것: 첫날 함께 목차 정하기</li><li>바꿀 것: 문단은 나눠서 쓰기</li><li>다음에 시험할 것: 중간 점검 날짜를 미리 잡기</li></ul><p>이 줄은 <strong style='color:#C8452F'>다음 선택에 가져갈 방법</strong>을 적는 칸이에요. 결과가 좋았든 아쉬웠든, 다음에 무엇을 그대로 두고 무엇을 바꿀지가 남으면 충분합니다.</p><h2>실제 경험과 연습은 나눠 적기</h2><p>수업 과제나 동아리처럼 실제로 겪은 결정은 실제 경험으로 적고, 연습 삼아 해 본 가상 상황은 ‘연습’이라고 표시해 따로 적어 두세요. <strong style='color:#1B2A4A'>연습은 연습한 사실로만</strong> 돌아보면, 나중에 경험을 설명할 때 실제 있었던 일과 섞지 않을 수 있습니다.</p><h2>쌓이면 보이는 나의 판단 방식</h2><p>결정 메모를 여러 개 나란히 읽으면 ‘나는 정보를 먼저 모으는 편이구나’, ‘사람 사이 문제를 먼저 따지는구나’ 같은 반복이 보일 수 있어요. 보이지 않아도 괜찮습니다. 반복이 보인다면 나를 한 유형으로 정하는 근거가 아니라, 다음 선택을 정할 때 참고할 단서로 써 보세요.</p><p>이렇게 남긴 이유는 면접이나 자기소개에서 “왜 그렇게 판단했나요?”라는 질문을 받았을 때 떠올려 볼 수 있는 실제 재료가 됩니다. 결과를 보장하는 방법은 아니지만, 내 선택을 내 말로 설명할 때 참고할 수 있어요.</p><p>오늘 내린 작은 결정 하나를 골라, <strong style='color:#C8452F'>고민한 선택지 두 개와 고른 이유</strong>부터 적어 보세요.</p><p>(글 속 상황과 메모는 창작 예시입니다.)</p>",
+      "caption_ko": "결정은 순간이지만, 몇 주 뒤엔 그때의 이유가 바로 떠오르지 않을 때가 있어요.\n\n플래너는 결과지에 나타난 내 인지적 특성을 바탕으로 활동카드를 자동으로 제안해요. 그중 무엇을 해 볼지 고르는 순간이 첫 번째 결정이에요.\n\n팁 하나. 결과가 나오기 전, 결정한 날 바로 적어 두세요. 무엇을 보고 골랐는지 그 시점의 내 말로 남고, 나중에 결과와 나란히 비교할 수 있어요. ‘다시 한다면’ 줄은 비워 두고 2주 뒤 다시 열 날을 정해 두세요.\n\n연습 삼아 해 본 가상 상황은 ‘연습’이라고 표시해 따로 적어요. 실제 경험과 나눠 두면 나중에 설명할 때 둘을 섞지 않을 수 있어요.\n\n결과를 보장하는 방법은 아니지만, “왜 그렇게 했나요?”라는 질문에 내 메모를 참고해 답해 볼 수 있어요.\n\n저장해 두고, 오늘 내린 작은 결정 하나를 다섯 줄로 남겨 보세요.\n\n(카드 속 문장과 메모는 창작 예시입니다.)",
+      "caption_en": "A decision takes a moment, but a few weeks later the reason behind it may not come back right away.\n\nThe planner automatically suggests activity cards based on the cognitive traits in your report. Picking one to try is your first decision.\n\nOne tip: write it down on the day you decide, before you know how it turns out. Your reason stays in your own words from that moment, so you can set it next to the result later. Leave 'If I did it again' blank and set a day two weeks out to come back.\n\nMark practice scenarios as 'practice' and note them separately. Keeping them apart from real experience means you won't mix the two when you explain yourself later.\n\nThis won't guarantee any outcome, but you can use your own notes when someone asks, “Why did you do it that way?”\n\nSave this, and write up one small decision from today in five lines.\n\n(Sentences and notes on the cards are fictional examples.)",
+      "hashtags_ko": [
+        "#대학생",
+        "#취업준비",
+        "#결정기록",
+        "#자기성찰",
+        "#경험정리",
+        "#진로고민",
+        "#조별과제",
+        "#필굿누비아"
+      ],
+      "hashtags_en": [
+        "#collegestudents",
+        "#jobsearch",
+        "#decisionmaking",
+        "#selfreflection",
+        "#careerplanning",
+        "#groupproject",
+        "#NUVIA"
+      ],
+      "cards_ko": [
+        {
+          "filename": "20261204-b-decision-ko-01.png",
+          "exact_text": [
+            "대학생 · 취업준비 · 결정 기록",
+            "그때 왜 그렇게",
+            "정했더라?",
+            "다음의 나를 위해 이유를 남겨요",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Blue hour, eye level, a quiet university study lounge with a tall glass wall and soft city lights. A Korean person in their early 20s (short wavy hair, charcoal hoodie, canvas tote) sits on a low bench in the lower-right third, holding a plain smartphone loosely, only its back visible, looking up thoughtfully. Upper 50% is calm wall and window reflection for centered text in warm white #FFF8F0 with coral #E8604C accent (use navy #1B2A4A instead if the area renders bright): 27px bold '대학생 · 취업준비 · 결정 기록'; Noto Sans KR Black 96px '그때 왜 그렇게' / '정했더라?', with only '왜' in coral; 35px '다음의 나를 위해 이유를 남겨요'. Never a rectangular overlay. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped, and text never covers the face or hands. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, planner book, printed sheets, panels, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-ko-02-v2.png",
+          "exact_text": [
+            "결과지에서 온",
+            "활동카드 하나",
+            "인지적 특성을 바탕으로 자동 제안된 카드 중",
+            "하나를 내가 골라요.",
+            "고르는 순간이 첫 번째 결정이에요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Bright morning, low side angle at table height, a small studio kitchen table by a window with a coffee mug. The same Korean person in their early 20s (short wavy hair, cream knit sweater) sits in the upper-right area, thumb poised over a plain smartphone held so the camera sees only its back, focused and deciding. Lower 50% is calm light-wood tabletop and pale wall for left-aligned text at a 76px margin: Noto Sans KR Black 96px navy #1B2A4A '결과지에서 온' / '활동카드 하나', with '활동카드' in coral #E8604C; 35px navy, three lines '인지적 특성을 바탕으로 자동 제안된 카드 중' / '하나를 내가 골라요.' / '고르는 순간이 첫 번째 결정이에요.'. No report sheets, scores, percentages or badges. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper cards, notebook, printed sheets, panels, overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-ko-03-v2.png",
+          "exact_text": [
+            "제안하는 메모 순서",
+            "결정 메모",
+            "다섯 줄",
+            "1  상황",
+            "2  고민한 선택지",
+            "3  고른 것과 이유",
+            "4  실제로 한 일",
+            "5  다시 한다면",
+            "결과가 나오기 전, 결정한 날 적어요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Golden hour in a campus courtyard with a long wooden bench and softly blurred trees. The same Korean person in their early 20s (short wavy hair, charcoal hoodie) sits in the right third in side profile, typing with both thumbs on a plain smartphone; the camera sees only the phone's back and edge. Left 58% is calm blurred stone wall and sky for left-aligned text at a 76px margin: 27px coral #E8604C label '제안하는 메모 순서'; Noto Sans KR Black 96px navy #1B2A4A '결정 메모' / '다섯 줄', with '다섯 줄' in coral; numbered list at 34px (numbers bold coral, words navy) '1  상황' / '2  고민한 선택지' / '3  고른 것과 이유' / '4  실제로 한 일' / '5  다시 한다면'; 28px navy '결과가 나오기 전, 결정한 날 적어요.'. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, printed checklist, panels, overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-ko-04-v2.png",
+          "exact_text": [
+            "창작 예시",
+            "결과 말고",
+            "이유를 남겨요",
+            "결과만",
+            "“초안을 같이 썼다.”",
+            "이유까지",
+            "“지난번 파트가 안 맞아서,",
+            "첫날은 함께 쓰기로 했다.”",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Daylight, eye-level medium-wide shot in a seminar room: three Korean students in their early 20s (including the same person with short wavy hair, charcoal hoodie) talk around a table with coffee cups and one closed laptop, and one gestures while explaining. People occupy the lower 40% and faces are never covered. Upper 60% is a calm pale wall for text: 27px coral #E8604C label '창작 예시' top-left; centered Noto Sans KR Black 96px navy #1B2A4A '결과 말고' / '이유를 남겨요', with '이유' in coral; then two stacked rows left-aligned at 76px: '결과만' (28px bold grey-navy #5B6478) above '“초안을 같이 썼다.”' (34px navy); '이유까지' (28px bold coral) above '“지난번 파트가 안 맞아서,' / '첫날은 함께 쓰기로 했다.”' (34px navy). All text and faces stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No open laptop screens or app UI, no sticky notes, notebook, printed sheets, whiteboard writing, panels, arrows, doodles, logos, prices, URLs or extra words. Render Korean and curly quotes exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-ko-05-v2.png",
+          "exact_text": [
+            "메모 예시",
+            "‘다시 한다면’은",
+            "이렇게 채워요",
+            "유지할 것 · 첫날 함께 목차 정하기",
+            "바꿀 것 · 문단은 나눠서 쓰기",
+            "다음에 시험할 것 · 중간 점검 날짜 미리 잡기",
+            "잘했다·못했다 대신, 다음에 가져갈 방법을 적어요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Low-angle shot from below on a wide library staircase in afternoon light, with warm wood and plants. The same Korean person in their early 20s (short wavy hair, charcoal hoodie) sits on a step in the lower half, holding a plain smartphone at chest height with only its back (matte navy case) facing the camera, pausing to think. Upper 52% is calm wall and high windows for left-aligned text at a 76px margin: 27px coral #E8604C label '메모 예시'; Noto Sans KR Black 96px navy #1B2A4A '‘다시 한다면’은' / '이렇게 채워요', with '이렇게 채워요' in coral; three rows at 32px (labels bold coral, rest navy) '유지할 것 · 첫날 함께 목차 정하기' / '바꿀 것 · 문단은 나눠서 쓰기' / '다음에 시험할 것 · 중간 점검 날짜 미리 잡기'; 30px navy '잘했다·못했다 대신, 다음에 가져갈 방법을 적어요.'. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screen or app UI, no paper notebook, printed sheets, panels, overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-ko-06-v2.png",
+          "exact_text": [
+            "2주 뒤,",
+            "내 결정을",
+            "다시 읽어요",
+            "내가 무엇을 먼저 따지는지 보일 수 있어요.",
+            "다음 선택을 정할 때 참고해요.",
+            "AI활용 이미지"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Soft Sunday morning in a wide, airy frame: a bright window seat with sheer curtains and a plant. The same Korean person in their early 20s (short wavy hair, cream knit sweater) sits in the lower-right with knees up, reading a plain smartphone; the camera sees only its back; a small relaxed smile. Upper-left 50% is calm bright wall and curtain for left-aligned text at a 76px margin: Noto Sans KR Black 96px navy #1B2A4A '2주 뒤,' / '내 결정을' / '다시 읽어요', with '다시 읽어요' in coral #E8604C; 35px navy '내가 무엇을 먼저 따지는지 보일 수 있어요.' / '다음 선택을 정할 때 참고해요.'. No report, scores, badges or guarantee text. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, printed sheets, panels, overlays, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+        }
+      ],
+      "cards_en": [
+        {
+          "filename": "20261204-b-decision-en-01-v2.png",
+          "exact_text": [
+            "For students & job seekers",
+            "Why did I",
+            "choose that",
+            "again?",
+            "Leave the reason for your future self.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Same scene as the KO cover: blue hour, a university study lounge with a tall glass wall and city lights. A Korean person in their early 20s (short wavy hair, charcoal hoodie, canvas tote) sits on a low bench in the lower-right third, holding a plain smartphone with only its back visible, looking up thoughtfully. Centered text on the calm upper 50% in warm white #FFF8F0 with coral #E8604C accent (navy #1B2A4A if the area renders bright): 27px bold 'For students & job seekers'; heavy sans 96px 'Why did I' / 'choose that' / 'again?', with only 'Why' in coral; 35px 'Leave the reason for your future self.'. Never a rectangular overlay. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no notebook, printed sheets, panels, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-en-02-v2.png",
+          "exact_text": [
+            "A card from",
+            "your report",
+            "Activity cards are suggested automatically",
+            "based on your cognitive traits.",
+            "Picking one is your first decision.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Bright morning, low side angle at table height, a small studio kitchen table by a window with a coffee mug. The same Korean person in their early 20s (short wavy hair, cream knit sweater) sits in the upper-right, thumb poised over a plain smartphone held so the camera sees only its back. Lower 50% is calm tabletop and pale wall for left-aligned text at a 76px margin: heavy sans 96px navy #1B2A4A 'A card from' / 'your report', with 'card' in coral #E8604C; 35px navy 'Activity cards are suggested automatically' / 'based on your cognitive traits.' / 'Picking one is your first decision.'. No report sheets, scores or badges. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no paper cards, notebook, panels, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-en-03-v2.png",
+          "exact_text": [
+            "Suggested note order",
+            "A decision note",
+            "in five lines",
+            "1  Situation",
+            "2  Options I weighed",
+            "3  What I chose and why",
+            "4  What I actually did",
+            "5  If I did it again",
+            "Write it on the day you decide, before the result.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Golden hour on a campus courtyard bench. The same Korean person in their early 20s (short wavy hair, charcoal hoodie) sits in the right third in side profile, typing on a plain smartphone; the camera sees only the phone's back and edge. Left 58% is calm blurred stone wall and sky for left-aligned text at a 76px margin: 27px coral #E8604C label 'Suggested note order'; heavy sans 96px navy #1B2A4A 'A decision note' / 'in five lines', with 'five lines' in coral; list at 34px (numbers bold coral, words navy) '1  Situation' / '2  Options I weighed' / '3  What I chose and why' / '4  What I actually did' / '5  If I did it again'; 28px navy 'Write it on the day you decide, before the result.'. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no notebook, printed checklist, panels, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-en-04-v2.png",
+          "exact_text": [
+            "Fictional example",
+            "Keep the reason,",
+            "not just",
+            "the result",
+            "Result only",
+            "“We wrote the draft together.”",
+            "With the reason",
+            "“Our parts didn’t fit last time,",
+            "so we wrote day one together.”",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Daylight, eye-level medium-wide shot in a seminar room: three Korean students in their early 20s (including the same person, charcoal hoodie) talk around a table with coffee cups and one closed laptop. People occupy the lower 38% and faces are never covered. Upper 62% is a calm pale wall for text: 27px coral #E8604C label 'Fictional example' top-left; centered heavy sans 96px navy #1B2A4A 'Keep the reason,' / 'not just' / 'the result', with 'reason' in coral; two stacked rows left-aligned at 76px: 'Result only' (28px bold grey-navy #5B6478) above '“We wrote the draft together.”' (32px navy); 'With the reason' (28px bold coral) above '“Our parts didn’t fit last time,' / 'so we wrote day one together.”' (32px navy). All text and faces stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No open laptop screens or app UI, no sticky notes, notebook, whiteboard writing, panels, arrows, doodles, logos, prices, URLs or extra words. Render English and curly quotes exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-en-05-v2.png",
+          "exact_text": [
+            "Note example",
+            "Filling in",
+            "the last line",
+            "Keep · Plan the outline together on day one",
+            "Change · Write sections separately",
+            "Try next · Set a midpoint check date early",
+            "Instead of good or bad, note what you’ll take forward.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Low-angle shot from below on a wide library staircase in afternoon light, with warm wood and plants. The same Korean person in their early 20s (short wavy hair, charcoal hoodie) sits on a step in the lower half, holding a plain smartphone at chest height with only its back (matte navy case) facing the camera, pausing to think. Upper 52% is calm wall and high windows for left-aligned text at a 76px margin: 27px coral #E8604C label 'Note example'; heavy sans 96px navy #1B2A4A 'Filling in' / 'the last line', with 'the last line' in coral; three rows at 32px (labels bold coral, rest navy) 'Keep · Plan the outline together on day one' / 'Change · Write sections separately' / 'Try next · Set a midpoint check date early'; 28px navy 'Instead of good or bad, note what you’ll take forward.'. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screen or app UI, no notebook, printed sheets, panels, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        },
+        {
+          "filename": "20261204-b-decision-en-06-v2.png",
+          "exact_text": [
+            "Two weeks later,",
+            "read your",
+            "choice again",
+            "You may start to see what you weigh first.",
+            "Use it as a reference for your next choice.",
+            "AI-assisted image"
+          ],
+          "imagegen_prompt": "Photorealistic full-bleed photo, exact 1080x1350 (4:5). Soft Sunday morning in a wide, airy frame: a bright window seat with sheer curtains and a plant. The same Korean person in their early 20s (short wavy hair, cream knit sweater) sits in the lower-right with knees up, reading a plain smartphone; the camera sees only its back; a small relaxed smile. Upper-left 50% is calm bright wall for left-aligned text at a 76px margin: heavy sans 96px navy #1B2A4A 'Two weeks later,' / 'read your' / 'choice again', with 'read' in coral #E8604C; 35px navy 'You may start to see what you weigh first.' / 'Use it as a reference for your next choice.'. No report, scores, badges or guarantee text. All text, the face, hands and the phone stay fully inside the frame (side margins at least 76px, top at least 90px), nothing clipped. Bottom-center small cream rounded pill with 24px dark text exactly 'AI-assisted image'. No Korean characters anywhere. No visible screens or app UI, no notebook, printed sheets, panels, doodles, logos, prices, URLs or extra words. Render English exactly as written."
+        }
+      ]
+    }
+  ],
+  "blog_images": [
+    {
+      "filename": "20261204-a-blog-cover-1280x720.png",
+      "size": "1280x720",
+      "exact_text": [
+        "아이가 고른 놀이,",
+        "그 이유를 물어봤나요?",
+        "AI활용 이미지"
+      ],
+      "imagegen_prompt": "Photorealistic full-bleed horizontal photo, exact 1280x720 (16:9). Early evening, lights off, wide side view of a Korean living room. A warm flashlight beam casts a hand-shadow rabbit on a large cream wall at left-center. A Korean girl about 7 (high ponytail, mustard-yellow cardigan) and her parent (oatmeal sweater) are seen from the side at the lower right, watching the shadow. An open cardboard box boat with a paper sail sits softly blurred in the lower-left foreground. Centered headline on the calm wall, Noto Sans KR Black 76px warm cream #FFF4E0: '아이가 고른 놀이,' / '그 이유를 물어봤나요?', with '고른' in light orange #F28A3C. Text never covers the shadow rabbit or faces. All elements stay inside the frame (margins at least 64px), nothing clipped. Bottom-center small cream rounded pill with 28px dark text exactly 'AI활용 이미지'. No rectangular overlay, no phone screens or app UI, no notebook, printed cards, panels, logos, prices, URLs or extra words. Render Korean exactly as written."
+    },
+    {
+      "filename": "20261204-a-blog-body-1280x720-v2.png",
+      "size": "1280x720",
+      "exact_text": [
+        "창작 예시 · 놀이 후 네 줄 메모",
+        "1  고른 놀이 · 그림자 인형극 (고르지 않은 놀이: 상자 배)",
+        "2  고른 이유 · “불 끄면 재밌잖아.”",
+        "3  처음 한 행동 · 손으로 토끼를 만들고 이름을 붙임",
+        "4  다음에 해 볼 것 · “내일은 토끼가 배를 타게 할래.”",
+        "AI활용 이미지"
+      ],
+      "imagegen_prompt": "Photorealistic full-bleed horizontal photo, exact 1280x720 (16:9). Eye-level wide shot of a Korean living room at dusk after play, under warm lamp light. In the lower 35%, the same Korean girl about 7 (high ponytail, mustard-yellow cardigan) and her parent (oatmeal sweater) sit on a honey-wood floor beside a finished cardboard boat and a flashlight, chatting. The parent holds a plain smartphone with only its back visible. The upper 60% is a calm cream wall for left-aligned text at a 72px margin, sitting directly on the wall: 24px bold orange #E2621B '창작 예시 · 놀이 후 네 줄 메모'; four lines at 30px (numbers and labels bold orange, rest deep green #1F4D2E) '1  고른 놀이 · 그림자 인형극 (고르지 않은 놀이: 상자 배)' / '2  고른 이유 · “불 끄면 재밌잖아.”' / '3  처음 한 행동 · 손으로 토끼를 만들고 이름을 붙임' / '4  다음에 해 볼 것 · “내일은 토끼가 배를 타게 할래.”'. All text, faces, hands and the phone stay inside the frame, nothing clipped, and text never covers faces. Bottom-center small cream rounded pill with 28px dark text exactly 'AI활용 이미지'. No visible screens or app UI, no paper notebook, printed cards, panels, overlays, arrows, doodles, logos, prices, URLs or extra words. Render Korean exactly as written."
+    },
+    {
+      "filename": "20261204-b-blog-cover-1280x720.png",
+      "size": "1280x720",
+      "exact_text": [
+        "그때 왜 그렇게 정했는지,",
+        "이유를 남겨 두세요",
+        "AI활용 이미지"
+      ],
+      "imagegen_prompt": "Photorealistic full-bleed horizontal photo, exact 1280x720 (16:9). Blue hour in a university study lounge with a long glass wall and soft city lights. A Korean person in their early 20s (short wavy hair, charcoal hoodie) stands by the glass in the right third, holding a plain smartphone with only its back visible, gazing out thoughtfully. Centered headline on the calm glass and wall, Noto Sans KR Black 76px warm white #FFF8F0: '그때 왜 그렇게 정했는지,' / '이유를 남겨 두세요', with '이유' in coral #E8604C. Text never covers the face or hands. All elements stay inside the frame (margins at least 64px), nothing clipped. Bottom-center small cream rounded pill with 28px dark text exactly 'AI활용 이미지'. No rectangular overlay, no visible screens or app UI, no notebook, panels, logos, prices, URLs or extra words. Render Korean exactly as written."
+    },
+    {
+      "filename": "20261204-b-blog-body-1280x720-v2.png",
+      "size": "1280x720",
+      "exact_text": [
+        "창작 예시",
+        "결과만 남긴 메모",
+        "“초안을 같이 썼다.”",
+        "이유까지 남긴 메모",
+        "“지난번 각자 쓴 파트가 안 맞아서,",
+        "첫날은 함께 쓰기로 했다.”",
+        "AI활용 이미지"
+      ],
+      "imagegen_prompt": "Photorealistic full-bleed horizontal photo, exact 1280x720 (16:9). Daylight, slightly elevated wide shot of a seminar room: three Korean students in their early 20s (including the person with short wavy hair, charcoal hoodie) sit around a table in the lower 38% with coffee cups and one closed laptop, mid-discussion; faces visible and never covered. The upper 58% is a calm pale wall split into two text columns at the same baseline, with no boxes: 22px coral #E8604C label '창작 예시' top-left; left column '결과만 남긴 메모' (28px bold grey-navy #5B6478) above '“초안을 같이 썼다.”' (34px navy #1B2A4A); right column '이유까지 남긴 메모' (28px bold coral) above '“지난번 각자 쓴 파트가 안 맞아서,' / '첫날은 함께 쓰기로 했다.”' (34px navy). All text and faces stay inside the frame (margins at least 64px), nothing clipped. Bottom-center small cream rounded pill with 28px dark text exactly 'AI활용 이미지'. No open laptop screens or app UI, no sticky notes, notebook, printed sheets, whiteboard writing, panels, arrows, logos, prices, URLs or extra words. Render Korean and curly quotes exactly as written."
+    }
+  ],
+  "evidence_limits": [
+    "I read only the three listed files. I did no new web, Naver, Instagram, keyword or scientific research. Keyword volumes are unmeasured, and no study is cited or implied.",
+    "These two topics are core-axis practice articles about daily observation and choice. They are not education news, brain science or overseas-trend content, and they are not labelled as such.",
+    "I did not view any image, including the approved v3 sample. Colors and typography follow the rule text and earlier package records.",
+    "The product statement used is the rule-confirmed general flow (v2.6): report cognitive traits, then automatically suggested play/activity cards, then the user chooses and does, then notes and revisits in their own words. No suggestion UI, saved or filled records, sync, talent or career map, automatic analysis, pricing or outcomes are depicted or claimed. Device and test conditions are not mentioned.",
+    "The 4-line and 5-line notes and all play pairs are fictional examples and suggested note orders, not product fields or real suggestions.",
+    "Elementary scope: the copy names no age, test or D-CAS. Before publication, Codex or the user still needs to confirm that the program supports the depicted elementary use (preflight item 11).",
+    "Blog lengths are drafted toward the 1,400-2,200 character (excluding spaces) experimental target but were not machine-counted. Final QA must measure them, without padding.",
+    "No previous-6 card comparison was done; it remains required with the actual images. KO/EN pairs keep the same card order and meaning, with re-flowed EN line breaks.",
+    "Prompt sizes are requests to the image tool. Actual output must be checked for exactly 1080x1350 and 1280x720, for clipping, footer accuracy and absence of Korean glyphs in EN, through real visual QA with SHA256 recorded.",
+    "No 9:16 ad derivatives, ad launches, budgets or insights are part of this package."
+  ],
+  "approval_state": "All titles, blog text, captions, hashtags and image prompts are PROPOSED_NOT_USER_APPROVED. The user must still review the complete bundle with final images, hashes and sizes before anything is scheduled or published. Nothing in this response was produced, saved, scheduled or published."
+}
