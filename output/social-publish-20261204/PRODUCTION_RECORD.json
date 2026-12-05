@@ -8,18 +8,29 @@
   "image_execution": "Codex using builtin image_gen, not CLI/API fallback",
   "new_generation_prompt_record": "ACTUAL_IMAGE_PROMPTS.json",
   "selected_assets": "SELECTED_ASSETS.json",
-  "technical_export": "Uniform aspect-preserving resize; edge pixels extended into ratio gutters. No product UI/text redrawing or face stretching.",
-  "reused_images": ["a-play-choice-ko-01.png", "b-decision-ko-01.png", "a-play-choice-ko-02.png"],
+  "technical_export": "Uniform aspect-preserving scale-to-cover and crop. No edge padding, smearing, text redraw or face stretch. Portrait3:4 images get 20px upward offset to preserve full AI labels. A KO3 AI edit moves top label and footer inward; all words unchanged.",
+  "reused_images": [
+    "a-play-choice-ko-01.png",
+    "b-decision-ko-01.png",
+    "a-play-choice-ko-02.png"
+  ],
   "reused_prompt_source": "output/social-nextday-20261204/CLAUDE_EDITORIAL_PACKAGE.json; image prompts already generated before revised package. Same substantive cover and A KO2 copy.",
-  "earlier_new_cards": ["20261204-a-play-choice-ko-03-v2.png", "20261204-a-play-choice-ko-04-v2.png", "20261204-a-play-choice-en-03-v2.png", "20261204-a-play-choice-en-04-v2.png"],
+  "earlier_new_cards": [
+    "20261204-a-play-choice-ko-03-v2.png",
+    "20261204-a-play-choice-ko-04-v2.png",
+    "20261204-a-play-choice-en-03-v2.png",
+    "20261204-a-play-choice-en-04-v2.png"
+  ],
   "earlier_new_cards_prompt_source": "FINAL_EDITORIAL_PACKAGE.json imagegen_prompt, with exact language footer and single-card constraints. Complete tool-call augmentation is retained in chat history, not independently reconstructed as an exact prompt log.",
   "interruption_recovery": "Interrupted generation batch had saved only A EN2. Existing files were inventoried before retrying missing jobs; all remaining images saved and decoded.",
   "dimension_qa": "DIMENSION_QA.json: all 28 selected assets have matching hashes and exact intended pixel dimensions",
   "visual_qa_codex": "Viewed 4 six-card contact sheets and blog four-image contact sheet, with selected full-size checks. Text, language footer, clipping, claims and channel-specific layout reviewed.",
-  "external_visual_review": "visual-receipts/; response pending at time this record was written",
+  "external_visual_review": "Final full28 images + previous6 archived posts reviewed by actual Claude session04cb9ac0-a93f-4013-b452-f7124055a0ff; response-current, TECHNICAL_PASS_WITH_NOTES, zero blocking issues. CLAUDE_REPAIR_RECHECK.json. No user approval or publication inferred.",
   "approval": "NOT_USER_APPROVED",
   "publication": "NOT_PUBLISHED_NOT_SCHEDULED",
   "new_ad_spend": false,
   "product_or_student_data_modified": false,
-  "rule_change": "No new policy. Applied SOCIAL_CONTENT_RULES v2.9 and existing fullbundle approval gate. Updated existing automation package pointer to avoid execution of superseded queue."
+  "rule_change": "No new policy. Applied SOCIAL_CONTENT_RULES v2.9 and existing fullbundle approval gate. Updated existing automation package pointer to avoid execution of superseded queue.",
+  "safe_area_repair": "SAFE_AREA_REPAIR_PROMPT.txt; selected A KO3-v3 replaces v2; new hashes recorded and old hashes retained in SELECTED_ASSETS_BEFORE_CROP.json.",
+  "current_limitations": "Several feed cards have narrow top/footer margins; no clipped text. Separate 9:16 ad assets and overlay-safe-area QA are still required before paid use. Cosmetic image notes are retained in full Claude recheck."
 }

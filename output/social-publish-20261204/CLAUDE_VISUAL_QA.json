@@ -1,0 +1,70 @@
+{
+  "status": "TECHNICAL_READINESS_NOT_PASSED — copy, footers, language, claims and age framing pass; edge-stretch export artifacts found on several cards and need a content-identical re-export (or explicit user acceptance) before technical readiness can be signed off. NOT user-approved, NOT scheduled, NOT published.",
+  "files_read": [
+    "output/social-publish-20261204/FINAL_EDITORIAL_PACKAGE.json (all 486 lines)",
+    "output/social-publish-20261204/SELECTED_ASSETS.json (all; 28 assets, exists=true, sha256 listed)",
+    "output/social-publish-20261204/COPY_QA.json (all; blog A 1451, blog B 1277 chars excl. spaces)",
+    "output/social-publish-20261204/REVIEW.html (all; both blogs read in full, 4 captions + hashtags)",
+    "docs/marketing/SOCIAL_CONTENT_RULES.md (all 261 lines, read in two parts)"
+  ],
+  "images_viewed": [
+    "D4-A-play-choice-reason-ko-contact.jpg (6 cards)",
+    "D4-A-play-choice-reason-en-contact.jpg (6 cards)",
+    "D4-B-decision-reason-record-ko-contact.jpg (6 cards)",
+    "D4-B-decision-reason-record-en-contact.jpg (6 cards)",
+    "blogs-contact.jpg (A cover, A body v2, B cover, B body v2)",
+    "full-size: 20261204-a-play-choice-ko-01.png",
+    "full-size: 20261204-a-play-choice-ko-02-v2.png",
+    "full-size: 20261204-b-decision-ko-02-v2.png",
+    "full-size: 20261204-b-decision-ko-04-v2.png",
+    "full-size: 20261204-b-decision-en-01-v2.png",
+    "full-size: 20261204-b-decision-en-02-v2.png"
+  ],
+  "blocking_issues": [
+    {
+      "id": "EDGE-STRETCH-1",
+      "severity": "P2 visual (blocks technical readiness / ad-aware export per v2.9)",
+      "cards_confirmed_full_size": [
+        "20261204-b-decision-en-02-v2.png: left edge (~0–40px) has horizontally smeared plant and leaf pixels; right edge (~1040–1080px) has the sweater, window and wall extended as a vertical streak",
+        "20261204-b-decision-ko-02-v2.png: same pattern, with a smeared window and plant strip on the left and the sweater and wall column stretched on the right",
+        "20261204-b-decision-ko-04-v2.png: left-edge chair/wall smear strip; right-edge navy sweater stretched vertically"
+      ],
+      "cards_suspected_from_contact_or_faint": [
+        "20261204-a-play-choice-ko-01.png: faint vertical strip at the right edge near the shelf and plant (~1040–1080px)",
+        "Other B cards (ko-01, en-04, ko-06, en-06) show possible thin edge bands at contact-sheet scale. These were not confirmed full-size."
+      ],
+      "likely_cause": "The exact 1080x1350 export appears to have padded the native output by edge-pixel extension instead of a content-preserving crop or scale.",
+      "required_fix": "Re-export every card that has this artifact from the *-native.png using a content-identical crop or uniform scale to exactly 1080x1350, without edge-pixel padding. Keep all text inside the safe area. Then re-check all 24 IG cards and 4 blog images full-size at the edges, record new SHA256 values, and tell the user the hashes changed. This is not a redesign. Text, photo and layout stay the same."
+    }
+  ],
+  "nonblocking_notes": [
+    "Footers: every KO card and all 4 blog images show exactly 'AI활용 이미지', and every EN card shows exactly 'AI-assisted image'. All are in a cream pill at bottom-center and none are clipped.",
+    "No Korean glyphs were visible in any EN card, either at contact-sheet scale or in the two full-size EN cards checked.",
+    "No headline, body text, face, hand or phone is cut off on any card or blog image. All text sits inside the frame with readable contrast, including the dim A-04 scene in KO and EN.",
+    "No product UI was invented. Phones show their backs (case and camera visible) in all cards except A KO-02. In A KO-02 the phone faces the camera with a blank reflective screen and no text or UI, so it is not product UI. It does differ from the prompt's 'back only' wording; this is cosmetic.",
+    "B-04 (KO/EN) and the B blog body show one closed laptop with no screen. There are no paper notebooks, printed cards, worksheets, report sheets, scores, charts, logos, prices or URLs anywhere.",
+    "Channel-specific imagery passes: the blogs use separate 1280x720 covers and body images with their own scenes, not reused IG cards. The A blog cover is a shadow-rabbit side view. The B blog cover shows the person standing by glass, which differs from the IG B-01 seated bench shot.",
+    "Within each topic, card perspectives and information structures vary: cover, statement, split comparison, quote, labelled memo rows, numbered list, before/after comparison and closing reflection. This meets the minimum of 3 structure types. I did not compare these cards against the previous six published posts; that check is still outstanding per v1.5 and v1.6.",
+    "A KO-01 headline renders as '아이가 고른 놀이엔, / 이유가 있어요.' with a comma and period that are not in exact_text. The meaning is unchanged and this is cosmetic.",
+    "In A KO-03 the orange accent covers '고르지 않은 것도' rather than just '고르지 않은'. This is cosmetic.",
+    "EN headlines reflowed to 2 lines where the spec said 3 (A EN-01, B EN-01). They read well and nothing is clipped.",
+    "The B EN-02 body text looks lighter and somewhat smaller than its KO counterpart. It is legible at 1080 width but borderline at feed thumbnail size. This is optional to enlarge and not blocking.",
+    "The boat in the A blog body image is painted, with a life ring and bunting, unlike the plain boat in the IG cards. This continuity difference is acceptable for an independent blog image.",
+    "The B EN-01 background shows Namsan/N Seoul Tower. This is fine, but it signals a Korea setting to the EN audience.",
+    "Blog B is 1277 characters excluding spaces, below the experimental 1,400–2,200 range. Per v1.2 and the package, it should not be padded. The article is complete: it covers the scene, the five-line method, the reason-vs-result contrast, the 2-week follow-up, practice vs real, and pattern use, ending with one action. The shorter length is appropriate.",
+    "Blog A is 1451 characters, inside the experimental range."
+  ],
+  "copy_findings": [
+    "KO/EN correspondence: card order, examples and meaning match across all 12 pairs. EN wording is natural, with the main points preserved: Picked/Not picked, Ask just once, Their words/your guess, Keep/Change/Try next, and Two weeks later.",
+    "Image text matches the blog text and exact_text: the blog A four-line memo matches the A body image, and the B comparison quote ('지난번 각자 쓴 파트가 안 맞아서, 첫날은 함께 쓰기로 했다.') matches the B body image word for word. The IG B-04 quote is a shortened version ('지난번 파트가 안 맞아서'). This is acceptable and its EN counterpart matches it.",
+    "Captions add content not on the cards: the 'no to both' fallback, the quote and question-mark tip, writing on the day you decide, and practice vs real. They do not just re-list the cards, which satisfies I2. Each caption has one CTA (save and try tonight / today). Both carry a fictional-example disclaimer.",
+    "Product claim uses only the v2.6 confirmed flow: report cognitive traits → automatically suggested play/activity cards → user chooses and does → own notes and review. Memo formats are explicitly labelled as suggested note orders, not app fields ('앱에 정해진 입력칸이 있다는 뜻이 아니라', 'Suggested note order'). The copy avoids sync, a talent map, automatic analysis, self-intro auto-fill, prices and outcome guarantees.",
+    "Determinism guards are present: '재능을 정하는 표가 아니라' / 'Not a chart that labels talent', '메모가 검사 결과를 바꾸지도 않습니다', 'not a way to label your child', '나를 한 유형으로 정하는 근거가 아니라', and '결과를 보장하는 방법은 아니지만'.",
+    "Previous preflight corrections are applied: no hindsight-memory claim, no choice-overload claim, and B6 is softened to 'may start to see… reference'.",
+    "No privacy-warning copy, test-duration or device claims, D-CAS mention or price appear anywhere, which complies with the public-copy rules.",
+    "Age: Topic A targets elementary parents ('초등 학부모', 'parents of elementary kids') and shows a child of about 7 with no test named. Topic B targets university students and job seekers and shows people in their early 20s. No D-CAS is recommended for elementary. Still open (package preflight 11): confirm that the planner's play-card suggestion actually serves the depicted elementary use before publishing.",
+    "Minor EN wording: 'offer two plays this evening' (A EN caption) is slightly unnatural; an optional alternative is 'offer two play ideas this evening'. Not blocking.",
+    "This review did not cover keyword volume, source citations, or a comparison with the previous six posts. The package itself states that no research was done and makes no news or brain-science claims."
+  ],
+  "user_approval_required": true
+}
