@@ -6,8 +6,8 @@
   "promoVideos": {
     "ko": "proposal/videos/feelgood-promo-ko-v27.mp4",
     "en": "proposal/videos/feelgood-promo-en-v34.mp4",
-    "university-ko": "proposal/videos/feelgood-university-job-analysis-ko-v7.mp4?v=20261127-3",
-    "university-en": "proposal/videos/feelgood-university-job-analysis-en-v8.mp4"
+    "university-ko": "proposal/videos/dcas-result-guide-adult-ko.mp4",
+    "university-en": "proposal/videos/dcas-adult-user-guide-en.mp4"
   },
   "promoVideoLanguage": {
     "ko": "ko"
