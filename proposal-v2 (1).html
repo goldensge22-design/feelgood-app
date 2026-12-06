@@ -3074,7 +3074,7 @@ document.getElementById('universityProposalPanel').hidden = !isUniversityProposa
 document.getElementById('generalSchoolProposal').hidden = isUniversityProposal;
 document.getElementById('universityVideoCta').hidden = !isUniversityProposal;
 </script>
-<script src="proposal-v2/i18n/manifest.js?v=20261206-adult-university"></script>
+<script src="proposal-v2/i18n/manifest.js?v=20261206-university-intro"></script>
 <script>
 // 번역 데이터와 언어 설정은 proposal-v2/i18n/에서 관리합니다.
 
@@ -3104,7 +3104,7 @@ function updateProposalWalkthrough(lang) {
   } else {
     video.setAttribute('aria-labelledby', 'proposalAdultDemoTitle');
   }
-  const source = isKorean ? `proposal/videos/${koreanDemo}.mp4` : I18N_CONFIG.promoVideos['university-en'];
+  const source = isKorean ? `proposal/videos/${koreanDemo}.mp4` : I18N_CONFIG.adultUserGuideVideo;
   if (video.getAttribute('src') !== source) {
     video.pause();
     video.poster = isKorean ? `proposal/images/${koreanDemo}.jpg` : 'proposal/images/dcas-adult-user-guide-en.jpg';
@@ -3144,6 +3144,7 @@ function updateDcasResultGuides(lang) {
   if (guideLanguage === 'en' && !document.getElementById('sec-school').classList.contains('active')) return;
   dcasResultGuides.append(dcasResultGuideTemplates[guideLanguage].content.cloneNode(true));
   const section = dcasResultGuides.firstElementChild;
+  if (isUniversityProposal) section.querySelector('#dcasAdultGuideTitle')?.closest('article').remove();
   const adminLink = section.querySelector('[data-education-admin-link]');
   if (adminLink) adminLink.href = educationAdminEnglishVideo;
   const adminVideo = section.querySelector('[data-education-admin-film]');
@@ -3548,10 +3549,11 @@ function updateHeroPromoVideo(lang) {
     : (languageMap[lang] || I18N_CONFIG.defaultPromoVideoLanguage || 'en');
   var nextSource = configuredVideos[videoLanguage];
   var assessmentVideo = document.getElementById('assessmentPromoVideo');
-  if (assessmentVideo && nextSource && assessmentVideo.dataset.currentSource !== nextSource) {
+  var assessmentSource = configuredVideos[languageMap[lang] || I18N_CONFIG.defaultPromoVideoLanguage || 'en'];
+  if (assessmentVideo && assessmentSource && assessmentVideo.dataset.currentSource !== assessmentSource) {
     assessmentVideo.pause();
-    assessmentVideo.dataset.currentSource = nextSource;
-    assessmentVideo.src = nextSource;
+    assessmentVideo.dataset.currentSource = assessmentSource;
+    assessmentVideo.src = assessmentSource;
     assessmentVideo.load();
   }
   var kicker = document.getElementById('heroPromoKicker');

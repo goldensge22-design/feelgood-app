@@ -1050,8 +1050,8 @@ window.LANG.en = {
   "hero_video_aria": "FeelGood brand film",
   "nv_verify_test": "Assessment",
   "univ_nav_school": "🎓 University Proposal",
-  "univ_video_title": "See the university career-design journey",
-  "univ_video_desc": "Discover the student growth path from D-CAS to the Strengths Storyboard, PLANNER, job experience, and the AI Personal Statement.",
+  "univ_video_title": "D-CAS Introduction for Universities",
+  "univ_video_desc": "See what D-CAS measures, how to read an adult report, and how the results can guide learning and career exploration.",
   "univ_title": "Turn assessment results into a strengths story,<br>and the story into evidence of action",
   "univ_lede": "The journey does not end with reading a D-CAS report. Students structure experiences where their strengths appeared in a storyboard, then record next actions and reflections in NUVIA PLANNER to build evidence they can use in career preparation.",
   "univ_story_title": "Strengths Storyboard",

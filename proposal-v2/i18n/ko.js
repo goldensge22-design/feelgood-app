@@ -1050,8 +1050,8 @@ window.LANG.ko = {
   "hero_video_aria": "FeelGood 홍보영상",
   "nv_verify_test": "검사",
   "univ_nav_school": "🎓 대학교 제안",
-  "univ_video_title": "대학교 진로·직무 설계를 영상으로 만나보세요",
-  "univ_video_desc": "D-CAS에서 강점 스토리보드, PLANNER, 직무 경험과 AI 자소서까지 이어지는 대학생 성장 경로를 소개합니다.",
+  "univ_video_title": "대학교용 D-CAS 소개",
+  "univ_video_desc": "D-CAS가 살펴보는 인지 영역과 성인 결과지 읽는 법, 결과를 학습과 진로 탐색에 활용하는 방법을 소개합니다.",
   "univ_title": "검사 결과를 강점의 이야기로,<br>강점의 이야기를 실행의 근거로",
   "univ_lede": "D-CAS 결과를 읽는 데서 끝내지 않습니다. 학생은 자신의 강점이 드러난 경험을 스토리보드로 구조화하고, NUVIA PLANNER에서 다음 행동과 회고를 기록해 취업 준비에 활용할 수 있는 근거를 만듭니다.",
   "univ_story_title": "강점 스토리보드",
