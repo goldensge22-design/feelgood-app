@@ -1611,6 +1611,10 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
   </div>
   <section class="proposal-walkthrough" aria-labelledby="proposalWalkthroughTitle">
     <h2 id="proposalWalkthroughTitle" data-i18n="walkthrough_video">데모 영상 보기</h2>
+    <div id="proposalAdultDemoDescription" lang="en" dir="ltr" hidden>
+      <h3 id="proposalAdultDemoTitle">For Universities · D-CAS Adult User Guide</h3>
+      <p>Follow the D-CAS assessment, results, NUVIA career tools, and Planner. See how activity records become a strengths story students can use in an interview.</p>
+    </div>
     <video id="proposalWalkthroughVideo" controls playsinline preload="none" data-i18n-aria-label="walkthrough_video" aria-label="데모 영상 보기"></video>
     <div class="walkthrough-actions">
       <a class="btn-navy" id="walkthroughReport" target="_blank" rel="noopener noreferrer" data-i18n="walkthrough_report">결과지 체험</a>
@@ -3094,6 +3098,12 @@ function updateProposalWalkthrough(lang) {
   const isKorean = lang === 'ko';
   const koreanDemo = `FeelGood_NUVIA_${walkthrough.audience}_Walkthrough_KO_v4`;
   const video = document.getElementById('proposalWalkthroughVideo');
+  document.getElementById('proposalAdultDemoDescription').hidden = isKorean;
+  if (isKorean) {
+    video.removeAttribute('aria-labelledby');
+  } else {
+    video.setAttribute('aria-labelledby', 'proposalAdultDemoTitle');
+  }
   const source = isKorean ? `proposal/videos/${koreanDemo}.mp4` : I18N_CONFIG.promoVideos['university-en'];
   if (video.getAttribute('src') !== source) {
     video.pause();
