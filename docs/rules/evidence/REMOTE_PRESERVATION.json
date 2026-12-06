@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-06",
+  "repository": "goldensge22-design/feelgood-app",
+  "branch": "codex/rule-execution-20261206",
+  "verifiedRemoteSha": "b9284ad1b404e94c1dad413f17c03ce523db4ddb",
+  "sourceCommit": "b9284ad1b404e94c1dad413f17c03ce523db4ddb",
+  "remoteUrl": "https://github.com/goldensge22-design/feelgood-app/commit/b9284ad1b404e94c1dad413f17c03ce523db4ddb",
+  "gitHubPreservation": "verified",
+  "claudeStaticReview": "PASS",
+  "claudeSession": "f220aeaa-03c2-4865-a656-4db8871fb636",
+  "ciRun": 47599366246,
+  "ciConclusion": "success",
+  "linuxTests": {
+    "passed": 27,
+    "failed": 0,
+    "skipped": 0
+  },
+  "productionDeployment": "not performed",
+  "productOrStudentDataChanges": "none",
+  "uncertainDocumentsPreserved": 9,
+  "concurrentChangesExcluded": [
+    "other chat MASTER prefix",
+    "SOCIAL_CONTENT_RULES.md v3.2"
+  ],
+  "originalWorktreeGitStatePreserved": {
+    "before": {
+      "head": "fc97bb2d3c048b8eb23090e559c0a0fd63285fd9",
+      "index": "f69f5785a49da12a6450084cf920109d5b9082901faee97fd323ce5b8126bcbc",
+      "config": "2256fd95a70c48aeef944987bfd33f3c2abef6303a947632ea5f531f4b6688f7"
+    },
+    "after": {
+      "head": "fc97bb2d3c048b8eb23090e559c0a0fd63285fd9",
+      "index": "f69f5785a49da12a6450084cf920109d5b9082901faee97fd323ce5b8126bcbc",
+      "config": "2256fd95a70c48aeef944987bfd33f3c2abef6303a947632ea5f531f4b6688f7"
+    },
+    "exitCode": 0
+  },
+  "blobEvidence": [
+    {
+      "path": "AGENTS.md",
+      "gitBlob": "5bc56bcef06315c8dbcb5b5f36b3ac01ee027e07",
+      "sha256": "446d59817b66572ebc3e94e89c201b8a6819a0fef2c41163e1b628e39aa33c0e"
+    },
+    {
+      "path": "CLAUDE.md",
+      "gitBlob": "e8f6b17c724a60029e7fd104557fa96c45a42341",
+      "sha256": "a355a85913a2d28d898bf83690fc0c101643572d452363f1982094635b3d0c5e"
+    },
+    {
+      "path": "docs/BACKEND_DEPLOYMENT_RULES.md",
+      "gitBlob": "00cb217058f09db54ad52fdeaf2ba0eb6a3980d4",
+      "sha256": "1b7ec27b7038374e79a3e6037bf988131d6c4acb8425ce4e6f048b09a7dc1433"
+    },
+    {
+      "path": "docs/C_DRIVE_STORAGE_RULES.md",
+      "gitBlob": "8951ea07c18d62df2fe3dd773948a1e5a36f0f94",
+      "sha256": "3352cbed1fdea32b1c9e9d726a0f22b80d281c7b206603d316bbcde9c01d7e04"
+    },
+    {
+      "path": "docs/DCAS_RESULT_GUIDE_VIDEO_RULES.md",
+      "gitBlob": "c73486ebe8a978927d2ca2ca7cc44c5f247e5c65",
+      "sha256": "4f8444b0c032b27b32df75d68b0b0bb2cae722c5bf58130f7300c1aa4df22ec7"
+    },
+    {
+      "path": "docs/HANSEO_VIDEO_RULES.md",
+      "gitBlob": "b1aca48eefaf323fb4d648a8c406228a03b4938b",
+      "sha256": "2b55228cb00cf77b557e994956792483fd2c8fa8f23bfddeab9fb589e23a3239"
+    },
+    {
+      "path": "docs/NUVIA_CAREER_CONNECTED_FLOW_RULES.md",
+      "gitBlob": "925ec017f8e220bf37651aad5b93b0ca67d2801b",
+      "sha256": "7814efb76b58fd5c82af2ff7fa9419b00c130839786585ce6019d100c510a0ba"
+    },
+    {
+      "path": "docs/UPSTREAM_RELEASE_SYNC_RULES.md",
+      "gitBlob": "b8155b6375978496c927828a2886ebd0f6763843",
+      "sha256": "2133860d4bca9a634664c66910d9251c7cf775b66fac3a63526caaf25baaf4f1"
+    },
+    {
+      "path": "docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md",
+      "gitBlob": "71dfb39f3167305cca4c27d4391a481020ed07de",
+      "sha256": "a0c819b92919b3ca7aa46af2ed34da76513412712994676997a1031b4ea4b696"
+    },
+    {
+      "path": "docs/VIDEO_PRODUCTION_RULES.md",
+      "gitBlob": "01a2dddad0a29a35bb58d71b5f75d5b0fe826e8f",
+      "sha256": "51787059653e1f8c74664ed802e68149745b91e8415b3ed60201a66bbefa24f4"
+    },
+    {
+      "path": "docs/ai-collaboration/INITIAL_REVIEW.md",
+      "gitBlob": "30979df38f3dbfadbd563b6fe7d94d3276e561c4",
+      "sha256": "b7f32b3d30d97313181bf00b9946ff4094c53dbf5cf002154a0e408e87817f07"
+    },
+    {
+      "path": "docs/ai-collaboration/RULE_EXECUTION_UPDATE_20261206.md",
+      "gitBlob": "11014b8195cd23a9c1837fe0c9d134042ccb852f",
+      "sha256": "f027651e1983cce531ee1a5f6fbe4f59eb5f585a316913b3a425b3e9dec47407"
+    },
+    {
+      "path": "docs/ai-collaboration/RULE_RESOLUTION.md",
+      "gitBlob": "4a8eb966298b9787a3e53dafb4c55e41f9824512",
+      "sha256": "6b88426ae079088b423bfdee8549678834473cfbf2b00d1895216e455ce3b446"
+    },
+    {
+      "path": "docs/ai-collaboration/WORKFLOW.md",
+      "gitBlob": "528bf798854824eb3701574126d039de7d523b43",
+      "sha256": "3e65f99260fb92fc882ea5592518df8b2b29cee8794d96f3ec02133e1407f301"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_48W_96CONDITIONS_RULES_v3_1_AGES5_19.md",
+      "gitBlob": "5ceaddf6bb0279a6d3a39e40276c23c90b4a34ed",
+      "sha256": "95cc89163cc4291596813fdf94aa6f1e0c76480c4161da57a6a95535f7ff2c4b"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_96_CONDITION_RULEBOOK_REVIEW.md",
+      "gitBlob": "e62216a61d31fbea8442903f5c24b78524d71127",
+      "sha256": "fc39b9987e79378e62253b34657176edf31eb1b54512587f5e0705a91c503a2c"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_EARLY_TO_HIGH_STAGE_RULES_v0_2.md",
+      "gitBlob": "853ab291ec6efb61feb050670ec16c826c578a55",
+      "sha256": "ee05f544578a87fda04ffdbc9f1454c7ec2b4e58c378cd3364038feefa10dbc2"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_GAME_DEPTH_RULES_v0_1_REVIEW.md",
+      "gitBlob": "56010f08dd85e4d027c8689997e4e4e0e58ff8a8",
+      "sha256": "ff25fcd193388bd45e548a482e93fc09817cea7b89e2f747f8b261a2cf6c6a13"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_MISSION_RULES_v1_3_CLAUDE_REVIEW.md",
+      "gitBlob": "c687c35256dd6039d52c5e5ad3a04ef40a001a0a",
+      "sha256": "719e6beca05c8cfb9eb75e57958e9d870839fde987d633f9fd8b40a5649810ee"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_ONE_PAGE_ACTIVITY_CONTRACT_PRESCHOOL_PLAN_v1_0.md",
+      "gitBlob": "6e4810fe8cf09358ed5f506eec1e36e74d87a97d",
+      "sha256": "0ef3cc9e6c9992ccc17938d03fa5897a7510d016d3898398cbe32f5772db561a"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_PRESCHOOL_CREATIVE_STAMP_DEMO_CONTRACT.md",
+      "gitBlob": "4e37972f57b4fcae82f48571509ab5756ee62cba",
+      "sha256": "01fee5d0b591ea9b41b0ed58595d3d6d6b2942ad01e2f0e6cb1766088b5f48a0"
+    },
+    {
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/NUVIA_HISTORY_1MONTH_INTEGRATED_RULEBOOK.md",
+      "gitBlob": "aeb09ed40409e91ebfd21752edc0dfab1385b956",
+      "sha256": "aef0947df3e9ac14b231f6453a8506c7355c216ae4885103c7c8c98c2e18aa4a"
+    },
+    {
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/REPLIT_DEMO_CONTRACT.md",
+      "gitBlob": "7c37385544bc25ed7a34740c93b35f4641e0500b",
+      "sha256": "889b58469accdd57776b9ea0b57df10f80465d763e1ed6f3a8db0675f977f3a5"
+    },
+    {
+      "path": "docs/marketing/B2C_AUTOMATION_LAUNCH_RULES.md",
+      "gitBlob": "debe32d91284b9a79cd475ccd0a1d2a97601d230",
+      "sha256": "035a22bc37c9f398d90ae8f306c7912de23cbe357084fb4e1438a4a92efbe80b"
+    },
+    {
+      "path": "docs/marketing/INSTAGRAM_MEASUREMENT_RULES.md",
+      "gitBlob": "45598a38709e7176efc274d4290b75c37c9647e8",
+      "sha256": "1041f9aae532f72ec37195da3cc7fc40a79f8b8ebf4fa983ebd0b3cc47624490"
+    },
+    {
+      "path": "docs/marketing/INSTITUTION_PERSONALIZATION_RULES.md",
+      "gitBlob": "14c20b1eca87133f1f04e318553ee715b180c3da",
+      "sha256": "d559fc659712d84372e61403fe89947e6544672c83401c808f829c312c3c55d4"
+    },
+    {
+      "path": "docs/marketing/OUTREACH_MEASUREMENT_RULES.md",
+      "gitBlob": "2c015127a55df81c514576ae4c2d74cd1fdc07ad",
+      "sha256": "5b928210ae368158669d94498239c9ece107ac376d83b93454fd72e978285414"
+    },
+    {
+      "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+      "gitBlob": "81f147fe2814c46804d813082376227f2e9aef7c",
+      "sha256": "b0576dade0b048ba5f30958af518148a5ceffbc23758158a4b49705d4fa53a21"
+    },
+    {
+      "path": "docs/marketing/REPORT_DELIVERY_RULES.md",
+      "gitBlob": "230c3ac136aabf480abe71ffc4a954cc41d632b9",
+      "sha256": "d7b910a5b8792f61beddb88e771054ddb916d990182f903fa48d28456eb29276"
+    },
+    {
+      "path": "docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md",
+      "gitBlob": "fe1bd2602f6ea7ecf77a28901a308b6b54b57119",
+      "sha256": "b2acfdae54442541b86dbf69e35cd672d510a02876e561e0ba79a11d1420eb24"
+    },
+    {
+      "path": "docs/marketing/SOCIAL_CONTENT_RULES.md",
+      "gitBlob": "afaa296adfec5b72cd05c00cadc3be67d44ede8f",
+      "sha256": "052b34a540d66a5b7a22d486925db6f879003b5454ee0809339ef7a124c9a34b"
+    },
+    {
+      "path": "enterprise-dashboard/DATA_CONTRACT.md",
+      "gitBlob": "2f5e3d12c9b5e472f17040bf1fbee76b86a90a77",
+      "sha256": "28546e3b3e6ed8a3c5cab5cd36eedcd5dabd0cbb3e8c6e153f4e5d9b34ba6136"
+    },
+    {
+      "path": "enterprise-dashboard/ORGANIZATION_SCORING_RULES.md",
+      "gitBlob": "8ba6f6a6514fbea51440f4e60933ae298eb2180f",
+      "sha256": "7264a730127180f841d09684cd1c8ab8c9aff8a6d99979c15f5ce15db30af269"
+    },
+    {
+      "path": "enterprise-dashboard/TALENT_SCORING_RULES.md",
+      "gitBlob": "d2f975441aa3aa3f94efed605bed8e3ffa2ffc9f",
+      "sha256": "9999459f36e73057b8b08ad61ce4867da2fa42c14696c9754a0bff6e9faf4f4c"
+    },
+    {
+      "path": "teacher-guide/docs/교사용_쉬운말_실행중심_콘텐츠_규칙.md",
+      "gitBlob": "7e9a8e84a485e556fcee1b45900202f3239bcb94",
+      "sha256": "3118223be4b5ea10558af1749f8512adb0fdd92d10fb12414daad0918f4f8d33"
+    },
+    {
+      "path": "docs/rules/CLAUDE_QA_REQUEST.md",
+      "gitBlob": "10c98aa49c78b8700643348d8cd6587b69fa18d6",
+      "sha256": "706d18b877b537560785a835f813e04fb7f1554ad080145d1f3947dd949e1388"
+    },
+    {
+      "path": "docs/rules/DOMAIN_RULES.md",
+      "gitBlob": "fab373524bf355fff5233e21c88d1c4f8bdd5189",
+      "sha256": "0d4838fe6d4ded9dd37bcd9e855e2dac6f9b5273b3441c092f00e51ceb48aa17"
+    },
+    {
+      "path": "docs/rules/EXECUTION_RULES.md",
+      "gitBlob": "df0ffa87bb8918a11c68a5b265044a12b88ace6f",
+      "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b"
+    },
+    {
+      "path": "docs/rules/README.md",
+      "gitBlob": "319e8b8e240d991b20492d79a118928e122632ec",
+      "sha256": "b3b007f0430ca5e74c59cbe4cfd3ed1148ae025130608d4dd687a1e179330982"
+    },
+    {
+      "path": "docs/rules/REPLACEMENT_RULES.md",
+      "gitBlob": "b38b5e81699d80d26f385460278616df3b702344",
+      "sha256": "a825f651934a0a435334e2ef525fa4c0b638152924a6aa61b15770c2432500eb"
+    },
+    {
+      "path": "docs/rules/REPORTING_RULES.md",
+      "gitBlob": "7b988094ea7563ba0374a7d328daac38c48e50a1",
+      "sha256": "49376051b379c14a66daa3ab25bbb40ae18071005285e4897960c22f48b01dbc"
+    },
+    {
+      "path": "docs/rules/RULE_MAINTENANCE.md",
+      "gitBlob": "551be72442fb80ff4fb673337f7ee7debc973af6",
+      "sha256": "9d1ba209260ab431617b1cf51602330ab1ad8a60733f648e21edc2d0619ffaa1"
+    },
+    {
+      "path": "docs/rules/STORAGE_RULES.md",
+      "gitBlob": "44fa96ec4be974626665cb03c6cad00ccf726b5b",
+      "sha256": "d7ec2547b4cceb96944bd248b42f31eed16e6c1db6a0ce9989c9df2bf6dad022"
+    },
+    {
+      "path": "docs/history/BACKEND_DEPLOYMENT_EVIDENCE_20261119.md",
+      "gitBlob": "3f4bdfd602e484c2e7225d8ea3e7981637d09f7b",
+      "sha256": "b9b514ecd9bf0cab74492c102c1f61c55246b3e60f549a48e21b3e166b41be73"
+    },
+    {
+      "path": "scripts/check-rule-execution.mjs",
+      "gitBlob": "67340eec9d4759dde6b2192b8ef076a59c71c213",
+      "sha256": "9dc94a28cfd25193724dfdb46ab2cfb8bde63421881e5730fbd55d8a2fa98921"
+    },
+    {
+      "path": "scripts/test-rule-execution.mjs",
+      "gitBlob": "dd95ad72cc9a81db33559222bade1801b50f3727",
+      "sha256": "0c9b31380b75aa0470f2a7986eada4d6920efdf2bfac452483521427b6e8ec4c"
+    },
+    {
+      "path": "scripts/run-rule-checks.mjs",
+      "gitBlob": "20daac9a4d467f5354eae84b654c9b584af434ff",
+      "sha256": "243c261e09d10d3b2c0facf011c308c995271a48137801213e6aa1f657639a7e"
+    },
+    {
+      "path": "scripts/check-staged-rules.mjs",
+      "gitBlob": "f1a849c00ce9d0356bf9420c268e50eed3d31aed",
+      "sha256": "7b4aca75770dc0d53251c6de9ba46ac37fe0582cfea3e4295dd5f03217acf2f1"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "gitBlob": "4386ffa83d7e322a00cef8375b0f14731ec58295",
+      "sha256": "4653185198c78cb3c183f9267b4830ae4f3b17290e5c325474094b1bf12e7537"
+    },
+    {
+      "path": ".github/workflows/rule-checks.yml",
+      "gitBlob": "7bb7ab9d582c7ac01eae2f0e5aaea4e19b9fe44a",
+      "sha256": "534e7a9dd27efc58e8b17e7a20c6b799813ef8c6e9d8fd97599b5957ffeef231"
+    },
+    {
+      "path": "docs/rules/MAINTENANCE_PLAN_20261206.md",
+      "gitBlob": "4057ec50c6e7362ab5d7cc4a6497fcbe384c61af",
+      "sha256": "9de0be4870ae2c889eff0dc251b92b79034ecef5e705ff97e9b38a62326280c8"
+    },
+    {
+      "path": "docs/rules/archive/MASTER_BEFORE_20261206.txt",
+      "gitBlob": "a352d97eb810634073669ccd5a73259be9fc1bbd",
+      "sha256": "5d3f2246dd5aef9222913262c043b8fed6f29faa7c56eae0aa913893006bfdf4"
+    },
+    {
+      "path": "scripts/check-rule-consolidation.mjs",
+      "gitBlob": "9c267af0eb8f5718bb12cc8ffa692dca558ff9b3",
+      "sha256": "800b6e4778ec74dbb93f427012803dd770619220f8c69b0cc3454fb8db5ade8b"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 129368,
+  "stop_reason": "end_turn",
+  "session_id": "f220aeaa-03c2-4865-a656-4db8871fb636",
+  "total_cost_usd": 1.3345744,
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 110282,
+    "cache_read_input_tokens": 793412,
+    "output_tokens": 14677,
+    "output_tokens_details": {
+      "thinking_tokens": 7878
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 110282,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3222,
+        "cache_read_input_tokens": 111386,
+        "cache_creation_input_tokens": 3873,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3873
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 24,
+      "outputTokens": 14677,
+      "cacheReadInputTokens": 793412,
+      "cacheCreationInputTokens": 110282,
+      "webSearchRequests": 0,
+      "costUSD": 1.3345744,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 7878,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 110282,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 31,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**판정: PASS.** 범위는 `.rule-maintenance-review-final/` 스냅샷의 규칙 통합과 검사 도구에 대한 **정적 코드·규칙 검토**입니다. 남은 P0/P1/P2는 찾지 못했습니다. 이 판정은 전체 제품 QA, 운영 배포, GitHub 원격 보존을 뜻하지 않습니다.\n\n## 직접 하지 않은 것\n- **실행:** node 테스트, git 명령, SHA256과 Git blob 계산은 하지 않았습니다. 사용할 수 있는 도구가 읽기와 검색뿐이었습니다.\n- **해시:** 등록부와 대장에 적힌 해시는 모두 제공된 값입니다. 값이 서로 같은지만 대조했고 실제 파일과 맞는지는 계산하지 않았습니다. 대조한 값은 `cb1479…`, `d7ec25…`, `9dc94a…`, `0c9b31…`, `7b4aca…`, `465318…`, 그리고 MASTER 원본의 `5d3f22…`와 blob `a352d9…`입니다.\n- **테스트 결과:** \"27개 중 26개 통과, 1개 skip\"은 `LOCAL_VERIFICATION_FINAL.txt`에 적힌 Codex 기록입니다. 제가 다시 실행해 확인한 것이 아닙니다.\n- **누락된 증거 파일:** 요청서에 적힌 `LOCAL_VERIFICATION_V2.txt`는 스냅샷에 없습니다. 대장이나 다른 문서에서 이 파일을 참조하지 않으므로 결함으로 보지 않았습니다.\n\n## 직접 읽어서 확인한 것\n- **Git 환경 누출(이전 P1) 수정 확인**\n  - `run-rule-checks.mjs:17-19`는 테스트 프로세스로 넘기는 `GIT_*`와 `FEELGOOD_RULE_GIT_DIR`을 모두 지웁니다.\n  - 테스트 fixture(`test-rule-execution.mjs:14-22`)도 주요 Git 변수를 저장하고, 지우고, 끝나면 복원합니다.\n  - 회귀 테스트(`:121-128`)는 바깥 저장소의 절대 경로 `GIT_DIR`와 `GIT_INDEX_FILE`을 설정한 채 안쪽 fixture에서 커밋합니다. 누출이 있으면 바깥 HEAD나 index 해시가 바뀌므로 이 테스트로 잡힙니다.\n  - pre-commit 경로는 `check-staged-rules.mjs`가 index를 읽고 스냅샷 안의 `run-rule-checks`를 거치므로 같은 제거가 적용됩니다.\n- **완료 차단**\n  - 적용한 규칙마다 증거가 있는 `pass`가 있어야 합니다(`check-rule-execution.mjs:151-152`).\n  - 필수 규칙 4개는 대장에서 빠지거나 제외되면 실패합니다(`:70-71`, `:85`). 등록부에서도 4개 모두 `mandatoryForAllTasks:true`입니다.\n  - 기대 수량·언어·규격은 규칙 원문 anchor에 그 값이 있어야 통과합니다(`:101-110`).\n- **현재 대장 상태:** `workflow` 규칙을 다루는 검사는 `claude-review` 하나이고 아직 pending입니다. 그래서 `--complete`는 실패하는 것이 맞습니다. `COMPLETE_BLOCKED_RESULT.json`의 오류 2건도 이와 일치합니다.\n- **원문 승계 검사**\n  - `check-rule-consolidation.mjs`는 이전 MASTER의 SHA256과 Git blob을 대조합니다. 이어서 각 원본 조각이 이전 MASTER에 연속된 문자열로 들어 있는지 확인합니다.\n  - 대체한 문구 8개는 `supersededClauses`에 기록돼 있습니다. 검사는 현재 문구가 있고 옛 문구가 없는지 실행 시점에 확인합니다.\n  - 8개 모두 현재 문구가 실제 파일에 있는지 grep으로 확인했습니다. 옛 문구 `20+20`과 `국내 20건·해외 20건`은 등록부, 대장, archive를 빼면 스냅샷 어디에도 없습니다.\n  - DOMAIN_RULES의 `SNS의 구체적인 분야…` 문장은 archive MASTER 18행과 같습니다. 이 문장의 `../`는 `docs/`로 바꿔서 대조합니다.\n- **대장의 문구 검사:** 이전 MASTER 참조 수정, WORKFLOW에서 STORAGE_RULES로 가는 링크, EXECUTION_RULES의 필수 문구 6개를 원문에서 찾았습니다.\n- **과거 대장 검증:** archived 대장은 기록된 커밋의 blob으로 검증합니다. 보관 표시 외의 내용을 바꾸면 실패합니다. CI는 `fetch-depth: 0`으로 이력을 가져옵니다.\n- **스테이징 스냅샷:** 경로 안전성 검사, 폐기 파일을 다시 들였을 때의 강제 검출, 부분 스테이징 대응을 코드로 확인했습니다.\n\n## 남은 P3(차단 아님)\n1. **SNS v3.2 반영 시 같이 할 일:** 다른 채팅의 SNS v3.2와 MASTER 문구를 나중에 커밋할 때 아래를 같은 커밋에서 바꿔야 합니다. 그러지 않으면 pre-commit과 CI가 실패합니다.\n   - 등록부의 해시: `AGENTS.md`와 `SOCIAL_CONTENT_RULES.md`\n   - 버전 표기: 등록부의 `v3.1`과 DOMAIN_RULES의 `v3.1`\n   - 바뀐 해시를 따라가는 다른 고정값\n2. **`reporting-evidence` 검사의 근거가 약합니다:** 현재는 Claude 검토 기록에 \"FAIL\"과 \"실행하지 않은\"이 있는지만 봅니다. Codex 자신의 보고가 증거 기반인지 보여주지는 못합니다. 도구도 의미 판단은 수동 검토 범위라고 밝히고 있습니다.\n3. **fixture 정리 목록이 좁습니다:** fixture가 지우는 Git 변수에 `GIT_CONFIG_*`와 `GIT_CEILING_DIRECTORIES`가 빠져 있습니다. 다만 쓰기 위치를 바꾸는 변수는 모두 들어 있고, 정상 경로에서는 `run-rule-checks`가 `GIT_*` 전체를 지우므로 영향은 없습니다.\n4. **config 비교만으로는 누출을 잡지 못합니다:** 격리 테스트에서 안쪽 fixture가 쓰는 `core.autocrlf=false`는 바깥 값과 같습니다. 그래서 config 해시 비교만으로는 누출을 감지할 수 없습니다. 실제 검출은 HEAD와 index 비교가 담당합니다.\n5. **수량 근거 검사의 한계:** 기대값이 anchor 안에 있는지만 봅니다. 다른 맥락의 숫자를 골라도 통과합니다. README에 이 한계와 수동 검토 필요성이 적혀 있습니다.\n6. **RESPONSE_LED_DISCOVERY_RULES.md 37행:** \"초기 다음 해외20건 조사 자원\"은 조사 자원의 초기 배분 문구입니다. 발송 상한과 혼동될 여지가 조금 있습니다.\n\n## 아직 남은 단계\n- 직접 실행 확인: Linux CI의 symlink 테스트와 원격 `Rule checks` 실행 결과\n- `github-preservation` 검사: 아직 pending 상태입니다.\n- `claude-review` 검사: 이 PASS를 증거로 채우는 작업이 남았습니다. 채울 때는 검토한 스냅샷 파일의 해시를 실제로 계산해 고정해야 합니다.\n\n위 단계와 `--complete` 통과 전에는 작업 완료로 볼 수 없습니다.",
+  "ttft_ms": 4202,
+  "type": "result",
+  "duration_ms": 136315,
+  "uuid": "7b8dff26-07dc-461b-ba53-9a8f7329d455",
+  "ttft_stream_ms": 3892,
+  "time_to_request_ms": 3119,
+  "first_content_frame_ms": 3892,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-21T15:55:02.588Z"
+}

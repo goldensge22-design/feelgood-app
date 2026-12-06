@@ -3,7 +3,7 @@
   "taskId": "rule-maintenance-20261206",
   "scope": "현재 저장소 구규칙 통합·불확실 자료 보존·자동 검사 도구·GitHub 보존",
   "owner": "Codex",
-  "completionRequested": false,
+  "completionRequested": true,
   "rules": [
     {
       "id": "execution",
@@ -266,7 +266,57 @@
       "owner": "Codex",
       "stage": "검수",
       "method": "동일 검사 도구·규칙의 Claude 독립 코드 검토",
-      "status": "pending"
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/evidence/CLAUDE_REVIEW_FINAL.json",
+          "sha256": "aee41ad20cf21edcd5e9fbb1d46d5fa77ad618ce746ec8c50254cc3ddfcc70ee"
+        },
+        {
+          "path": "docs/rules/evidence/CLAUDE_REVIEW_FINAL_RECEIPT.json",
+          "sha256": "d60b1cacd18b3d768ff5afa3bea64e496cf95037b1e2484f2f64d68445c0071e"
+        },
+        {
+          "path": "docs/rules/evidence/REVIEWED_REGISTRY.json",
+          "sha256": "795ad35f838c7468fb8d7d4e441d995e3c77c2918707901303480c44baecf788"
+        }
+      ],
+      "assertion": {
+        "type": "manual",
+        "reviewer": "Claude / Codex source-hash verification",
+        "reviewedAt": "2026-12-06T02:43:16.917Z",
+        "result": "Claude current PASS for static rule/tool review. Codex computed actual hashes and matched reviewed source commit; product QA excluded.",
+        "subjects": [
+          {
+            "path": "scripts/check-rule-execution.mjs",
+            "sha256": "9dc94a28cfd25193724dfdb46ab2cfb8bde63421881e5730fbd55d8a2fa98921"
+          },
+          {
+            "path": "scripts/check-staged-rules.mjs",
+            "sha256": "7b4aca75770dc0d53251c6de9ba46ac37fe0582cfea3e4295dd5f03217acf2f1"
+          },
+          {
+            "path": "scripts/check-rule-consolidation.mjs",
+            "sha256": "800b6e4778ec74dbb93f427012803dd770619220f8c69b0cc3454fb8db5ade8b"
+          },
+          {
+            "path": "scripts/run-rule-checks.mjs",
+            "sha256": "243c261e09d10d3b2c0facf011c308c995271a48137801213e6aa1f657639a7e"
+          },
+          {
+            "path": "scripts/test-rule-execution.mjs",
+            "sha256": "0c9b31380b75aa0470f2a7986eada4d6920efdf2bfac452483521427b6e8ec4c"
+          },
+          {
+            "path": "docs/ai-collaboration/WORKFLOW.md",
+            "sha256": "3e65f99260fb92fc882ea5592518df8b2b29cee8794d96f3ec02133e1407f301"
+          },
+          {
+            "path": "docs/rules/README.md",
+            "sha256": "b3b007f0430ca5e74c59cbe4cfd3ed1148ae025130608d4dd687a1e179330982"
+          }
+        ]
+      }
     },
     {
       "id": "github-preservation",
@@ -276,7 +326,53 @@
       "owner": "Codex",
       "stage": "원격 보존",
       "method": "새 브랜치 원격 커밋·파일 보존 확인",
-      "status": "pending"
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/evidence/REMOTE_PRESERVATION.json",
+          "sha256": "a765cd971c20c4252a465a09d1bedba03c3a6a560de461393d92b2c95bd1d833"
+        },
+        {
+          "path": "docs/rules/evidence/CI_INITIAL_RUN.json",
+          "sha256": "6ccae96d31f97d627f614e5f9880c667b6c66390f5a478072e12a293f2aa31c5"
+        }
+      ],
+      "assertion": {
+        "type": "manual",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-06T02:43:16.920Z",
+        "result": "Remote branch SHA equals saved commit. Blob/SHA256 mappings recorded. Linux GitHub CI: 27 passed, 0 failed, 0 skipped.",
+        "subjects": [
+          {
+            "path": "scripts/check-rule-execution.mjs",
+            "sha256": "9dc94a28cfd25193724dfdb46ab2cfb8bde63421881e5730fbd55d8a2fa98921"
+          },
+          {
+            "path": "scripts/check-staged-rules.mjs",
+            "sha256": "7b4aca75770dc0d53251c6de9ba46ac37fe0582cfea3e4295dd5f03217acf2f1"
+          },
+          {
+            "path": "scripts/check-rule-consolidation.mjs",
+            "sha256": "800b6e4778ec74dbb93f427012803dd770619220f8c69b0cc3454fb8db5ade8b"
+          },
+          {
+            "path": "scripts/run-rule-checks.mjs",
+            "sha256": "243c261e09d10d3b2c0facf011c308c995271a48137801213e6aa1f657639a7e"
+          },
+          {
+            "path": "scripts/test-rule-execution.mjs",
+            "sha256": "0c9b31380b75aa0470f2a7986eada4d6920efdf2bfac452483521427b6e8ec4c"
+          },
+          {
+            "path": "docs/ai-collaboration/WORKFLOW.md",
+            "sha256": "3e65f99260fb92fc882ea5592518df8b2b29cee8794d96f3ec02133e1407f301"
+          },
+          {
+            "path": "docs/rules/README.md",
+            "sha256": "b3b007f0430ca5e74c59cbe4cfd3ed1148ae025130608d4dd687a1e179330982"
+          }
+        ]
+      }
     },
     {
       "id": "product-qa",
@@ -300,20 +396,24 @@
       "status": "pass",
       "evidence": [
         {
-          "path": "docs/rules/evidence/REVIEW_FIXES.txt",
-          "sha256": "007cbe9e207169766473bb6fae64c7d98da077944612e734473c63995fd00029"
-        },
-        {
-          "path": "docs/rules/evidence/CLAUDE_REVIEW_01.txt",
-          "sha256": "a01ad5864388203c89615c7f48ec46914a9514b05070053af0a4585bef8399aa"
+          "path": "docs/rules/evidence/REMOTE_PRESERVATION.json",
+          "sha256": "a765cd971c20c4252a465a09d1bedba03c3a6a560de461393d92b2c95bd1d833"
         }
       ],
       "assertion": {
-        "type": "required-text",
-        "path": "docs/rules/evidence/CLAUDE_REVIEW_01.txt",
-        "required": [
-          "FAIL",
-          "실행하지 않은"
+        "type": "manual",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-06T02:43:16.921Z",
+        "result": "Local hook installation, static review, CI, remote preservation and no production deployment are recorded separately; prior FAIL reviews remain preserved.",
+        "subjects": [
+          {
+            "path": "docs/rules/evidence/CLAUDE_REVIEW_01.txt",
+            "sha256": "a01ad5864388203c89615c7f48ec46914a9514b05070053af0a4585bef8399aa"
+          },
+          {
+            "path": "docs/rules/evidence/CLAUDE_REVIEW_02.txt",
+            "sha256": "4cb9a5b89a39f0c42a59cd300ce5c84fc03115d2e5bcc1e521327464d76878e3"
+          }
         ]
       }
     },

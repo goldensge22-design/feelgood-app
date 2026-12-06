@@ -1,0 +1,13 @@
+# 수정본 독립 재검증 요청
+
+이전 검토 세션 5e15d970-5ff0-4e3f-aa15-b17819d26b2d의 P1/P2를 수정했다. 이번 검토 대상은 저장소 루트가 아니라 **.rule-maintenance-review-final/** 아래의 스테이징 스냅샷이다. 현재 작업 폴더에 다른 채팅의 SNS v3.2·MASTER 추가 문구가 있어, 그 변경은 보존하고 이번 커밋에서 제외했다. 스냅샷에는 착수 당시 SNS v3.1과 이번 작업의 MASTER만 있다. 최종 GitHub 보존 대상도 이 스냅샷이다. 파일을 수정하거나 제품/학생자료를 읽지 말라.
+
+Read/Glob/Grep으로 다음 스냅샷 파일을 실제로 읽어 재검증하라: scripts/check-rule-execution.mjs, scripts/test-rule-execution.mjs, scripts/check-rule-consolidation.mjs, scripts/run-rule-checks.mjs, scripts/check-staged-rules.mjs, docs/rules/registry.json, docs/rules/tasks/rule-maintenance-20261206.json, docs/rules/README.md, docs/rules/consolidation-20261206.json, docs/rules/MAINTENANCE_PLAN_20261206.md, docs/ai-collaboration/WORKFLOW.md, AGENTS.md, .githooks/pre-commit, .github/workflows/rule-checks.yml.
+
+스냅샷에서 증거 파일 docs/rules/evidence/LOCAL_VERIFICATION_V2.txt, COMPLETE_BLOCKED_RESULT.json, HOOK_INSTALLATION.txt, STAGED_ADVERSARIAL.json, REVIEW_FIXES.txt와 docs/rules/archive/MASTER_BEFORE_20261206.txt도 필요한 범위를 확인하라. 실행 도구가 없으므로 제공 로그 검토와 독립 실행을 구분하라. GitHub 보존 검사는 아직 pending이며, 코드 검토 통과 후 실제 push 증거로 채울 예정이다. 이 단계가 pending인 사실은 검토 자체를 FAIL할 이유가 아니며 완료를 미리 주장할 이유도 아니다.
+
+주요 수정: 적용 규칙별 증거 포함 pass 필수, 네 공통 규칙 mandatory 등록, reporting/WORKFLOW 검사 근거 보완, source version 검사·정정, 이전 절 참조 수정, externalActiveSources로 현행 미커밋 문서 유지, 기대 수량/언어/규격을 원문 anchor와 연결, 정확한 이전 MASTER SHA256·Git blob 보존 및 원문 승계 실행 검사, historical sourceCommit으로 archived 대장 검증, CLI 종료 코드·부분 스테이징·archive 변조·전부 제외 등의 회귀 추가. 테스트 27개 중 Windows에서는26통과·symlink1개 권한상 skip이며 Linux CI에서 별도 확인한다. 이미지 규격은 인코딩 헤더 기준으로 시각검수와 구분한다.
+
+남은 P0/P1/P2가 있으면 재현 조건과 근거를 제시하고 FAIL하라. 없으면 정확한 범위의 코드/규칙 통합 정적 검토 PASS를 명시하라. 전체 제품 QA·운영 배포·원격 저장 완료로 확대하지 말라. 제공 해시는 직접 계산한 해시와 구분하라.
+
+추가 수정: 두 번째 검토(565cfc5f-33f3-4557-a7fb-f70e87a4f14a)의 P1 Git 환경 누출도 수정했다. run-rule-checks에서 테스트 프로세스에 전달하는 GIT_* 환경을 제거하고, 각 테스트 fixture에서도 저장/제거/복원한다. 절대 경로 GIT_DIR·GIT_INDEX_FILE을 설정한 중첩 fixture 커밋 후 원래 HEAD·config·index 해시가 그대로임을 회귀 검사한다. 스냅샷의 LOCAL_VERIFICATION_FINAL.txt와 GIT_ISOLATION_FIX.txt를 읽어라. 구규칙 대체 문구 8개도 consolidation 검사에서 현재 문구 존재·구문구 부재를 실행 확인한다. 추가 P1/P2가 남지 않았는지 최종 재검증하라.
