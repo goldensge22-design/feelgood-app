@@ -1634,8 +1634,11 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
         </article>
         <article>
           <h3>교육기관용 · 소속관리자 이용 안내</h3>
-          <p>소속관리자 페이지에서 관리하는 소속과 학생 정보를 확인하는 기본 사용법을 소개합니다.</p>
-          <a class="btn-ol" href="https://www.youtube.com/watch?v=SuzKbQHOMJc" target="_blank" rel="noopener noreferrer">한국어 관리자 안내 보기</a>
+          <p>한국어 안내에서는 소속관리의 기본 사용법을, 영어 실사용 가이드에서는 학과·학급 대시보드와 전공·복수전공 상담 활용 사례를 볼 수 있습니다.</p>
+          <div class="walkthrough-actions">
+            <a class="btn-ol" href="https://www.youtube.com/watch?v=SuzKbQHOMJc" target="_blank" rel="noopener noreferrer">한국어 관리자 안내 보기</a>
+            <a class="btn-navy" data-education-admin-link target="_blank" rel="noopener noreferrer">영어 관리자 가이드 보기</a>
+          </div>
         </article>
       </div>
     </section>
@@ -3153,6 +3156,8 @@ function updateEducationProposalVideos(lang) {
   const template = document.getElementById(language === 'ko' ? 'educationProposalVideosKo' : 'educationProposalVideosEn');
   const content = template.content.cloneNode(true);
   content.querySelector('[data-university-proposal-film]').src = I18N_CONFIG.promoVideos[`university-${language}`];
+  const adminLink = content.querySelector('[data-education-admin-link]');
+  if (adminLink) adminLink.href = educationAdminEnglishVideo;
   const adminVideo = content.querySelector('[data-education-admin-film]');
   if (adminVideo) {
     adminVideo.src = educationAdminEnglishVideo;
