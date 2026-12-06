@@ -1,0 +1,38 @@
+{
+  "phase": "after local-hook pass, before final peer review and GitHub preservation",
+  "exitCode": 1,
+  "output": {
+    "ok": false,
+    "complete": false,
+    "errors": [
+      "completion blocked: claude-review:pending, github-preservation:pending",
+      "no evidence-bearing pass for applied rule: workflow; use excludedRules for inapplicable rules"
+    ],
+    "pending": [
+      "claude-review:pending",
+      "github-preservation:pending"
+    ],
+    "checked": [
+      "schema",
+      "rule:execution",
+      "rule:storage",
+      "rule:maintenance",
+      "rule:reporting",
+      "rule:workflow",
+      "rule:task-plan",
+      "rule:outreach",
+      "rule:delivery",
+      "check:consolidated-originals",
+      "check:six-source-files",
+      "check:execution-invariants",
+      "check:regression-tests",
+      "check:local-hook",
+      "check:claude-review",
+      "check:github-preservation",
+      "check:product-qa",
+      "check:reporting-evidence",
+      "check:obsolete-outreach-limit",
+      "check:obsolete-report-title"
+    ]
+  }
+}

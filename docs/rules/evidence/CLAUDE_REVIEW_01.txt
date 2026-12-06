@@ -1,0 +1,150 @@
+# 규칙 정리·실행 검사 도구 독립 코드 검토 결과
+
+**판정: FAIL.** 아래 P1 2건이 남아 있어 통과로 판정하지 않습니다.
+
+- **방법:** Read/Glob/Grep으로 파일을 읽기만 했습니다. 파일은 수정하지 않았습니다.
+- **실행하지 않은 것:** node 테스트, git 명령, SHA256 계산은 하지 않았습니다. 테스트 결과는 `LOCAL_VERIFICATION.txt`와 `INITIAL_GATE_RESULT.json`에 적힌 Codex 기록일 뿐이며, 제가 다시 실행해 확인한 것이 아닙니다.
+- **범위 밖:** 제품의 15개 언어, 학교급, 개인/소속회원, 저장·연동 QA와 운영 배포는 이번 검토에 포함되지 않습니다.
+
+## 1. 읽은 파일과 해시
+
+아래 해시는 모두 `registry.json`과 작업 대장에 적힌 값을 옮긴 것입니다. 실제 파일과 일치하는지는 확인하지 못했습니다.
+
+| 파일 | 기재 SHA256 (앞 12자리) |
+|---|---|
+| AGENTS.md | 8c01051b11ce |
+| CLAUDE.md | a355a85913a2 |
+| docs/rules/EXECUTION_RULES.md | cb1479486bfa |
+| docs/rules/REPORTING_RULES.md | 49376051b379 |
+| docs/rules/RULE_MAINTENANCE.md | 9d1ba209260a |
+| docs/rules/STORAGE_RULES.md | d7ec2547b4cc |
+| docs/rules/DOMAIN_RULES.md | fd513c039f40 |
+| docs/rules/REPLACEMENT_RULES.md | a825f651934a |
+| docs/rules/README.md | 0918bb260bcf |
+| docs/rules/CLAUDE_QA_REQUEST.md | 706d18b877b5 |
+| docs/rules/registry.json | 2fbcb0187245 (대장에 기재) |
+| docs/rules/consolidation-20261206.json | ece6a63920eb (대장에 기재) |
+| docs/ai-collaboration/WORKFLOW.md | ff248ebac841 |
+| docs/ai-collaboration/RULE_RESOLUTION.md | 6b88426ae079 |
+| docs/BACKEND_DEPLOYMENT_RULES.md | 1b7ec27b7038 |
+| scripts/check-rule-execution.mjs | b720659f632c |
+| scripts/test-rule-execution.mjs | cc9ab346188c |
+| scripts/run-rule-checks.mjs | e8f89a3d8960 |
+| scripts/check-staged-rules.mjs | 82030d6c00ba |
+| .githooks/pre-commit | 4653185198c7 |
+| .github/workflows/rule-checks.yml | ba91138fd014 |
+| docs/rules/evidence/LOCAL_VERIFICATION.txt | b7c013e2471d |
+
+이 밖에 다음 파일도 확인했습니다: `docs/rules/tasks/rule-maintenance-20261206.json`, `docs/rules/evidence/INITIAL_GATE_RESULT.json`, `.gitattributes`, `.git/config`. `RULE_INDEX.md`, `rules-manifest.json`, `NUVIA_CAREER_CONNECTED_FLOW_RULES.md`는 Grep으로 필요한 부분만 봤습니다.
+
+## 2. 문제점
+
+### P1 — 근거 없이 완료가 통과되는 경로가 있음
+- **위치:** `scripts/check-rule-execution.mjs:68`, `:74`
+- **원인:** 규칙에 연결된 검사가 `excluded`(적용 제외) 하나뿐이어도 "검사가 연결됨"으로 인정됩니다. 그리고 `excluded`는 미완료 목록에 들어가지 않습니다.
+- **재현:** 대장의 모든 검사를 `status:"excluded", reason:"x"`로 바꾸고 `--complete`를 실행하면 `complete:true`가 나옵니다. 증거 파일이 하나도 없어도 마찬가지입니다.
+- **영향:** 이 도구의 핵심 목적인 "증거 없는 통과 차단"을 그대로 우회할 수 있습니다.
+- **수정 제안:**
+  - `complete` 모드에서는 대장에 올린 각 규칙마다 `pass` 검사가 최소 1개 있어야 하도록 막습니다.
+  - 적용하지 않는 규칙은 `rules`가 아니라 별도의 `excludedRules`(사유와 승인자 포함)로 옮깁니다.
+  - 이 경우를 검사하는 회귀 테스트를 추가합니다.
+
+### P1 — 이번 작업 대장에 필수 규칙이 빠졌고, 도구도 이를 잡지 못함
+- **근거:** AGENTS.md는 모든 작업에서 실행 검사, 증거 기반 보고, 규칙 갱신, 보존·정리의 4개 규칙을 "작업 대장에 적용 항목을 등록한다"고 정합니다. 그런데 `rule-maintenance-20261206.json`의 `rules`에는 execution, storage, maintenance 3개만 있고 **REPORTING_RULES가 없습니다.**
+- **추가로 빠진 것:** `claude-review` 검사는 있지만, 그 근거인 WORKFLOW의 INDEPENDENT-QA-1 규칙은 대장에 등록되어 있지 않습니다.
+- **수정 제안:**
+  - 대장에 reporting 규칙과 그 검사를 추가하고, WORKFLOW 규칙도 등록합니다.
+  - 등록부에 `mandatoryForAllTasks` 같은 표시를 두고, 대장에 필수 규칙이 빠지면 검사기가 실패하도록 만듭니다.
+
+### P2 — 등록부의 버전 기재가 틀렸고, 도구는 버전을 검사하지 않음
+- `docs/NUVIA_CAREER_CONNECTED_FLOW_RULES.md`
+  - 실제 본문 3행: "개정안 1.5"
+  - 등록부 기재: `"v1.1"` (RULE_RESOLUTION 표에도 1.5로 적혀 있음)
+- AGENTS.md
+  - 등록부 기재: `"v1.3"`
+  - 이 값은 WORKFLOW의 버전이고, MASTER 자체의 버전 표기가 아닙니다.
+- **원인:** `validateLedger`가 실패할 때 내는 메시지는 "version/anchor"인데, 실제로는 anchor만 확인합니다. `validateRegistry`도 버전을 대조하지 않습니다.
+- **수정 제안:** 버전 문자열이 본문에 있는지 확인하는 검사를 추가하고, 등록부 값을 바로잡습니다.
+
+### P2 — 규칙을 옮긴 뒤 이전 위치를 가리키는 참조가 남음
+- **위치:** `docs/ai-collaboration/WORKFLOW.md:40`
+- **내용:** 아직 루트 `AGENTS.md`의 「NUVIA·제안서·영상·플래너 전달물의 GitHub 보존과 정리」를 적용하라고 되어 있습니다.
+- **실제 상태:** 이 절은 `docs/rules/STORAGE_RULES.md`로 옮겨졌고, AGENTS.md에는 더 이상 없습니다.
+- **수정 제안:** 링크를 STORAGE_RULES.md로 바꿉니다. 옮긴 절을 가리키는 이전 참조를 찾아내는 검사도 추가하는 것이 좋습니다.
+
+### P2 — MASTER가 지정한 원본 문서가 등록부 `active`에 없음
+- **대상:**
+  - `docs/ROUTE_DESTINATION_CONTRACT.md`
+  - `docs/DEVELOPMENT_BASELINE.md`
+  - `docs/i18n/README.md`
+  - `i18n/programs.json`
+- **상태:** 이 중 3개 문서는 `excludedDirtySources`(다른 작업의 미커밋 변경 때문에 제외)로만 분류되어 있습니다.
+- **충돌:** README는 "`active`만 현행 대상으로 고른다"고 합니다. 이 지시를 그대로 따르면 MASTER가 필수로 읽으라고 한 문서들이 현행 선택에서 빠집니다. 또 pre-commit 훅과 CI도 이 문서들의 변경을 감시하지 않습니다.
+- **수정 제안:** 이 문서들을 "active이지만 이번 커밋에서는 해시를 고정하지 않음" 같은 상태로 분류하거나, README 문구를 고칩니다.
+
+### P2 — 증거 없이 기록된 통과 문구
+- **위치:** 대장의 `regression-tests` 검사
+- **내용:** result에 "CLI completion gate is separately exercised"라고 적혀 있습니다.
+- **문제:** `LOCAL_VERIFICATION.txt`와 `INITIAL_GATE_RESULT.json`에는 `--complete` CLI를 실행해 실패하는 것을 확인한 기록이 없습니다. INITIAL_GATE_RESULT는 `completionRequested:false` 상태의 출력입니다.
+- **수정 제안:** 그 실행 출력을 증거 파일로 추가하거나, 해당 문구를 삭제합니다.
+
+### P2 — 원문을 그대로 옮겼다는 주장을 다시 확인할 수 없음
+- **위치:** `consolidation-20261206.json`
+- **문제:** 이전 MASTER의 기준 해시(5d3f…)는 적혀 있지만, 그 파일이 어느 커밋의 어느 blob인지는 기록되어 있지 않습니다. RULE_RESOLUTION에 따르면 INDEPENDENT-QA-1은 원격 최신 MASTER에만 있던 조항입니다. 따라서 기준본은 HEAD(fc97bb2)나 원격(b4b6776) 중 어느 하나의 그대로가 아니라 둘을 합친 것일 수 있습니다.
+- **결과:** "여섯 원문 조각 일치"는 Codex의 수동 기록만 있고, 다른 사람이 같은 결과를 재현할 수 없습니다.
+- **수정 제안:** 기준 커밋과 blob ID를 기록하고, 같은 대조를 다시 실행할 수 있는 스크립트나 출력을 증거로 남깁니다.
+
+### P2 — 지난 작업 대장 때문에 CI가 계속 실패하게 됨
+- **위치:** `run-rule-checks.mjs:11-12`
+- **문제:** 주석에는 "Records remain valid for their own pinned source versions"라고 되어 있습니다. 하지만 실제로는 모든 대장을 현재 파일 기준으로 해시 대조합니다.
+- **영향:** 앞으로 EXECUTION_RULES 같은 규칙을 정상적으로 고치기만 해도 이번 대장이 영구히 실패하고 CI가 계속 빨간색이 됩니다. 이를 피하려면 해시를 일괄 갱신하게 되는데, README는 바로 그 일괄 갱신을 금지합니다.
+- **수정 제안:** 지난 대장은 `archived` 상태로 두고, 기록된 커밋의 blob 기준으로 검증합니다.
+
+### P2 — 수량·언어 검사가 작성자가 적은 값과만 비교함
+- **대상:** `file-count`, `locales` 검사
+- **문제:** 기대값(expected)은 대장을 작성한 사람이 직접 적습니다. 예를 들어 규칙상 14개가 필요한 산출물을 13개만 나열하고 `expected:13`으로 적으면 통과합니다. 규칙 원문에 있는 수량이나 15개 언어 정책과는 연결되어 있지 않습니다.
+- **수정 제안:** 기대값이 규칙 원문의 해당 문구(anchor)에서 나왔음을 기록하게 하거나, 디렉터리·glob 기준으로 실제 파일을 세도록 바꿉니다.
+
+### P3 — 경미한 문제
+- **문구 맥락:** 원문을 그대로 옮기면서 "아래 규칙"(EXECUTION_RULES 8항), "이 MASTER"(RULE_MAINTENANCE 9행) 같은 표현이 새 파일에서는 가리키는 대상이 어긋납니다.
+- **JPEG 방향 정보:** EXIF Orientation을 무시하므로 회전된 JPEG는 너비·높이가 화면과 반대로 나올 수 있습니다.
+- **`forbidden` 형식:** 배열이 아닌 문자열을 넣으면 글자 하나씩 검사합니다. 결과가 지나치게 엄격해질 뿐 우회는 아닙니다.
+- **경로 검사 공백:**
+  - 등록부의 retired 항목 경로는 경로 탈출을 검사하지 않습니다.
+  - `check-staged-rules`는 `C:` 같은 드라이브 경로를 막지 않습니다. 다만 checkout-index 단계에서 실패할 것으로 보입니다.
+- **테스트 공백:** 다음 경우에 대한 테스트가 없습니다.
+  - 모든 검사가 excluded인 대장의 완료 처리
+  - CLI 종료 코드
+  - 등록부의 active anchor, dependencies, retiredReferences
+  - symlink·백슬래시·절대 경로
+  - 부분 스테이징 스냅샷
+  - 또한 "uncovered rules" 테스트는 알 수 없는 규칙 ID 오류 때문에도 실패하므로, 검사 연결 로직이 고장 나도 통과합니다.
+- **CI가 독립적이지 않음:** 검사기 코드와 검사 대상 데이터가 같은 커밋 안에서 함께 바뀔 수 있습니다. 브랜치 보호나 CODEOWNERS가 없으면 커밋 하나로 검사 자체를 약하게 만들 수 있습니다. README는 이 한계를 과장 없이 밝히고 있습니다. 액션은 `@v4` 태그로만 지정되어 있습니다.
+- **훅 실행 권한:** `filemode=false` 환경이라 `.githooks/pre-commit`이 실행 권한(+x)을 가진 채 커밋됐는지 확인할 수 없습니다. Linux/mac에서 새로 clone하면 훅이 실행되지 않을 수 있습니다.
+
+## 3. 잘된 점 (코드를 읽고 확인한 범위)
+
+- **해시 고정:** 증거 파일이 없거나 해시가 다르면 실패합니다. 규칙 원본의 해시도 고정합니다. `pass`에는 증거와 assertion이 반드시 있어야 하고, assertion이 읽는 파일도 증거로 고정된 파일이어야 합니다.
+- **완료 차단:** `pending`, `fail`, `unverified`, `approval-pending` 상태가 있으면 `--complete`가 실패합니다.
+- **경로 검사:** 상대 POSIX 경로만 받고, 절대 경로·백슬래시·`..`·symlink를 통한 탈출을 막습니다. `.git/config`에서 `symlinks=false`도 확인했습니다.
+- **부분 스테이징:** 훅이 index(스테이징 영역)의 사본에서 검사하도록 설계되어 있습니다. 검사 스크립트도 index에서 읽고, 폐기된 파일을 다시 들여오는 것도 감지합니다. 이 설계는 타당하다고 봅니다. 실제 동작은 확인하지 못했습니다.
+- **줄바꿈 차이:** `.gitattributes`에 `eol=lf`가 지정되어 있어 Windows와 Linux 사이 CRLF 때문에 해시가 달라지는 문제를 대비했습니다.
+- **훅 설정:** `core.hooksPath = .githooks`가 설정되어 있음을 확인했습니다.
+- **불확실 자료 보존:** uncertain 9건은 삭제되지 않았고 `active`로 올라가지도 않았습니다. `deletedFiles: []`이며 retired 2건은 다시 들여오면 차단됩니다. 등록부 수량(active 31 / reference 10 / uncertain 9 / retired 2)을 직접 세어 보니 LOCAL_VERIFICATION 기재와 같습니다.
+- **과거 기록 분리:** 백엔드 문서에서 과거 관찰 기록이 분리되었습니다. master/devel 배포 계약은 그대로 유지되어 있습니다.
+- **과장 여부:** README와 EXECUTION_RULES는 브랜치 보호, 배포 승인, 시각검수, 수동 검수의 진실성을 도구가 보증한다고 과장하지 않습니다.
+
+## 4. 아직 실행하지 않은 검수
+
+- 등록부와 대장에 적힌 모든 SHA256을 실제 파일과 대조하는 것
+- `node --test`, `run-rule-checks`, `--complete` CLI를 직접 실행하는 것
+- 부분 스테이징 상태에서 pre-commit 훅이 실제로 막는지, index에 없는 경로가 있을 때 `checkout-index`가 실패하는지
+- GitHub Actions의 원격 실행 결과와 원격 브랜치의 커밋 내용 (Git 상태 스냅샷상 `CLAUDE.md`, `.github/`, `.githooks/`, 여러 규칙 문서가 아직 untracked이므로 GitHub 보존은 미완료)
+- 기준이 된 이전 MASTER와 여섯 원본을 실제로 대조하는 것
+- 미등록 규칙 문서 전체의 의미 검토
+
+## 5. 판정 범위
+
+- **이번 판정 (FAIL):** 규칙 통합 문서, 등록부, 작업 대장, 검사 스크립트, pre-commit 훅, CI 설정에 대한 정적 코드 검토입니다.
+- **통과 조건:** 위 P1 2건과 P2 항목을 고친 뒤 다시 검토해야 합니다. 대장의 `local-hook`, `claude-review`, `github-preservation` 3건이 `pending`이라 이번 작업도 아직 완료 상태가 아닙니다.
+- **이번 판정에 포함되지 않음:** 제품 기능, 15개 언어·기기·학교급·계정 QA, 게시·발송·배포 승인.

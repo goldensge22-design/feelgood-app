@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+task_dir=$(mktemp -d)
+trap 'rm -rf "$task_dir"' EXIT HUP INT TERM
+# Read only registered staged sources, not unrelated product assets or dirty working files.
+git show :scripts/check-staged-rules.mjs > "$task_dir/check-staged-rules.mjs"
+node "$task_dir/check-staged-rules.mjs" "$task_dir"

@@ -1,0 +1,34 @@
+# Local rule-maintenance verification / 2026-12-06 KST
+Owner: Codex
+Local branch: codex/enterprise-scoring-rules
+Local HEAD: fc97bb2d3c048b8eb23090e559c0a0fd63285fd9
+Remote baseline: b4b6776cde0c9dc3eb5777e0bf1097f778b73c6e
+Existing dirty product changes preserved; no result content modified.
+MASTER 58278 -> 24419 bytes. Six source sections conserved by SHA256 after relative-link relocation.
+31 active, 10 reference/tool, 9 uncertain preserved, 2 previously retired guarded.
+No uncertain files deleted. No new product UI or deployment.
+
+Command: node --test scripts/test-rule-execution.mjs
+✔ valid evidence passes (8.4266ms)
+✔ missing evidence blocks pass (3.8631ms)
+✔ stale evidence blocks pass (4.2759ms)
+✔ changed rule invalidates prior result (5.4772ms)
+✔ unverified blocks completion but draft remains usable (4.5561ms)
+✔ exclusions require reasons (3.8926ms)
+✔ uncovered rules and duplicate checks fail (3.2947ms)
+✔ required and forbidden text enforced (6.5934ms)
+✔ count cannot count same file twice (4.5991ms)
+✔ exact locale set rejects missing or duplicate locales (9.8955ms)
+✔ PNG dimensions and unsupported formats (7.8471ms)
+✔ JPEG dimensions (0.5504ms)
+✔ manual review requires reviewer time and pinned final asset (4.7862ms)
+✔ path traversal rejected (4.8823ms)
+✔ retired rule cannot be reintroduced (4.529ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.5176

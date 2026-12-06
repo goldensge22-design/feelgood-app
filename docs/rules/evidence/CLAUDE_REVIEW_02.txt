@@ -1,0 +1,53 @@
+I've read all the requested files. One P1 issue remains, so I'm writing up the verdict now.
+
+# Re-verification of the `.rule-maintenance-review/` snapshot: **FAIL (1 P1)**
+
+**How I checked:** I read every requested file with Read/Glob. I had no way to run anything, so this review has these limits:
+- I did not run any tests or checks myself. The 25 tests (24 passed, 1 skipped) come from the provided log `LOCAL_VERIFICATION_V2.txt`.
+- I did not calculate any SHA256 or Git blob values. Every hash in the ledger, registry and consolidation record is as provided, not checked.
+- I did not read any product or student files, and I changed nothing.
+
+## P1: the commit hook's tests can run Git against the real repository
+
+**Where:** `.githooks/pre-commit` → `scripts/check-staged-rules.mjs:27` → `scripts/run-rule-checks.mjs:17` → `scripts/test-rule-execution.mjs:80-112`
+
+**What happens:**
+1. During a commit, Git passes `GIT_DIR`, `GIT_WORK_TREE` and `GIT_INDEX_FILE` to the pre-commit hook. The githooks(5) manual says a hook that runs Git in another repository must clear these.
+2. `check-staged-rules.mjs` passes the whole environment on (`env:{...process.env,...}`).
+3. `run-rule-checks.mjs` starts the tests with `spawnSync` and no environment override, so the tests inherit those variables too.
+4. `gitFixture` and the archive test then run `git init`, `git config core.autocrlf false`, `git add .` and `git commit -qm fixture` inside a temp folder.
+
+**How to reproduce:** commit from a linked worktree, where `GIT_DIR` is absolute (Git may also make it absolute when you commit from a subdirectory). Or repeat the documented `git hook run pre-commit` with a separate index given as an absolute `GIT_INDEX_FILE`.
+
+**Expected:** the fixture Git commands only touch the temp repository.
+
+**Actual (from reading the code; I have not reproduced it):**
+- **Absolute `GIT_INDEX_FILE`:** `git add .` writes fixture files into the real index, including `AGENTS.md` with the content `fixture` and the fixture `docs/rules/registry.json`. Git re-reads the index after pre-commit, so this can end up in the user's commit.
+- **Absolute `GIT_DIR` (linked worktree):** the fixture's `core.autocrlf false` setting is written to the real repository config. Its `git commit` also creates a `fixture` commit on the real branch. That is a history change the user never asked for, which AGENTS.md forbids.
+
+**Why the evidence doesn't rule it out:** `HOOK_INSTALLATION.txt` only says "executed against a dedicated index. Exit code 0". There is no before/after comparison of that index (for example with `git ls-files -s`). At the top level of a normal checkout both values are relative paths, so the bug would not show up, which may be why it was missed.
+
+**Fix:**
+- Remove `GIT_DIR`, `GIT_WORK_TREE`, `GIT_INDEX_FILE`, `GIT_OBJECT_DIRECTORY`, `GIT_COMMON_DIR`, `GIT_PREFIX` and `GIT_ALTERNATE_OBJECT_DIRECTORIES` from the environment when `run-rule-checks.mjs` starts the tests, and from the fixture's `git` calls.
+- Add a regression test that runs the suite with an absolute `GIT_INDEX_FILE` and `GIT_DIR` and confirms the outer index, config and HEAD are unchanged.
+
+## P3 (doesn't block)
+- **Ledger wording:** the `method` of `regression-tests` still says "15개 회귀" (15 regressions), but its `result` says 25.
+- **Stale blocked-result evidence:** `COMPLETE_BLOCKED_RESULT.json` was captured when `local-hook` was still `pending`, so it doesn't match the current ledger, where it is `pass`. Label it as an earlier capture or regenerate it.
+- **`check-rule-consolidation.mjs:17`:** `String.replace` only restores the first match. If a replaced phrase appears more than once, the check gives a false failure rather than a false pass.
+- **Coverage:** the consolidation check only verifies the six moved files. The `supersededClauses` entries for `OUTREACH_OPERATION_RULES.md` and `REPORT_DELIVERY_RULES.md` are recorded as an audit trail only; no code checks them.
+
+## Confirmed fixed (static reading only)
+- **Evidence-bearing pass per rule:** `--complete` now requires a `pass` with evidence for every applied rule, so marking everything `excluded` no longer completes (`check-rule-execution.mjs:151-152`).
+- **Mandatory rules:** all four common rules are marked mandatory in the registry. Leaving one out fails, and they can't be put in `excludedRules`.
+- **Version and anchor checks:** both are checked against the actual source text, for ledger rules and for active registry entries.
+- **Expected values:** counts, languages and image sizes must appear in the linked rule anchor (`expectedBasis`).
+- **Archived ledgers:** these are now checked against the files as they were at `sourceCommit`, and any edit beyond the archive markers is caught. The CI workflow uses `fetch-depth: 0` so that history is available.
+- **Staged snapshot:** files are taken from the commit index, and a retired file being re-added is forced into the snapshot so it gets caught.
+- **Uncommitted active documents:** these are listed in `externalActiveSources` and only checked for existence. Their content is deliberately left out of this commit's hash checks.
+- **WORKFLOW:** now links to `STORAGE_RULES`, and the ledger's `workflow` rule is covered by the `claude-review` check.
+- **No completion overclaim:** the ledger still has `completionRequested:false`, and `claude-review` and `github-preservation` are `pending`.
+
+## Verdict
+**This static review of the rule-consolidation code FAILS because of the P1 above.** Once the GIT environment variables are cleared and the regression test is added, please send the updated files and hashes and I'll re-check. This verdict doesn't cover product QA, deployment or GitHub preservation (still pending).
+Receipt response-stale for live inventory changes; this review refers to the explicitly named v2 snapshot, not the final version.

@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "taskId": "rule-maintenance-20261206",
+  "scope": "현재 저장소 구규칙 통합·불확실 자료 보존·자동 검사 도구·GitHub 보존",
+  "owner": "Codex",
+  "completionRequested": false,
+  "rules": [
+    {
+      "id": "execution",
+      "version": "RULE-EXECUTION-1 v1.1",
+      "anchor": "RULE-EXECUTION-1 v1.1",
+      "path": "docs/rules/EXECUTION_RULES.md",
+      "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b"
+    },
+    {
+      "id": "storage",
+      "version": "2026-12-06 통합",
+      "anchor": "보존·원격 검증·정리 규칙",
+      "path": "docs/rules/STORAGE_RULES.md",
+      "sha256": "d7ec2547b4cceb96944bd248b42f31eed16e6c1db6a0ce9989c9df2bf6dad022"
+    },
+    {
+      "id": "maintenance",
+      "version": "2026-12-06 통합",
+      "anchor": "규칙 갱신과 대체",
+      "path": "docs/rules/RULE_MAINTENANCE.md",
+      "sha256": "9d1ba209260ab431617b1cf51602330ab1ad8a60733f648e21edc2d0619ffaa1"
+    },
+    {
+      "id": "reporting",
+      "version": "2026-12-06 통합",
+      "anchor": "실행·증거·진행 보고",
+      "path": "docs/rules/REPORTING_RULES.md",
+      "sha256": "49376051b379c14a66daa3ab25bbb40ae18071005285e4897960c22f48b01dbc"
+    },
+    {
+      "id": "workflow",
+      "version": "규칙 버전 1.3",
+      "anchor": "최종 작업 순서",
+      "path": "docs/ai-collaboration/WORKFLOW.md",
+      "sha256": "3e65f99260fb92fc882ea5592518df8b2b29cee8794d96f3ec02133e1407f301"
+    },
+    {
+      "id": "task-plan",
+      "version": "2026-12-06",
+      "anchor": "원본은 6개",
+      "path": "docs/rules/MAINTENANCE_PLAN_20261206.md",
+      "sha256": "9de0be4870ae2c889eff0dc251b92b79034ecef5e705ff97e9b38a62326280c8"
+    },
+    {
+      "id": "outreach",
+      "version": "운영 1.7",
+      "anchor": "운영 1.7",
+      "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+      "sha256": "b0576dade0b048ba5f30958af518148a5ceffbc23758158a4b49705d4fa53a21"
+    },
+    {
+      "id": "delivery",
+      "version": "2026-11-30 추가",
+      "anchor": "2026-11-30 추가",
+      "path": "docs/marketing/REPORT_DELIVERY_RULES.md",
+      "sha256": "d7b910a5b8792f61beddb88e771054ddb916d990182f903fa48d28456eb29276"
+    }
+  ],
+  "checks": [
+    {
+      "id": "consolidated-originals",
+      "ruleIds": [
+        "maintenance",
+        "storage"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "이전한 여섯 원문 해시 대조·보존 분류 검토",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/evidence/LOCAL_VERIFICATION.txt",
+          "sha256": "b7c013e2471d8fe6eefa3857b2fc3c5decb09a54b7673a17601df530484c179a"
+        }
+      ],
+      "assertion": {
+        "type": "manual",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-06T02:23:25.473Z",
+        "result": "Six original sections, explicit superseded-clause audit and original MASTER blob are checked by executable comparator. No uncertain files deleted.",
+        "subjects": [
+          {
+            "path": "docs/rules/consolidation-20261206.json",
+            "sha256": "02a815ae6fc2e5f2ed17205f9e1de65f5acf46ccb1dd4b7198561a33446caf4f"
+          },
+          {
+            "path": "docs/rules/archive/MASTER_BEFORE_20261206.txt",
+            "sha256": "5d3f2246dd5aef9222913262c043b8fed6f29faa7c56eae0aa913893006bfdf4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "six-source-files",
+      "ruleIds": [
+        "maintenance",
+        "task-plan"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "통합 원본 6파일 존재와 개수 확인",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/EXECUTION_RULES.md",
+          "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b"
+        },
+        {
+          "path": "docs/rules/DOMAIN_RULES.md",
+          "sha256": "0d4838fe6d4ded9dd37bcd9e855e2dac6f9b5273b3441c092f00e51ceb48aa17"
+        },
+        {
+          "path": "docs/rules/STORAGE_RULES.md",
+          "sha256": "d7ec2547b4cceb96944bd248b42f31eed16e6c1db6a0ce9989c9df2bf6dad022"
+        },
+        {
+          "path": "docs/rules/RULE_MAINTENANCE.md",
+          "sha256": "9d1ba209260ab431617b1cf51602330ab1ad8a60733f648e21edc2d0619ffaa1"
+        },
+        {
+          "path": "docs/rules/REPORTING_RULES.md",
+          "sha256": "49376051b379c14a66daa3ab25bbb40ae18071005285e4897960c22f48b01dbc"
+        },
+        {
+          "path": "docs/rules/REPLACEMENT_RULES.md",
+          "sha256": "a825f651934a0a435334e2ef525fa4c0b638152924a6aa61b15770c2432500eb"
+        }
+      ],
+      "assertion": {
+        "type": "file-count",
+        "files": [
+          "docs/rules/EXECUTION_RULES.md",
+          "docs/rules/DOMAIN_RULES.md",
+          "docs/rules/STORAGE_RULES.md",
+          "docs/rules/RULE_MAINTENANCE.md",
+          "docs/rules/REPORTING_RULES.md",
+          "docs/rules/REPLACEMENT_RULES.md"
+        ],
+        "expected": 6,
+        "expectedBasis": {
+          "ruleId": "task-plan",
+          "anchor": "MASTER에서 분리할 원본은 6개"
+        }
+      }
+    },
+    {
+      "id": "execution-invariants",
+      "ruleIds": [
+        "execution"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "다섯 검사 절차와 불확실 자료 보호 문구 확인",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/EXECUTION_RULES.md",
+          "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b"
+        }
+      ],
+      "assertion": {
+        "type": "required-text",
+        "path": "docs/rules/EXECUTION_RULES.md",
+        "required": [
+          "적용 규칙·버전·검증 방법",
+          "수량·필수 문구·언어·파일 규격",
+          "실제 최종본",
+          "증거 없는 항목은 `미확인`",
+          "같은 오류를 탐지하는 검사를 추가·실행",
+          "필요할지 모르는 규칙·파일은 삭제하지 않고"
+        ]
+      }
+    },
+    {
+      "id": "regression-tests",
+      "ruleIds": [
+        "execution"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "27개 회귀: 증거·완료 차단·기대값·CLI·과거 blob·스테이징·Git 환경 격리",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/evidence/LOCAL_VERIFICATION_FINAL.txt",
+          "sha256": "cf5d18b826be697b2e10fcba0b997dfacf10b0cd70df13964a2a0edc22d4b37c"
+        },
+        {
+          "path": "docs/rules/evidence/GIT_ISOLATION_FIX.txt",
+          "sha256": "2675c74cc182f21f8cd431cbe44f8e1282e74f3679a4fac2b94e2139d9058c2f"
+        },
+        {
+          "path": "docs/rules/evidence/COMPLETE_BLOCKED_RESULT.json",
+          "sha256": "4ac382b4982a29088585f52d13a841668b7a12f63955eb11e09ed5e19a5f549d"
+        }
+      ],
+      "assertion": {
+        "type": "manual",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-06T02:23:25.476Z",
+        "result": "27 tests: 26 passed, 1 skipped (Windows symlink privilege), 0 failed.",
+        "subjects": [
+          {
+            "path": "scripts/check-rule-execution.mjs",
+            "sha256": "9dc94a28cfd25193724dfdb46ab2cfb8bde63421881e5730fbd55d8a2fa98921"
+          },
+          {
+            "path": "scripts/test-rule-execution.mjs",
+            "sha256": "0c9b31380b75aa0470f2a7986eada4d6920efdf2bfac452483521427b6e8ec4c"
+          },
+          {
+            "path": "scripts/check-staged-rules.mjs",
+            "sha256": "7b4aca75770dc0d53251c6de9ba46ac37fe0582cfea3e4295dd5f03217acf2f1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "local-hook",
+      "ruleIds": [
+        "execution"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "스테이징 스냅샷 훅 설치·실행",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/evidence/HOOK_INSTALLATION.txt",
+          "sha256": "faa27ea5e942bfbe3602db4f9d7d151340997a06eb32803728401e310b0acfd2"
+        },
+        {
+          "path": "docs/rules/evidence/STAGED_ADVERSARIAL.json",
+          "sha256": "798c3f16c091cbdba998ab24c0ffaf4ae1e506fd916c9e6686dc679f4e5a08b3"
+        }
+      ],
+      "assertion": {
+        "type": "manual",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-06T02:34:04.366Z",
+        "result": "Installed repository-local hook and exercised staged snapshot. Three adversarial paths blocked.",
+        "subjects": [
+          {
+            "path": ".githooks/pre-commit",
+            "sha256": "4653185198c78cb3c183f9267b4830ae4f3b17290e5c325474094b1bf12e7537"
+          },
+          {
+            "path": "scripts/check-staged-rules.mjs",
+            "sha256": "7b4aca75770dc0d53251c6de9ba46ac37fe0582cfea3e4295dd5f03217acf2f1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "claude-review",
+      "ruleIds": [
+        "execution",
+        "workflow"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "동일 검사 도구·규칙의 Claude 독립 코드 검토",
+      "status": "pending"
+    },
+    {
+      "id": "github-preservation",
+      "ruleIds": [
+        "storage"
+      ],
+      "owner": "Codex",
+      "stage": "원격 보존",
+      "method": "새 브랜치 원격 커밋·파일 보존 확인",
+      "status": "pending"
+    },
+    {
+      "id": "product-qa",
+      "ruleIds": [
+        "execution"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "변경 범위 대조",
+      "status": "excluded",
+      "reason": "규칙과 검사 도구 변경. 제품 UI·15언어/기기·학생 결과·게시·발송·운영 배포 변경 없음. 실제 제품 QA 통과로 보고하지 않음."
+    },
+    {
+      "id": "reporting-evidence",
+      "ruleIds": [
+        "reporting"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "현재 단계와 실제 실패·미완료·범위 기록 대조",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/rules/evidence/REVIEW_FIXES.txt",
+          "sha256": "007cbe9e207169766473bb6fae64c7d98da077944612e734473c63995fd00029"
+        },
+        {
+          "path": "docs/rules/evidence/CLAUDE_REVIEW_01.txt",
+          "sha256": "a01ad5864388203c89615c7f48ec46914a9514b05070053af0a4585bef8399aa"
+        }
+      ],
+      "assertion": {
+        "type": "required-text",
+        "path": "docs/rules/evidence/CLAUDE_REVIEW_01.txt",
+        "required": [
+          "FAIL",
+          "실행하지 않은"
+        ]
+      }
+    },
+    {
+      "id": "obsolete-outreach-limit",
+      "ruleIds": [
+        "outreach"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "대체된 발송 상한 중복 문구 제거",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+          "sha256": "b0576dade0b048ba5f30958af518148a5ceffbc23758158a4b49705d4fa53a21"
+        }
+      ],
+      "assertion": {
+        "type": "required-text",
+        "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+        "required": [
+          "하루 국내20·해외40"
+        ],
+        "forbidden": [
+          "일일 20+20",
+          "국내 20건·해외 20건"
+        ]
+      }
+    },
+    {
+      "id": "obsolete-report-title",
+      "ruleIds": [
+        "delivery"
+      ],
+      "owner": "Codex",
+      "stage": "검수",
+      "method": "현행 통합 제목과 과거 제목 조회 조건 구분",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "docs/marketing/REPORT_DELIVERY_RULES.md",
+          "sha256": "d7b910a5b8792f61beddb88e771054ddb916d990182f903fa48d28456eb29276"
+        }
+      ],
+      "assertion": {
+        "type": "required-text",
+        "path": "docs/marketing/REPORT_DELIVERY_RULES.md",
+        "required": [
+          "마케팅 성과보고 (바이어·인스타)",
+          "중복 조회"
+        ],
+        "forbidden": [
+          "- 제목: `[FeelGood] YYYY-MM-DD 바이어 성과보고",
+          "목표20+20"
+        ]
+      }
+    }
+  ],
+  "lifecycle": "active"
+}

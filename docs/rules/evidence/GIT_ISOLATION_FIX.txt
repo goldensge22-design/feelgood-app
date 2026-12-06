@@ -1,0 +1,3 @@
+P1 fixed at both boundaries: run-rule-checks removes inherited GIT_* variables for tests; every fixture saves/clears/restores Git environment variables.
+Regression verifies outer absolute GIT_DIR, GIT_INDEX_FILE, config and HEAD unchanged after nested fixture commits.
+Only a dedicated disposable index was affected in development; original branch HEAD and index were preserved.

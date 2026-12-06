@@ -1,0 +1,36 @@
+Owner: Codex
+Scope: rule tooling, not product UI/production QA.
+Command: node --test scripts/test-rule-execution.mjs
+✔ valid evidence passes (7.9489ms)
+✔ missing evidence blocks pass (3.8818ms)
+✔ stale evidence blocks pass (4.5979ms)
+✔ changed rule invalidates prior result (4.1328ms)
+✔ unverified blocks completion but draft remains usable (3.7535ms)
+✔ uncovered rules and duplicate checks fail (3.6544ms)
+✔ required and forbidden text enforced (6.0225ms)
+✔ count cannot count same file twice (3.853ms)
+✔ exact locale set rejects missing or duplicate locales (16.8842ms)
+✔ PNG dimensions and unsupported formats (10.8049ms)
+✔ JPEG dimensions (1.8458ms)
+✔ manual review requires reviewer time and pinned final asset (6.0128ms)
+✔ path traversal rejected (4.4452ms)
+✔ retired rule cannot be reintroduced (6.9095ms)
+✔ all-excluded applied rules cannot complete without evidence (4.4731ms)
+✔ uncovered rule fails independently from unknown rule ID (5.0697ms)
+✔ mandatory rule omission blocks draft and completion (4.9238ms)
+✔ version must be present in pinned rule source (5.0955ms)
+✔ expected count must come from linked rule anchor (6.3711ms)
+✔ registry active version, anchor, dependencies and retired references (6.5789ms)
+✔ absolute paths and backslashes fail (4.3377ms)
+﹣ symlink cannot escape root (4.4807ms) # symlink creation unavailable
+✔ CLI returns nonzero on missing evidence and pending completion (551.4013ms)
+✔ archived completed ledger uses historical Git blobs (893.7532ms)
+✔ staged snapshot rejects stale sources and retired file reintroduction (2180.9039ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 3869.9563

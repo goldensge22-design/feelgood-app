@@ -1,0 +1,4020 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T02:34:34.266Z",
+  "note": "Discovery index only; candidate is not approved current policy. Originals remain authoritative. No Claude receipt implied.",
+  "classification": {
+    "candidate": "rule candidate: filename pattern, or named by path in an AGENTS.md/CLAUDE.md of the same source, or an explicit designation whose evidence sentence was verified. Read the original before applying.",
+    "reference": "handoff/QA/design reference; pass evidence is not reusable.",
+    "tooling": "collaboration runner code; hashed so tool changes invalidate prior reviews."
+  },
+  "sources": [
+    {
+      "id": "feelgood",
+      "path": "C:/Users/golde/GitHub/feelgood-app",
+      "scans": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "docs",
+        "enterprise-dashboard",
+        "school-dashboard-demo",
+        "teacher-guide",
+        "deliverables"
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/GitHub/feelgood-app",
+      "ownRepo": true,
+      "branch": "codex/enterprise-scoring-rules",
+      "head": "fc97bb2d3c048b8eb23090e559c0a0fd63285fd9",
+      "dirty": true,
+      "remote": "https://github.com/goldensge22-design/feelgood-app.git",
+      "freshness": "local-snapshot; remote freshness unverified"
+    },
+    {
+      "id": "backend",
+      "path": "C:/Users/golde/GitHub/feelgood-app/.report-stage/Feelgood_Backend",
+      "scans": [
+        "AGENTS.md",
+        "Docs"
+      ],
+      "exists": false,
+      "gitRoot": null,
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    },
+    {
+      "id": "nuvia",
+      "path": "C:/Users/golde/OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia",
+      "scans": [
+        "."
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia",
+      "ownRepo": true,
+      "branch": "codex/aviation-job-search-20261116",
+      "head": "fe910f0c82e5d16806c13c42a4aece77a5e37f2b",
+      "dirty": true,
+      "remote": "https://github.com/FEELGOOD-Co-LTD/nuvia.git",
+      "freshness": "local-snapshot; remote freshness unverified"
+    },
+    {
+      "id": "nuvia-stage",
+      "path": "C:/Users/golde/GitHub/feelgood-app/.report-stage/nuvia-top5",
+      "scans": [
+        "."
+      ],
+      "exists": false,
+      "gitRoot": null,
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    },
+    {
+      "id": "kids",
+      "path": "C:/Users/golde/OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review",
+      "scans": [
+        "."
+      ],
+      "exists": true,
+      "gitRoot": "C:/Users/golde/OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review",
+      "ownRepo": true,
+      "branch": "main",
+      "head": "a80b11b092a3bb012c3778fb39b92ca8c337eb7c",
+      "dirty": true,
+      "remote": "https://github.com/goldensge22-design/kill-builder-play.git",
+      "freshness": "local-snapshot; remote freshness unverified"
+    },
+    {
+      "id": "planner-preview",
+      "path": "C:/Users/golde/GitHub/feelgood-app/.report-stage/planner-source-20261121",
+      "scans": [
+        "."
+      ],
+      "exists": false,
+      "gitRoot": null,
+      "ownRepo": false,
+      "branch": null,
+      "head": null,
+      "dirty": null,
+      "remote": null,
+      "freshness": "local-snapshot; remote freshness unverified"
+    }
+  ],
+  "documents": [
+    {
+      "source": "feelgood",
+      "path": "AGENTS.md",
+      "sha256": "87c2911662e7e1fc7400e2532fd164a58d0e7fb63219861055784ce145b093a9",
+      "bytes": 24803,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:CLAUDE.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "CLAUDE.md",
+      "sha256": "a355a85913a2d28d898bf83690fc0c101643572d452363f1982094635b3d0c5e",
+      "bytes": 1038,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "deliverables/NUVIA_AI_Career_Plan_v3_20261023/README.txt",
+      "sha256": "01747a305cf46bb5f92651b5a52674c00ad87f64fbd1f3a0e68b5eaa64d9ef5b",
+      "bytes": 1195,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "deliverables/NUVIA_AI_Career_Plan_v3_20261023/REPLIT_HANDOFF.txt",
+      "sha256": "9dd1e34aa288ba7e592bcd12a22bdf9bb6f81b5277f0b80f889974f7d5d60402",
+      "bytes": 3882,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "deliverables/NUVIA_AI_Career_Plan_v3_20261023/SOURCE_AUDIT_AND_QA.txt",
+      "sha256": "60881ddc16e8fa6c71b254aa5b903d98a0140875d16f6c722aa7ba38c01dc44f",
+      "bytes": 4054,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "deliverables/NUVIA_AI_Career_Plan_v4_20261023/REPLIT_HANDOFF_FINAL.txt",
+      "sha256": "114d3ee4bed29c7be532189bc96bbf9d92c18b2384aa840ee40ca17abab99115",
+      "bytes": 5651,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "deliverables/NUVIA_AI_Career_Plan_v4_20261023/UI_REVIEW_AND_QA.txt",
+      "sha256": "04b62f07a69919e6cf79596c5b7ff8384cad6897779fbfc44d44a1ae8de74187",
+      "bytes": 2539,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/BACKEND_ACCESS_CHECK_20261117.md",
+      "sha256": "21b08ae8a4e92b4b44d4971d3a5e1fd4da3838d44e3bb6155a925fa4e5fa3910",
+      "bytes": 4077,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/BACKEND_DEPLOYMENT_RULES.md",
+      "sha256": "1b7ec27b7038374e79a3e6037bf988131d6c4acb8425ce4e6f048b09a7dc1433",
+      "bytes": 2782,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/C_DRIVE_STORAGE_RULES.md",
+      "sha256": "3352cbed1fdea32b1c9e9d726a0f22b80d281c7b206603d316bbcde9c01d7e04",
+      "bytes": 6941,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/DCAS_RESULT_GUIDE_VIDEO_RULES.md",
+      "sha256": "4f8444b0c032b27b32df75d68b0b0bb2cae722c5bf58130f7300c1aa4df22ec7",
+      "bytes": 37749,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/DEVELOPMENT_BASELINE.md",
+      "sha256": "f0d7ef29701611857ed4809d8300a6df4afe2cbe75bee585833efb9bd68cb917",
+      "bytes": 10194,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/HANSEO_VIDEO_RULES.md",
+      "sha256": "2b55228cb00cf77b557e994956792483fd2c8fa8f23bfddeab9fb589e23a3239",
+      "bytes": 5013,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/KPASS_ELEMENTARY_PRODUCTION_20261120.md",
+      "sha256": "c200fe5e1df539a5a46a2d062e20d46a0c3cfd76c264ba3a5143637ca57ace8d",
+      "bytes": 6883,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/NUVIA_CAREER_CONNECTED_FLOW_RULES.md",
+      "sha256": "7814efb76b58fd5c82af2ff7fa9419b00c130839786585ce6019d100c510a0ba",
+      "bytes": 48203,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/NUVIA_LOGGED_IN_SIMULATION_20261118.md",
+      "sha256": "b7d7b75ac3ea63591b8f7e319d2ba79c3949f013ec8cd1e5347e3086db50c408",
+      "bytes": 6330,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/NUVIA_TEACHER_LESSON_FOLLOWUP.md",
+      "sha256": "b89385461191c15005f8f502faae9f9b287d15619b00bb6c774d1a7a62173984",
+      "bytes": 665,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/PLANNER_PREVIEW_PRODUCTION_GAP_20261121.md",
+      "sha256": "fd2202c9f7185f7314e4fc98952d9d6b596588da34a534837a5a8f7206aad719",
+      "bytes": 2948,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/REPORT_PERSONAL_ENTRY_RELEASE_20261121.md",
+      "sha256": "49822382d9cfdfc4ae1286699442cc0b708a09b55576874364e1c046e6117d12",
+      "bytes": 7976,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ROUTE_DESTINATION_CONTRACT.md",
+      "sha256": "2ccd1da14ccdcf886cf2e842c63a83a86ee2be9467f4ff1a9ed5974601c001c9",
+      "bytes": 10398,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/UPSTREAM_RELEASE_SYNC_RULES.md",
+      "sha256": "2133860d4bca9a634664c66910d9251c7cf775b66fac3a63526caaf25baaf4f1",
+      "bytes": 5151,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md",
+      "sha256": "a0c819b92919b3ca7aa46af2ed34da76513412712994676997a1031b4ea4b696",
+      "bytes": 2515,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/VIDEO_PRODUCTION_RULES.md",
+      "sha256": "51787059653e1f8c74664ed802e68149745b91e8415b3ed60201a66bbefa24f4",
+      "bytes": 32359,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/VIDEO_PRODUCT_MOTION_CLAUDE_REFERENCE.md",
+      "sha256": "1358000d30bc6951eb9400dcec240f5b10e3ea142bb221868d0d040e83e9def5",
+      "bytes": 4236,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/IMPLEMENT_BRIDGE.md",
+      "sha256": "f9ea2943f1edd741ce70a4f4da5efa2b451490c32ab8d85490dfd84f98a13726",
+      "bytes": 3793,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/INITIAL_REVIEW.md",
+      "sha256": "b7f32b3d30d97313181bf00b9946ff4094c53dbf5cf002154a0e408e87817f07",
+      "bytes": 1621,
+      "status": "candidate",
+      "basis": [
+        "designated-by:CLAUDE.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/NUVIA_REGRESSION_QA_20261122.md",
+      "sha256": "e2cc29c88ddd6015c2b70ef726be6ff83df5faca78d640f8c966aae2b9c32067",
+      "bytes": 10400,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/RULE_EXECUTION_UPDATE_20261206.md",
+      "sha256": "f027651e1983cce531ee1a5f6fbe4f59eb5f585a316913b3a425b3e9dec47407",
+      "bytes": 2538,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/RULE_RESOLUTION.md",
+      "sha256": "6b88426ae079088b423bfdee8549678834473cfbf2b00d1895216e455ce3b446",
+      "bytes": 5423,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/UPSTREAM_CONFLICTS.md",
+      "sha256": "73e1538e4ab3d8ba898a9d12a68febce1a5769a45dc16dcedaa4be5cd597faa9",
+      "bytes": 2892,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/WORKFLOW.md",
+      "sha256": "3e65f99260fb92fc882ea5592518df8b2b29cee8794d96f3ec02133e1407f301",
+      "bytes": 13178,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md",
+        "designated-by:CLAUDE.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/BACKEND_DEPLOYMENT_EVIDENCE_20261119.md",
+      "sha256": "b9b514ecd9bf0cab74492c102c1f61c55246b3e60f549a48e21b3e166b41be73",
+      "bytes": 8977,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/DISK_CLEANUP_20261127.md",
+      "sha256": "1de69bfe0a0e70c7edc6eeb9da4dbe91e115d7d6a32bf89a9eff36052c2d897c",
+      "bytes": 5646,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_1MONTH_REPLAN_v2_2026-10-05.md",
+      "sha256": "0ec251eb5115316b49025917fde7b9ac9b9d76803d07006aca44ee8e9bf5f576",
+      "bytes": 37804,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_48W_96CONDITIONS_RULES_v3_1_AGES5_19.md",
+      "sha256": "95cc89163cc4291596813fdf94aa6f1e0c76480c4161da57a6a95535f7ff2c4b",
+      "bytes": 79342,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_96_CONDITION_RULEBOOK_REVIEW.md",
+      "sha256": "fc39b9987e79378e62253b34657176edf31eb1b54512587f5e0705a91c503a2c",
+      "bytes": 14538,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_BUTTON_ONLY_PREVENTION_v0_2_REVIEW.md",
+      "sha256": "cd6b9f0698248f65775deaf6cfcae4223d09b9065744bf0b3c37db2ba31ce2d3",
+      "bytes": 10257,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_CLAUDE_PLANNING_HANDOFF_2026-10-04.md",
+      "sha256": "f28d02517d21e38a3468c24395b4f93324b2e27b25ff8d743de8c7dd4b79b0eb",
+      "bytes": 40236,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_COMMON_ACTIVITY_ACCEPTANCE_v3_2.md",
+      "sha256": "cc1d7ad93d37f50e01fdae0255dfd2ad2031ca693f52077f4f4bbd6bfef30c6c",
+      "bytes": 37355,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_EARLY_TO_HIGH_STAGE_RULES_v0_2.md",
+      "sha256": "ee05f544578a87fda04ffdbc9f1454c7ec2b4e58c378cd3364038feefa10dbc2",
+      "bytes": 13382,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_GAME_DEPTH_RULES_v0_1_REVIEW.md",
+      "sha256": "ff25fcd193388bd45e548a482e93fc09817cea7b89e2f747f8b261a2cf6c6a13",
+      "bytes": 14830,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_GUTENBERG_V3_REPLIT_BUILD_REQUEST.md",
+      "sha256": "6365f0920d6878e058abd124a2f4fec618e5adc2f2469a4e191145b5d861a1e0",
+      "bytes": 5358,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_MISSION_RULES_v1_3_CLAUDE_REVIEW.md",
+      "sha256": "719e6beca05c8cfb9eb75e57958e9d870839fde987d633f9fd8b40a5649810ee",
+      "bytes": 18211,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_ONE_PAGE_ACTIVITY_CONTRACT_PRESCHOOL_PLAN_v1_0.md",
+      "sha256": "0ef3cc9e6c9992ccc17938d03fa5897a7510d016d3898398cbe32f5772db561a",
+      "bytes": 3354,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_PASS_TRAINING_DESIGN_v0_1_REVIEW.md",
+      "sha256": "d38fa197947be18c5817bd1fd14fde32becd3092787d3345f8b40196a9a5afc8",
+      "bytes": 17518,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_PRESCHOOL_CREATIVE_STAMP_DEMO_CONTRACT.md",
+      "sha256": "01fee5d0b591ea9b41b0ed58595d3d6d6b2942ad01e2f0e6cb1766088b5f48a0",
+      "bytes": 7980,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_REPLIT_STAMP_SCALE_BOOK_RENDER_REQUEST.md",
+      "sha256": "c44a0b92bb4ea620d3b8364301c269b98837beb683e64167a1172a5c835f9123",
+      "bytes": 3605,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/NUVIA_HISTORY_V3_2_DEMO_QA.md",
+      "sha256": "9fc60bcb8fab1e06d91c6a27c97efdc4b74f12db8058c22d1868a38a4373abec",
+      "bytes": 6213,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/ASSET_INVENTORY.md",
+      "sha256": "5e5f301668425abacb7c9a158f00c29a7cfc9666d08385f2bd2858d3863feab7",
+      "bytes": 2721,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/NUVIA_HISTORY_1MONTH_INTEGRATED_RULEBOOK.md",
+      "sha256": "aef0947df3e9ac14b231f6453a8506c7355c216ae4885103c7c8c98c2e18aa4a",
+      "bytes": 33194,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/README_REPLIT_DELIVERY.md",
+      "sha256": "ec173525334fdaf3eb6ecadcd862b32f1cda3b191fa784548e456c1706842568",
+      "bytes": 1525,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/01_REVIEW.md",
+      "sha256": "6646a083251541cd9ae87f9caf0cbfa40f99e59f77c2c19010418ef4029d69ac",
+      "bytes": 13372,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/02_IMPLEMENTATION_ADDENDUM.md",
+      "sha256": "221339500a20e7eb6cb836c6f1f720b047aeffc041ad2e142eef44c464496c12",
+      "bytes": 26764,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/03_REPLIT_HANDOFF.md",
+      "sha256": "bca22d5af80bb492d68a7a2a30ea23c37a1de3b3a32bb4fc9658280f15c2efcc",
+      "bytes": 7944,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/README.md",
+      "sha256": "5b71ce332b7ed2eee2602e52bffbb58d0990e93ad8e7a86680ae5061459f8abe",
+      "bytes": 1644,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/sources/NUVIA_HISTORY_1month_plan.md",
+      "sha256": "6c4a7f52ae0773ef68684e1951bef7507c5187f5065128a55819d25d06092f93",
+      "bytes": 88547,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_IMAGE_CONCEPTS_2026-10-04/README.md",
+      "sha256": "eb98b58725fe2707e8edb2ccab63eb4d9b6209f7d3518383ecc65fa15b48b4ef",
+      "bytes": 3268,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_OPERATION_FLOW_2026-10-04/README.md",
+      "sha256": "85d39d53252d710bc9b0647858734d48f1729f432922d9a6bbec5a59a46115e0",
+      "bytes": 3175,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_CONCEPTS_2026-10-04/README.md",
+      "sha256": "dbda1f79d779a5eccec10b6540f69ea1635822c444ae2dc7efa8c1ed27422d18",
+      "bytes": 3225,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/PROMPTS.md",
+      "sha256": "2c69fa1e9a527c325ff0bb878075c937c679c05e66826d7d7c5fa9e2f2bac40c",
+      "bytes": 9408,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/REPLIT_DEMO_CONTRACT.md",
+      "sha256": "889b58469accdd57776b9ea0b57df10f80465d763e1ed6f3a8db0675f977f3a5",
+      "bytes": 12318,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/UIUX_PLAN.md",
+      "sha256": "35b6ae99a136a7a5ade0454a203ff0d6f29dccdd73c014d29a4cd80cb367d9f8",
+      "bytes": 6294,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/W04_GAMEPLAY_VISUAL_AND_INTERACTION_ACCEPTANCE_2026-10-06.md",
+      "sha256": "5028599e1af5598522e76787e14ad67587a03c535ab31ec91b42951f26fdc1fc",
+      "bytes": 10611,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UPPER_ELEMENTARY_UIUX_2026-10-05/README.md",
+      "sha256": "2f46204baada713ffab89c641732057e760926b5ddde80c10629b4160eca78d8",
+      "bytes": 4974,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/i18n/README.md",
+      "sha256": "cf5e31ce5079a88598f43a1c7a3e18ba6b4fba6b2108d9d919736c12f42d4c33",
+      "bytes": 18434,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/B2C_AUTOMATION_LAUNCH_RULES.md",
+      "sha256": "035a22bc37c9f398d90ae8f306c7912de23cbe357084fb4e1438a4a92efbe80b",
+      "bytes": 9092,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/INSTAGRAM_MEASUREMENT_RULES.md",
+      "sha256": "1041f9aae532f72ec37195da3cc7fc40a79f8b8ebf4fa983ebd0b3cc47624490",
+      "bytes": 10578,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/INSTITUTION_PERSONALIZATION_RULES.md",
+      "sha256": "d559fc659712d84372e61403fe89947e6544672c83401c808f829c312c3c55d4",
+      "bytes": 16811,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/OUTREACH_MEASUREMENT_RULES.md",
+      "sha256": "5b928210ae368158669d94498239c9ece107ac376d83b93454fd72e978285414",
+      "bytes": 11151,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+      "sha256": "b0576dade0b048ba5f30958af518148a5ceffbc23758158a4b49705d4fa53a21",
+      "bytes": 25103,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/REPORT_DELIVERY_RULES.md",
+      "sha256": "d7b910a5b8792f61beddb88e771054ddb916d990182f903fa48d28456eb29276",
+      "bytes": 3016,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md",
+      "sha256": "18b87926d505243a738e138f4f4a65b88437a26b0437176a7bd45ec052a9879d",
+      "bytes": 16910,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/marketing/SOCIAL_CONTENT_RULES.md",
+      "sha256": "aad7c1a1a728648aea4127360cc285ec2dad0b2f1c2811856cc9e5448976e2d6",
+      "bytes": 85542,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/CLAUDE_QA_REQUEST.md",
+      "sha256": "706d18b877b537560785a835f813e04fb7f1554ad080145d1f3947dd949e1388",
+      "bytes": 1680,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/DOMAIN_RULES.md",
+      "sha256": "0d4838fe6d4ded9dd37bcd9e855e2dac6f9b5273b3441c092f00e51ceb48aa17",
+      "bytes": 14597,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/EXECUTION_RULES.md",
+      "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b",
+      "bytes": 5727,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md",
+        "designated-by:CLAUDE.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/MAINTENANCE_PLAN_20261206.md",
+      "sha256": "9de0be4870ae2c889eff0dc251b92b79034ecef5e705ff97e9b38a62326280c8",
+      "bytes": 1162,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/README.md",
+      "sha256": "b3b007f0430ca5e74c59cbe4cfd3ed1148ae025130608d4dd687a1e179330982",
+      "bytes": 6256,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md",
+        "designated-by:CLAUDE.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/REPLACEMENT_RULES.md",
+      "sha256": "a825f651934a0a435334e2ef525fa4c0b638152924a6aa61b15770c2432500eb",
+      "bytes": 2991,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/REPORTING_RULES.md",
+      "sha256": "49376051b379c14a66daa3ab25bbb40ae18071005285e4897960c22f48b01dbc",
+      "bytes": 4626,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/RULE_MAINTENANCE.md",
+      "sha256": "9d1ba209260ab431617b1cf51602330ab1ad8a60733f648e21edc2d0619ffaa1",
+      "bytes": 2835,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/STORAGE_RULES.md",
+      "sha256": "d7ec2547b4cceb96944bd248b42f31eed16e6c1db6a0ce9989c9df2bf6dad022",
+      "bytes": 7824,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/archive/MASTER_BEFORE_20261206.txt",
+      "sha256": "5d3f2246dd5aef9222913262c043b8fed6f29faa7c56eae0aa913893006bfdf4",
+      "bytes": 58278,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/evidence/CLAUDE_REVIEW_01.txt",
+      "sha256": "a01ad5864388203c89615c7f48ec46914a9514b05070053af0a4585bef8399aa",
+      "bytes": 14070,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/evidence/HOOK_INSTALLATION.txt",
+      "sha256": "faa27ea5e942bfbe3602db4f9d7d151340997a06eb32803728401e310b0acfd2",
+      "bytes": 285,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/evidence/LOCAL_VERIFICATION.txt",
+      "sha256": "b7c013e2471d8fe6eefa3857b2fc3c5decb09a54b7673a17601df530484c179a",
+      "bytes": 1472,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/evidence/LOCAL_VERIFICATION_V2.txt",
+      "sha256": "b1f3e4a20f25ccc532b9be7f31e59e18e0b2069b98c98fbcd04078fb041fb708",
+      "bytes": 1740,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/rules/evidence/REVIEW_FIXES.txt",
+      "sha256": "007cbe9e207169766473bb6fae64c7d98da077944612e734473c63995fd00029",
+      "bytes": 904,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/video-handoffs/DCAS_안경_인사_립싱크_참고.txt",
+      "sha256": "829401e9e2127db63937d91f0191c7f4f4ef85261d193ae7524811dde023dc49",
+      "bytes": 568,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/video-handoffs/DCAS_청소년_안경_원테이크_Codex_인계.md",
+      "sha256": "3d05a6cbaf1f3d78da3545d7430df61316cc02c91117803f2ed64081f9d8fb8b",
+      "bytes": 3111,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "enterprise-dashboard/DATA_CONTRACT.md",
+      "sha256": "28546e3b3e6ed8a3c5cab5cd36eedcd5dabd0cbb3e8c6e153f4e5d9b34ba6136",
+      "bytes": 15150,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "enterprise-dashboard/DEVELOPER_HANDOFF.md",
+      "sha256": "e4bf3e3f6451ac5fd2a00609177897e3b317faf75b449507a7d89cb09b08e8d6",
+      "bytes": 4381,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "enterprise-dashboard/ORGANIZATION_SCORING_RULES.md",
+      "sha256": "7264a730127180f841d09684cd1c8ab8c9aff8a6d99979c15f5ce15db30af269",
+      "bytes": 3572,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "enterprise-dashboard/PRODUCT_PLAN.md",
+      "sha256": "c8d6592e30bfb31619b054470de4384882b6504fc27e61c40701ae3639d24cfd",
+      "bytes": 13288,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "enterprise-dashboard/README.md",
+      "sha256": "1dd48ff93ed5278c50ab458f2057514856f3e482abe25911f64faff4cfee90eb",
+      "bytes": 3853,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "enterprise-dashboard/TALENT_SCORING_RULES.md",
+      "sha256": "9999459f36e73057b8b08ad61ce4867da2fa42c14696c9754a0bff6e9faf4f4c",
+      "bytes": 11611,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "school-dashboard-demo/FORMAL_DASHBOARD_RECOMMENDATIONS.md",
+      "sha256": "445c1df9e5ffb5cef39cc7eb3de5e84b71d81018b6d3aadb1c38e391df164f78",
+      "bytes": 3264,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "school-dashboard-demo/README.md",
+      "sha256": "0b83969ef1609d571029362556537f0778e3b5685fc9ce2418f6602a3d589ba9",
+      "bytes": 6607,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "school-dashboard-demo/RESULT_DATA_CONTRACT.md",
+      "sha256": "29ac16594b210b2c2b143abd2004651f3718b38be95987ecafa6d409278cc7ec",
+      "bytes": 10461,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "scripts/invoke-claude-review.ps1",
+      "sha256": "299c514ad6b797295ceed553b05ebf7978de048ae63894f66868a952e231c64b",
+      "bytes": 14990,
+      "status": "tooling",
+      "basis": [
+        "collaboration-runner"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "scripts/sync-ai-rules.mjs",
+      "sha256": "15c69b116d79a301df34dfb6cb0b6be5513568103128e383529f7c20390e465a",
+      "bytes": 17900,
+      "status": "tooling",
+      "basis": [
+        "collaboration-runner"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "scripts/test-ai-collaboration.ps1",
+      "sha256": "13e8a70bf232fcd983f9150ade9dc7774056497b9f623337c0432befe68c37dc",
+      "bytes": 19538,
+      "status": "tooling",
+      "basis": [
+        "collaboration-runner"
+      ]
+    },
+    {
+      "source": "feelgood",
+      "path": "teacher-guide/DEVELOPER_HANDOFF.md",
+      "sha256": "391537561ea1197e543e4c7454714d98bc771bf813baab2da95790fd1b8e24a0",
+      "bytes": 4585,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "teacher-guide/README.md",
+      "sha256": "b4c65c2199d6bb8c210f9b59813dd9c9fab2bcd5ca265b9b535191e878037f63",
+      "bytes": 3326,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "teacher-guide/docs/CODEX_전자교사가이드_B안_본제작_프롬프트.md",
+      "sha256": "dd83db7f3e603604d899f35942a982d27bd53ce73670cf3bc38573325b303343",
+      "bytes": 14152,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "teacher-guide/docs/KPASS_DCAS_NUVIA_전자교사가이드_통합기획_v2.0.md",
+      "sha256": "ef4ee3871c8906c9f9e6a1d26b459b6892172e2ba134dd5b8caaac2c8c6ff13f",
+      "bytes": 61726,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "feelgood",
+      "path": "teacher-guide/docs/교사용_쉬운말_실행중심_콘텐츠_규칙.md",
+      "sha256": "3118223be4b5ea10558af1749f8512adb0fdd92d10fb12414daad0918f4f8d33",
+      "bytes": 4416,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "AGENTS.md",
+      "sha256": "45c31608906d0b200eafcc4da998b8ffef30e822f1cea6bfd000ce9c5b21e7cb",
+      "bytes": 4267,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "README.md",
+      "sha256": "114c7ee58d760725ee96527511349fb114122f3b590ba7274add600b953a2c5c",
+      "bytes": 2787,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/history/README.md",
+      "sha256": "35ff6916ecd24f7ea993af6d2167ab8c4b9e4017af2a400c2cc6484dabc46a52",
+      "bytes": 284,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/kids/README.md",
+      "sha256": "7c81ca951671d169e7632eaebc97333f07ca54df9dd5010223ec4e9876ab9cd5",
+      "bytes": 374,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/README.md",
+      "sha256": "7dbfe49e68f264370d3851929444243f0ca1b5ee8f4955c6e2618190e4ce7090",
+      "bytes": 5891,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_ACCEPTANCE.md",
+      "sha256": "f6f6be0e00eddc31d796b58ae816962d26b30db84fc88c0e64dacabb3148ee7f",
+      "bytes": 8382,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_CHECKPOINT.md",
+      "sha256": "ece3070dcdad0ef104fef3c318e9867e49d5c4aad5a0f694a46b98e3b7f5c4cf",
+      "bytes": 5451,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_FINAL_HANDOFF.md",
+      "sha256": "bfab6fff7c20d4bf3b0053ab524d3a1aa381b2ce8f6975d2767dc8f9f64fac6f",
+      "bytes": 9377,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_HOST_EXTENSION.md",
+      "sha256": "c891a3a9837d4d48ade13eb3e11f04856b5e3ea0b81179a6ea5020fcb1145a6a",
+      "bytes": 12875,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_P2_LAYOUT_HANDOFF.md",
+      "sha256": "6724d1ee5f244081086428a1dccae1d199bb36a4d680ccaa3be4765044cab230",
+      "bytes": 4650,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_PORTABLE_INSTALL.md",
+      "sha256": "0b0e8bf2a55990603617f747f4bfd0b45822f711223feb9653e2f2cc81d94c34",
+      "bytes": 5073,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/server-only/company-lab-v12/reference/timed-decision-receiver-1.2.ko.md",
+      "sha256": "d44d400a27ee38668f64899443cb01b7a065ebb04e788002cf58088ed838609a",
+      "bytes": 4365,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/adult-studio/garden/art/BUTTONS.md",
+      "sha256": "6acc6209e2324bb018845d5615579508eb5c6805a93671ea3f127cfe106fde51",
+      "bytes": 1441,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/enhancement/CONTRACT.md",
+      "sha256": "dc3e86a4f5ea66a4bc0152593dedcd1c84c3c1185ac0ebc02d43f7a354442660",
+      "bytes": 4791,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/personal/CONTRACT.md",
+      "sha256": "ddba51e502bef5f55566e45a069ae363b7b38db0193c12a0d4fd0a8a0616ee63",
+      "bytes": 5797,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/personal/INSIGHTS_CONTRACT.md",
+      "sha256": "f67156f80a116f0c5fe312b68d2db7c4746b66d7eabb5bfc75b583a8628f9d9c",
+      "bytes": 2479,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/planner-library/catalog/expansion/CARD_TEXTS.md",
+      "sha256": "07e9d3465d6730cdb8160735cece9f865cc7f839aac305d38b2d3718e207fd58",
+      "bytes": 122067,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/planner-library/catalog/expansion/CATALOG.md",
+      "sha256": "6dea1f2003a605871ed0c873309e1a59fdef6f846ba744608236ec82ed7eb28c",
+      "bytes": 112623,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/studio/CONTRACT.md",
+      "sha256": "f909be1feb6ccc41fc1971447e7edf90ecab5e02018abfe6994918c69b01dacc",
+      "bytes": 7606,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/studio/INSIGHTS_CONTRACT.md",
+      "sha256": "c8b0ca796d23199e638825228ab87e44ae9c17d946415ef8dcbd308a6c7af7b6",
+      "bytes": 3472,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/studio/STUDIO_CONTRACT.md",
+      "sha256": "77a14bc703fc36b2e71e323e002448af8e45ad4a534900c573f25b8d7d6cee35",
+      "bytes": 7732,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/planner/src/timed-decision/l10n/README.md",
+      "sha256": "e08d61c99b0342c41d47cae3bda76890b3c8ba1079b4427ede25c45ba784d99d",
+      "bytes": 3360,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/shell/INCREMENT6_QA.md",
+      "sha256": "201ab93391e1b19a337be6717d0d7a724456703a6624496c03d1d89cfc0361fe",
+      "bytes": 5097,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/shell/INTEGRATION_READINESS.md",
+      "sha256": "7c1b0a5f2b131da2a20f998f0fdb29df862c5df9e99f46922638a94ddc1c8d2f",
+      "bytes": 18763,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/shell/README.md",
+      "sha256": "a9205f7c461b076709a05e7837ebfefd2458366b03a3f0b096d4ed601a93321f",
+      "bytes": 10486,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "apps/shell/TEST_CASES.md",
+      "sha256": "7a1bad37f7338fda50483efd8508af95e2ae5081cc729ee7e6143334e34b79f1",
+      "bytes": 13283,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/AGENTS.md",
+      "sha256": "7d038201721fafec0afbf2c1a69a2a49f84f2a9a1c944d3c42307109afcd3f8b",
+      "bytes": 5182,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/README-HANDOFF.md",
+      "sha256": "9bd67abe644536f5b45841ab273b8361e08cf1d7879c5f7659d98bd9e86ce68c",
+      "bytes": 4209,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/README.md",
+      "sha256": "4b5c98ec56362e685a6819f66bdb4573107f972730a8731078ef7f8a3f8757fa",
+      "bytes": 10076,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/artifacts/api-server/src/lib/assets/README.md",
+      "sha256": "4081ab3d07a44ce07e91d32ed76f492be3dc4e484653186f42fc2fd85f7d62e9",
+      "bytes": 714,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/AI_OUTPUT_LIMIT_QA_20261117.md",
+      "sha256": "e4db404b1893a4367c490ebc97c848aa3c9ab7d28e45ab1d072bdc036f7f1de9",
+      "bytes": 2830,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/AI_PERSONALIZED_STAR_SPEC.md",
+      "sha256": "ca57deb7d513c9f44df8ff57b0f0342b83e4c4163319dba4a9b5170a47c35548",
+      "bytes": 9630,
+      "status": "candidate",
+      "basis": [
+        "designated-by:career/AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/COMPANY_SHARING_EVIDENCE_RULES.md",
+      "sha256": "76dec63d14898a266e263246d51917062c33b91708467658092b03734ec269eb",
+      "bytes": 16233,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:career/AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/EXPORT_CLASSROOM_QA_20261117.md",
+      "sha256": "4dc3e425e36a3ce79422025b2af67df87f1508f1c38e9b77d254b60e163b873c",
+      "bytes": 3797,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/KOREAN_AI_DELIVERY_20261115.md",
+      "sha256": "5a354b3021ad5401377e7ec8563359beaff5b4a74dbd3ecc02b4a8e02f050832",
+      "bytes": 5243,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/STRENGTH_STORYBOARD_RULES.md",
+      "sha256": "e4df6c5f4723824b97f8b7f4ba472c190d6414a9a62fbeb38e7090f6bed9fa71",
+      "bytes": 4440,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:career/AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/career-flow-api-contract.md",
+      "sha256": "51c28bd078f96fb5a9942769c5596c60ac8d736e55bc0f6efebb919f78b67dfb",
+      "bytes": 12809,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/career-flow-handoff-ko.md",
+      "sha256": "8e5fdfd348651026086993a14f0309a379936cec5d2ebbc324cc6fe849ff144c",
+      "bytes": 13849,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/career-flow-i18n-hub-ko.md",
+      "sha256": "02becd7aeb8102b51d5515f161151935dd8e474a0b446172193edd20d4bcc0ce",
+      "bytes": 9782,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-async-ai-handoff.md",
+      "sha256": "c0929042030ba1a5b366d07308e8cb89c453d7ea4f489f44e8e5af80768586d5",
+      "bytes": 8211,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-async-ai-qa.md",
+      "sha256": "1826cd39680e23ef54753889502f9561e112c8c241c863355ca15c097c374986",
+      "bytes": 3466,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-classroom-ai-handoff.md",
+      "sha256": "70094dec076d08e7c0d7e3f6652f40700fbc9f028f2a227134a882ed8adeca5b",
+      "bytes": 13883,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-classroom-ai-qa.md",
+      "sha256": "cc5021c0511f71fedf0349d0c217bd60177745065aa45a02391432144782ee6e",
+      "bytes": 7290,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-frontend-integration-handoff.md",
+      "sha256": "039236879f59ab043374d84a405c08650efb0c886fdd1e7d651cbac86b9254a1",
+      "bytes": 13184,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-integration-contract.md",
+      "sha256": "720c316db64edd24eb9ec13f54cdf019414b4d9990be851f312ee857d4fc6f7b",
+      "bytes": 9323,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-job-connection-handoff.md",
+      "sha256": "0857ef67ae4cc9aa11f2b0a7392b142b3435ec0b441ef97f4e6989de49ebc1b0",
+      "bytes": 5218,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-job-connection-rules.md",
+      "sha256": "31272112de9b2b3335f757e4e50bf61fe0bc00de31ecd93d34299cbeecfdb4f9",
+      "bytes": 5738,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:career/AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-korean-final-qa.md",
+      "sha256": "eec45d314bb184452c1929b180b1d2e665cc47553190a67f2ae6dc6846a507dc",
+      "bytes": 10662,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-managed-ai-handoff.md",
+      "sha256": "751b2be7ef64aebd998c43f391cf4a9e588f585b2c53c9607eea660300dad59e",
+      "bytes": 10068,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-managed-ai-qa.md",
+      "sha256": "c4f5f73a12827c8e6de6777c01394707dd17f83b5845a8030495cb10e5abd391",
+      "bytes": 10441,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-managed-ai-spec.md",
+      "sha256": "0957fd9dedd6aeb11acd7bf31b6fd2c2ffa683b9ae1940d82f291631cee3682d",
+      "bytes": 7735,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-public-guide-handoff.md",
+      "sha256": "130adeb92bec275ba7cd1ba979426a7c74047f561ab908e4d3942213a2a95a0a",
+      "bytes": 5512,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-runbook.md",
+      "sha256": "de1b25ea61ecb322b44c1c58104668161613708dbb5959c68c29eb7284e7b490",
+      "bytes": 5664,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-scoped-qa.md",
+      "sha256": "81574d8f3df5e1821562c61ce5000be2a358e7dc7cdc61e705ef031ac7d024d2",
+      "bytes": 10200,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-star-story-patch.md",
+      "sha256": "8470a24e0e7bd272b801cf476825af7b6e9c4b64f35660af8157a4e40a0ea9ae",
+      "bytes": 9085,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/docs/nuvia-verification.md",
+      "sha256": "a3171893bd3a46d13444155e4008bd41bdce435061db188b019c76aa033b4b59",
+      "bytes": 21234,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/qa/managed-ai-ko-20261115/korean-final/evidence/QA synthetic 회사 xk3g3qkj_QA synthetic 직무.txt",
+      "sha256": "2f47ce499c2f16e5b3f5a9865f1ffd9f54e9cf4f0e4dc76c4b66fa6be36212d0",
+      "bytes": 425,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/qa/managed-ai-ko-20261115/package-checksums.txt",
+      "sha256": "42f689b82f40fde5c07bf12cf8cecc0a97f7447fd5c1d3b58adb85bde4b2b838",
+      "bytes": 34599,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "career/replit.md",
+      "sha256": "19ed22530f6d3ff61ab20f7f2963c3620007d58f0ae9f7731d77016ebb847e36",
+      "bytes": 6762,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "deploy/README.md",
+      "sha256": "038bb73cf8766671f1351372b38b1942893e73eaca3f7bfe7d39ac164b86c6d6",
+      "bytes": 3122,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/AI_CLASSROOM_READINESS_20261115.md",
+      "sha256": "e1947c3822d10b6418f21671494faabfd3e8821a445596838a3986b9253f235e",
+      "bytes": 65686,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/AI_SIMULATION_20261117.md",
+      "sha256": "da88c2c5e2a3ede866e548d80f042224ebdcd201a2e826ce1aed6dcf202380ac",
+      "bytes": 2922,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/AVIATION_COMPANY_EXPANSION_20261117.md",
+      "sha256": "74606d8cbab9c250546183d3bfdc7c911ec5059c3003899b6b0c934abefab85b",
+      "bytes": 3380,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/CAREER_SAVE_HOTFIX_20261117.md",
+      "sha256": "0fcb59eff4d3afc9b489820ac713e0329748203091539fce3e3370a694513843",
+      "bytes": 1589,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/COMPANY_SEARCH_QA_20261117.md",
+      "sha256": "c490122e51e91b14944592f6099a8cb3ed7ea95851f6d76b74c674466bdccf81",
+      "bytes": 4030,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/DEPLOY_READINESS.md",
+      "sha256": "34b22ca1b313d52b5992e0e62ed9002a1f773c5dbd24925cc900e89bc76398d4",
+      "bytes": 3470,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/DEVELOPMENT_RULE_MAINTENANCE.md",
+      "sha256": "99ff7100b09c627d389dd35df6a3a046ec632f0e4db26db54483d41890a208f5",
+      "bytes": 2495,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/EVERYDAY_PRACTICE_20261117.md",
+      "sha256": "33705a692e3ecfc2a90b6a01b59d30f1f6a45679a5442b134d66eb152cb43630",
+      "bytes": 3265,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/EVERYDAY_QUESTIONS_20261122.md",
+      "sha256": "03510bc95d204339dae04995344599a2aacb1b0aa937b7d9227ebf82359dfa0c",
+      "bytes": 4295,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/EVERYDAY_QUESTIONS_QA_HANDOFF_20261122.md",
+      "sha256": "d0a825fbcb83967b3b24ee674c9d1202429f8f8d384e95c1ab07ad330519e58f",
+      "bytes": 4514,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/HANSEO_CAMP_SAVE_INCIDENT_20261117.md",
+      "sha256": "8f7e48ce9be96292f5c65626b2bbdc8cf7d68227fee85f8b27e96ef3ab2f2727",
+      "bytes": 3136,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/KPASS_PLANNER_DIRECT_20261120.md",
+      "sha256": "f7baf2a8f5297cd14d83f4a328bd60b0535e59b8de6d4b84bb9bd69e4d2b5fad",
+      "bytes": 5546,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/LAB_DRAFT_WAIT_HOTFIX_20261117.md",
+      "sha256": "6661b224cf212a7f83ebeacb405cf32cef51a6cefd1de50934707245fd40eb38",
+      "bytes": 1695,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/LAB_PROJECT_OWNERSHIP_20261122.md",
+      "sha256": "0617bfa0265a3b9d4ddfefce76ed2d1b5c17098babab3b39c69c7a86a33f0c3a",
+      "bytes": 1437,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/LOGOUT_QA_20261117.md",
+      "sha256": "12faf6b62445a3a12ccbafffe95f57fac0cfa87c168e68721d3b47e966f52d50",
+      "bytes": 3401,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/NUVIA_PLANNER_FINAL_DESIGN.md",
+      "sha256": "cb8f343358347e8b921aae6292ada1e38dbb43a7bf08046e75fe4287fa812f74",
+      "bytes": 3978,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/NUVIA_PLANNER_FINAL_RULES_v3.1.md",
+      "sha256": "fa30895dc2c5b8a7626d8795f8c4aab8360d4def09a2f7515a25dc53e6d2c993",
+      "bytes": 9670,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/NUVIA_PLANNER_RESULT_SERVER_INTEGRATION.md",
+      "sha256": "31263b2ec0b811ef668822a6d69c1692e33b127295b2881aa477b0357f65dd64",
+      "bytes": 6370,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/NUVIA_PLANNER_최종설계.md",
+      "sha256": "34fa2dab93389a4fc4aed24ba73eacb68be641121d690204de030aa31ee9e563",
+      "bytes": 8785,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/PLANNER_AGE_ROUTING_20261120.md",
+      "sha256": "3a93c1239e5df4fb43fbbd7f71cd59bb82ea9e06fca050576a490bf665826ca1",
+      "bytes": 9796,
+      "status": "candidate",
+      "basis": [
+        "designated-by:docs/ROUTE_DESTINATION_CONTRACT.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/PLANNER_STUDENT_RESULT_DIAGNOSIS_20261117.md",
+      "sha256": "18e9a49b01220180b19f0ca679eb41f61d5d9549102f904c808be8f5bff76481",
+      "bytes": 1405,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/PLANNER_STUDIO_SYNC_20261121.md",
+      "sha256": "98dcfeb4805af70de64ee725f6a686f3c0ec60fc781bdabcb4651272937ea019",
+      "bytes": 20439,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/README.md",
+      "sha256": "15bcecbd6671c34a9a95c4c3e64928cbbd6aef70c2afd3a4ef280701dda1161a",
+      "bytes": 428,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/RELEASE_2_5.md",
+      "sha256": "f3880554d2a17de8e7c6cd4c2892fe03d15fd44cd9f09b7acb8bb18221b1e4fb",
+      "bytes": 21913,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/RELEASE_COMPLETION_EVIDENCE.md",
+      "sha256": "2a260cbf7754982c62c9a6e61a9ef614a4a8bd2629ad9b3cb0b4b7bccb5a04bb",
+      "bytes": 6065,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md",
+        "designated-by:docs/UPSTREAM_RELEASE_SYNC_RULES.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/REPORT_ACTIVITY_DESTINATIONS_20261120.md",
+      "sha256": "a57f6cb01f645b5296a07b34302e8ccc742923f99a7e6b3629257c585a0de3fe",
+      "bytes": 5938,
+      "status": "candidate",
+      "basis": [
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/REPORT_ACTIVITY_INBOX_20261120.md",
+      "sha256": "01bbd26cd99b4d5dd16b7265d14139735d6c4e250f80db09d58f7935ca136164",
+      "bytes": 7293,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/REPORT_TOP5_LINK_20261119.md",
+      "sha256": "b8a93b391a20496a4d0607c7f05223a3e1cbb2824782c4d285074ecaa27d006f",
+      "bytes": 4702,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/ROUTE_DESTINATION_CONTRACT.md",
+      "sha256": "50fb63cc9afd515b9e75dff92937969cbcf7e724ccb3f5731511af3f0bfb8cd7",
+      "bytes": 18436,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/SERVICE_TABS_QA_20261117.md",
+      "sha256": "7550c43d2f52ee7a764478ac0c7827a59b71f4ca502565f9d3d8989840775023",
+      "bytes": 4543,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/STORYBOARD_BUILDER_PRODUCTION_20261120.md",
+      "sha256": "45197a0513f575b96543cf21d673f556949ce3dfd2accf7a18e7c9dffe418016",
+      "bytes": 4965,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/STORYBOARD_PRODUCTION_20261120.md",
+      "sha256": "7527ed815386996d2394f804ab5c642bf01ddc1a4295c86ba3cb82ce0fd54b6c",
+      "bytes": 3203,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/UI_CANDIDATE_V2_QA_2026-09-30.md",
+      "sha256": "44266e54f84179c81f7ca885f9c74604f473157b6d7754d23dc36bdc8837763c",
+      "bytes": 4061,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/UPSTREAM_RELEASE_SYNC_RULES.md",
+      "sha256": "8391d8812bb37900fe1e30961d0eb394885d55fae81fa744f64d75e763b606c5",
+      "bytes": 5430,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern",
+        "designated-by:AGENTS.md"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/qa/planner-stage-choice-20261121/README.md",
+      "sha256": "c2ed614661c7f9a9999bb0167f391d3da399ba0d6d44ab824dc534f1c829cbc9",
+      "bytes": 3054,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/qa/report-activity-20261120/README.md",
+      "sha256": "abff5e76171194e969942cedde4228c6e04a98f85468bf6008e587b60a091c38",
+      "bytes": 1850,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/qa/report-audience-20261120/README.md",
+      "sha256": "c87f69de92ed1c9d41ea4b6738586a377461a8a1f3abc14b6184864fbbe9d9d8",
+      "bytes": 2098,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "docs/qa/report-entry-20261121/README.md",
+      "sha256": "222515952c7d6774ed788300f015f48ceccf005d520c56d9babd9a77bcf0c886",
+      "bytes": 5236,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/DEVELOPER-HANDOFF.md",
+      "sha256": "a70f2ddd6b6f84f0279ff413d8c7c7876540e30dd47043d8b817114c6af4b0ba",
+      "bytes": 9280,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/GITHUB-REGISTRATION.md",
+      "sha256": "9ccd118abc0c7b5073400afa43d4636605e447b9c158f2899faf1351b4db88fc",
+      "bytes": 1745,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/ar.txt",
+      "sha256": "d618ace402a2d4847bb504a8e171e2ed5d6a8e8749e572b58308b31a8306f43b",
+      "bytes": 12430,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/az.txt",
+      "sha256": "307229ac0906ef0a17205cc65a6ee4b7b926d20177e14342732d7577607cc507",
+      "bytes": 8945,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/en.txt",
+      "sha256": "27256d4a89fc6a386fbc3f4b98bc94254b91a603dcdb5e9b36f8f8947d3e77f4",
+      "bytes": 7838,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/es.txt",
+      "sha256": "4a4bd2e0706daa940eaa3a78622a8769055b41a61091d94a5cdc7381f7b38227",
+      "bytes": 9077,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/fr.txt",
+      "sha256": "91eb68325f1d8b2ec3c59f5f71d2fc5d9a3bf9653e761d569ef3b13a200f3b67",
+      "bytes": 9656,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/it.txt",
+      "sha256": "1af2fe54e3813e7945f5e7d51bdcd9cb0044c025ed98a542f20a8e22da12983f",
+      "bytes": 8874,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/ja.txt",
+      "sha256": "002821ced6f4a65d3ae635d5f17cb7bc8b06a648d9baec46a0491dcaa8186d89",
+      "bytes": 10031,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/km.txt",
+      "sha256": "3a59acf129de6d22c925303188f8e3a763640baf807d280255688bd96e9cbd8f",
+      "bytes": 21118,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/mn.txt",
+      "sha256": "ae2f08df05a0bcbbdde2e09e781994c4ee79a8139c965a7ec5fb171c8cfbadec",
+      "bytes": 14719,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/ru.txt",
+      "sha256": "98cf3b6e23429ca1eea6f1db57b5b3a9d667dc5c1573e1b2b785f0cf219910ca",
+      "bytes": 14514,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/th.txt",
+      "sha256": "98cfaa1cd3d900ce3ae6a1875f434b8bce25ef429832e8f87572b16da27e75a8",
+      "bytes": 18550,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/vi.txt",
+      "sha256": "a0f1a2c2f3d89057960fbd5fa7d4ab4d14a62407cc742f3297af9b45718a1c49",
+      "bytes": 10460,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/zh-CN.txt",
+      "sha256": "3c66d55a6cec9595b6bc8e1108702ade22e307fbd5fe8b5e2cfa335bb3a2c81f",
+      "bytes": 7155,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/artifacts/my-nuvia/src/i18n/src/zh-TW.txt",
+      "sha256": "8c809cb1ea514ba2f7a7bf7935c4e1663253bd86cdf4d5da4d1a2e0a4309f3b7",
+      "bytes": 7206,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/docs/MY-NUVIA-BROWSER-EVIDENCE.md",
+      "sha256": "aef777579928172f173f023ed1c28be9223b39cfd0c9ff626a9d687f879400a5",
+      "bytes": 9095,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/docs/MY-NUVIA-FULL-QA.md",
+      "sha256": "bea9248a78427f1c828202ea24a346bf83a4ca9a8b28196ee6dfc3b59650442d",
+      "bytes": 21296,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/docs/MY-NUVIA-HANDOFF.md",
+      "sha256": "05a45e9e6280c3ca6e3cb3dfcbd6cf21572e25790291f1b7b372d14260dc5eb7",
+      "bytes": 8655,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/docs/MY-NUVIA-VERIFICATION.md",
+      "sha256": "e276f8bebae58f894f90c5527f31b1c5144fc5b600119e1baccfebe0c8d78385",
+      "bytes": 7429,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "family/replit.md",
+      "sha256": "5103997580fe8e552dc4a13b6d37629872e4bd89ded3f31c1b182a2ef93ec4d2",
+      "bytes": 4078,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/.agents/memory/MEMORY.md",
+      "sha256": "0e570b6a77cd4a2ba1ed4fef441d690217352b291b11e200f96b07c81b2a5387",
+      "bytes": 872,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/.agents/memory/additive-recommendation-policy.md",
+      "sha256": "fd1dcfcf9c61c9247da4580889c9dcf9357baa1f1b58b0b947eeb6862ad0fd98",
+      "bytes": 1867,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/.agents/memory/localized-example-review.md",
+      "sha256": "6dab168f528a3adc60876389ee8c29c5b8f062f00850bcc2939cdd541d2b916e",
+      "bytes": 2679,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/.agents/memory/official-curriculum-verification.md",
+      "sha256": "33d0677924486494172b062c408048d32c576bb7be4b46f75db5232f73c34035",
+      "bytes": 2817,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/.agents/memory/practice-card-boundaries.md",
+      "sha256": "544a87d616e86c87043942f7ac1d98ceeca4984e96889eb5ed7e139d0893765a",
+      "bytes": 1436,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/.agents/memory/shared-job-output.md",
+      "sha256": "f60e7dac88d875d2c887fbac436116c3657755e69fbf8c4c6e16410d4c442976",
+      "bytes": 1020,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/DEVELOPER_MESSAGE.md",
+      "sha256": "926378f01be68d4d6c6c5053b4f565c688d6a43c6f5ea5aa6f77874bd30a56d0",
+      "bytes": 4687,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/README.md",
+      "sha256": "8a1406ab0ae9db8f062297e62e42338dc08968096437175af34b8b20f4d324db",
+      "bytes": 18656,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/artifacts/career-lab/public/fonts/notosansarabic-OFL.txt",
+      "sha256": "3b7e321615e412e5fbb9eab5bf1c0a4cb84c732d3d5a9e9e3822972d5fb70b97",
+      "bytes": 4475,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/artifacts/career-lab/public/fonts/notosanskhmer-OFL.txt",
+      "sha256": "d4105d70484e94962176c887bb1a87d7ffee114f68d311db7db945d6f49cc0d4",
+      "bytes": 4474,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/artifacts/career-lab/public/fonts/notosansthai-OFL.txt",
+      "sha256": "0e4067898723c9acddf967edda99a5ed2088cd857a8e9949084f609358efe38a",
+      "bytes": 4473,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/CONSOLIDATION_HANDOFF_20261122.md",
+      "sha256": "b56e01f25b612dbe93d1ab026a0ba110a35854977872ae34139688bc9d204080",
+      "bytes": 863,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/activity-assistance-and-simulation.md",
+      "sha256": "3bd5e32943f1c807b20adabe06f2271dd5790d9bc4fdb9506b064cecfcd85d79",
+      "bytes": 5126,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/additive-recommendations-verification.md",
+      "sha256": "62146804411b378f6aa19a587dc1a1192638a22f86ad15d3ae926bab6fe5f615",
+      "bytes": 5647,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/additive-recommendations.md",
+      "sha256": "95f94adb607dcd8a06a9331d462f330ba0bc158bf466920bd85b55cc081ac83b",
+      "bytes": 7889,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/bulk-university-expansion.md",
+      "sha256": "75505346b87b3bc823dbd48460b5e365fefb5cfd2d19d70ddcf568ef24e15ef6",
+      "bytes": 14550,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/bulk-university-verification.md",
+      "sha256": "fdb2098883d3c7f0a51c3498c5f7c560d0a5c40337661e2227429d9175711310",
+      "bytes": 4511,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/career-flow-api-contract.md",
+      "sha256": "51c28bd078f96fb5a9942769c5596c60ac8d736e55bc0f6efebb919f78b67dfb",
+      "bytes": 12809,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/career-flow-handoff-ko.md",
+      "sha256": "8e5fdfd348651026086993a14f0309a379936cec5d2ebbc324cc6fe849ff144c",
+      "bytes": 13849,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/career-flow-i18n-hub-ko.md",
+      "sha256": "02becd7aeb8102b51d5515f161151935dd8e474a0b446172193edd20d4bcc0ce",
+      "bytes": 9782,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/catalogue-search-and-expansion.md",
+      "sha256": "44e6f4986ed258bc978ee4dd22e8c9a0a17cc05ae5e3f42c2c5a45cd4714f3bb",
+      "bytes": 10388,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/demo-release-verification-2026-10-29.md",
+      "sha256": "33fdda65aed8bba7a881166f24b4d69060cd1ace7134d0c2f5c850408b2b384c",
+      "bytes": 8714,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/demo-verification.md",
+      "sha256": "1a6888cfa6d88574784fe85aab771b567cac1b748ea4bd459441f86817938e1f",
+      "bytes": 8926,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/existing-server-handoff.md",
+      "sha256": "5be9783ef4c16f53beb7b2ee0e3b7f0cb61e1ac96a274857a3ec7c7bea449063",
+      "bytes": 15323,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/global-curriculum-localization-handoff.md",
+      "sha256": "ad20e6cec8d41f54a8953844cb3aae0e48315a8a64cf8a17fff48855a6f25494",
+      "bytes": 18435,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/i18n-verification.md",
+      "sha256": "291ab514a4b08fc7d6f64119d26154ded9c1c30d30e22926e24aa0fe453d0f10",
+      "bytes": 10099,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/practice-card-audit-handoff.md",
+      "sha256": "de7a64ff47a3d0dc26a524bfbdf774d00193c778b8971e87cdd0ea8e41bb85f4",
+      "bytes": 9951,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/product-rules.md",
+      "sha256": "0588f717d6240b1f20171e04cad25ea388ad5070be5bf80a12a4ef87fb208db8",
+      "bytes": 15927,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/public-catalogue-localization-fix.md",
+      "sha256": "da5ae8e62e21454bdbbd81f9ec7ee09385dc5921f89983e350e98745b8765708",
+      "bytes": 12973,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/strength-storyboard.md",
+      "sha256": "b7a8aa32776a6662a18f258e4ad2fe55a277dbc1342fc5da115837015dc28cb4",
+      "bytes": 2137,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/university-data-expansion.md",
+      "sha256": "3188b19748a80681c330d7ee6b68c8600be2c51c814fb97770d8b5d84f71aa44",
+      "bytes": 27660,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/docs/university-expansion-verification.md",
+      "sha256": "b290e61416c37c493abedaa722ba767f1605104d3d102377ea9021b8bf478e31",
+      "bytes": 8327,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-career/replit.md",
+      "sha256": "363b2802e22e899de8749ae0fed1953b3bd35f6e6c541a93312fdc381f7f323d",
+      "bytes": 6451,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/artifacts/api-server/data/competency-v4-rules.txt",
+      "sha256": "6fbdbe4434de1d23bae04936a76bb4fd22ed81647b1d596a3d55ee2bbddf9087",
+      "bytes": 11352,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/AVIATION-DISCOVERY-20261116.md",
+      "sha256": "9b9aceac9399f5fdc81339af6a0312794cef1e51af6aa5d26bc91f4c771560f8",
+      "bytes": 4842,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/CAMP-FREE-REVIEW-20261113.ko.md",
+      "sha256": "29394828715d430e7327d85bc6528771d18b041379ef99ffe26f4698febd77b8",
+      "bytes": 3660,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/CLASSROOM-55-AI-HANDOFF.ko.md",
+      "sha256": "5e52d95602e9bf0fa86f48c0d47c5b353b62d6ba7fb581ed46e22dca52f1308a",
+      "bytes": 12181,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/CLASSROOM-55-FINAL.ko.md",
+      "sha256": "83cf88974815693beb067cf28f366640a3852fc15f32468f5b85ddeb618b3445",
+      "bytes": 19588,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/CLASSROOM-55-QA.ko.md",
+      "sha256": "7501a143ebf5614e8c98d9d05e9d53d1f24ccf6de1af0765c59cc5e525a9a707",
+      "bytes": 11507,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/CLASSROOM_REINFORCEMENT_20261117.md",
+      "sha256": "3fafe863a35825737628797666444c8dafead5e549cbb56100535d28c86714d1",
+      "bytes": 13882,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-AI-HANDOFF.ko.md",
+      "sha256": "3695131a9ea66959e8602809dbfde9a427cb13e6bb905ffac9cac085705a3236",
+      "bytes": 8119,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-AI-QA.ko.md",
+      "sha256": "42544e84f54e1bcf461aff501341fb4ef07b336540545e1dcef738aed9424581",
+      "bytes": 6898,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-V4-HANDOFF.ko.md",
+      "sha256": "5f917107aad3c902927ba89f1d438f3b54766e78fc5066bd4e9f8ecc9b102541",
+      "bytes": 4779,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-V4-QA.ko.md",
+      "sha256": "17228ed19756a313681344f43d46a316903e46024980256b29e4d8f12b4cfd9c",
+      "bytes": 6598,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-V5-CORRECTION.ko.md",
+      "sha256": "df553bd3ab29711b6fe7e277139785cf9f422067c7a3a21fa96b6aedf59a7a17",
+      "bytes": 10630,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-V5-HANDOFF.ko.md",
+      "sha256": "46d74873043522c443d0e020cbb6576d29f21a8b351d473d46a4b360cd387e9a",
+      "bytes": 13096,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-V5-QA.ko.md",
+      "sha256": "9a737b30b44d840728f7ab7e0430d5d64f4dd2830e79b2a41b844a6f7fe3f1bd",
+      "bytes": 11928,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/COMPETENCY-V7-QA-SUPPLEMENT.ko.md",
+      "sha256": "fb8d72da748c4acb7fc01c00c1cbb50410b2f9b2d37590896b661ddc4fc08c08",
+      "bytes": 16593,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/CONSOLIDATION_HANDOFF_20261122.md",
+      "sha256": "531ca5e3772e2a1ed9c1ea1af33796375a021346d82a9b0c4a91a88cf29215be",
+      "bytes": 725,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/FINAL45-DEVELOPER-START.ko.md",
+      "sha256": "75aef0bca9c8010e4fcd08bc5f761edb1fbe306879148c803d757b600cc2c363",
+      "bytes": 8501,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/FINAL45-QA-SCOPE.ko.md",
+      "sha256": "7888bb5da52dc19078548ea734f45ff161e4dc74c6eab03edbef314fd6b5af50",
+      "bytes": 2326,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/LAB-remaining-screen-QA.ko.md",
+      "sha256": "6ba80205840c52fe8fd4e76955016450da4f57da53e09d81eb1237fe0e9ab1b4",
+      "bytes": 3824,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/LAB-selected-card-aviation-HANDOFF.ko.md",
+      "sha256": "27bc08cc8a1a06ba180bbb482de6a6a3221a645a9ccc216d839ab015d3616fe1",
+      "bytes": 8453,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-DECISION13-COMBINED-HANDOFF.ko.md",
+      "sha256": "75577852cb15846a7c5e1741b4915f84cfe10bc8f50f78f3ffaa8ae7ac3c0f8f",
+      "bytes": 12107,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-LAB-v14-HANDOFF.ko.md",
+      "sha256": "ef8d2e836feeb342b71c912b618d2ffd869c038e5179bbd722fcdc1a9db8bcde",
+      "bytes": 9063,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-LAB-v14-QA-SUMMARY.ko.md",
+      "sha256": "b92a46d1852e21281568b2dea878def6ef27ba00b3e8a8caf0fd35be66bde859",
+      "bytes": 7383,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-LAB-v15-HANDOFF.ko.md",
+      "sha256": "ee34d16e4e2e6254b6fcd2ff4f59c7122cd0dfeff551a10e5a6a54d045749c36",
+      "bytes": 8689,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-LAB-v15-KO-FIRST.ko.md",
+      "sha256": "85c41c067d6f357176a2ffff98840caa4fc6b68e80cb5555c09e4f954da49eff",
+      "bytes": 7354,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-LAB-v15-QA-SUMMARY.ko.md",
+      "sha256": "5911fe4efd35f106950e481e9c39217aaf39ac4000e3999f46a23a61481647c3",
+      "bytes": 5538,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-LAB-v16-STAR-FOLLOWUP.ko.md",
+      "sha256": "7100e625e3f8cc4b73ccc2fe81d5965e63b869899b13f47258e0f2b705ae3732",
+      "bytes": 9217,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/NUVIA-TIMED-DECISION-KO-HANDOFF.ko.md",
+      "sha256": "c25c70399df6b8eb34edbbd4cba830271e5bc0452b8b62225f6793627bf1a56f",
+      "bytes": 8017,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/SCENARIO-PLANNER-REGISTER.ko.md",
+      "sha256": "b5d1bbf53b818d9bce4e9485d1624220e902308fc8a2ae0d0b239a2e82aabc64",
+      "bytes": 11783,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/STUDENT-PREVIEW-AND-QA-20261113.ko.md",
+      "sha256": "b2cfdd605351f329454b6b98f7598a69a061856c52296154bd43b5e675508645",
+      "bytes": 3361,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/aviation-discovery-rules.txt",
+      "sha256": "5ee9b991b28d288b4052a7cef043b0e0267dedf9a0796cba93de64cc3f534492",
+      "bytes": 1957,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/career-flow-api-contract.md",
+      "sha256": "51c28bd078f96fb5a9942769c5596c60ac8d736e55bc0f6efebb919f78b67dfb",
+      "bytes": 12809,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/career-flow-handoff-ko.md",
+      "sha256": "8e5fdfd348651026086993a14f0309a379936cec5d2ebbc324cc6fe849ff144c",
+      "bytes": 13849,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/career-flow-i18n-hub-ko.md",
+      "sha256": "02becd7aeb8102b51d5515f161151935dd8e474a0b446172193edd20d4bcc0ce",
+      "bytes": 9782,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/classroom-flow-v3-scenario-adapter-review.md",
+      "sha256": "2987cf51b95fc9a95af22bb300a7872e98d896d3245bb8d7aac05b0ed35e7309",
+      "bytes": 7689,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/competency-v10-reuse-handoff.md",
+      "sha256": "925ccbf3a164d655911db3b151fe4048923fb60b8a33229cc45a639499e2f15f",
+      "bytes": 9180,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/competency-v11-followup.md",
+      "sha256": "7f30035c5863bfbc30da6cc50d926f5b743c702eae7a2323a74422ef3142fe44",
+      "bytes": 8320,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/competency-v12-korean-scope.md",
+      "sha256": "f8cbac96b464afda3767ec986545161c46f35015325209a954ec7d1895ff70ad",
+      "bytes": 4726,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/competency-v9-reuse-status.md",
+      "sha256": "a7652e812d7e41264ec88225615901e3b6c6fad013097cc6a564f439c571ae81",
+      "bytes": 3380,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/dcas-lab-environment-rules-qa.md",
+      "sha256": "1580c2b56598a4a81cf652e6f3a0acefc4b44737616aa15a2e04181b1fc790c1",
+      "bytes": 10596,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/dcas-lab-latest-qa.md",
+      "sha256": "09b0261e82868beeb466c3c8dc50d9f03d7c75822c0b695fd11524baed16760c",
+      "bytes": 12533,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/dcas-lab-operations.md",
+      "sha256": "2e00b6caf5bc22269b38b0a359872126cfef3b16e368a7bf8eeb84b354fc2767",
+      "bytes": 17618,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/dcas-lab-organization-operations.md",
+      "sha256": "4cf0d13f1de70c287bc9e7adfa6908aca8867bad67c684a2b41f70fe5799baca",
+      "bytes": 10652,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/dcas-lab-private-publication-qa.md",
+      "sha256": "70bfe09deac0c64bb80d6ae6fdf3e290e94bbef7529a046499651416475d6a40",
+      "bytes": 6889,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/dcas-lab-temperament-qa.md",
+      "sha256": "4d700c299898fc9fb2331d70087f35d9d71bd33cf591c9836a4f6b6bf910cab8",
+      "bytes": 10418,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/direction-handoff-r3-ko.md",
+      "sha256": "a8e65410e577c93872fbca68abf39b88db4bf7edb98ef5293ec3e45d911bbf1b",
+      "bytes": 7751,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/direction-handoff-v1-ko.md",
+      "sha256": "b7e91ebdfd94b25ff6ca821928d5346742845bb1ad77d336a890bfd02e715280",
+      "bytes": 10339,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/lab-developer-handoff-ko.md",
+      "sha256": "8ef57b4162568ae500cf9ef9496c174466eabcf48ae179c4291108540baad8a7",
+      "bytes": 13842,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/lab-final-qa-20261110-ko.md",
+      "sha256": "91104ce8102cf7ecc2cc4f8f360748f2de7cb8f572e5a6be17a9cf4166b2b349",
+      "bytes": 14159,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/lab-teacher-guide-ko.md",
+      "sha256": "dc5330652c1428559c887c779c41ce4273a5be372f0c04ccdfb5cdd29a064db3",
+      "bytes": 6621,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/scenario-card-before-after-examples.md",
+      "sha256": "4b95cdb7572087dcbede21240e9364cd65d67b4a60954a5985867c435f6f0f00",
+      "bytes": 4914,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/scenario-card-integration-v1.md",
+      "sha256": "08bfda1b94dd4d6fc70a12a97e5288d9df91cf6bbb6a84023616579cd40e696f",
+      "bytes": 8101,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/scenario-card-qa-2026-11-10.md",
+      "sha256": "4e4507775202be67f417fafa8bb950979e102b0503c101133142d4aa1a1377e8",
+      "bytes": 7418,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/scenario-card-rules-v1.0-2026-11-10.md",
+      "sha256": "c622e6c794679de0b4e34674e0fe87c97494d9af440f892d068b78e59d48144f",
+      "bytes": 9967,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/scenario-card-rules-v1.1-2026-11-10.md",
+      "sha256": "516ccd2a5c1ae79ac552b9f0c9ce3f52c11b5d4977a1e145c33aefb4225597a7",
+      "bytes": 4342,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/selected-decision-1.3-receiver.ko.md",
+      "sha256": "780e4202f4d1efba29cd02559d17d8097bfdff1295f52e02194627748920d2a8",
+      "bytes": 4410,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/timed-decision-ko-content-review.ko.md",
+      "sha256": "56682fddebc3b0fee021e9b1b72cd1e695da82b35dce76319a365305f85ed9e2",
+      "bytes": 6189,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/docs/timed-decision-receiver-1.2.ko.md",
+      "sha256": "d44d400a27ee38668f64899443cb01b7a065ebb04e788002cf58088ed838609a",
+      "bytes": 4365,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/library/competency/운영규칙서.txt",
+      "sha256": "d43022d1fc5fa63b1cf670672ab0efa3fb04c8efdc175ef67f7fcb9faec1e6c9",
+      "bytes": 43222,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/references/flow/SELECTED_AI_CARD.md",
+      "sha256": "224c29b91c20b68f3f1fb51aee76e0ab9e9f1878cf65da62bdd98ff8a6f21e71",
+      "bytes": 2493,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-company/replit.md",
+      "sha256": "cdca51abded0ff5ce162abd7be8c65659a6a4fdb5cd913e5cd647b1f5a4632ce",
+      "bytes": 1889,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/HANDOFF-VALIDATION.md",
+      "sha256": "ac5afcb4e24b54272e6d211edcb0eb69f5c524fdd4192ac33bcf5752b65286d8",
+      "bytes": 2589,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/INTEGRATION-TODO.md",
+      "sha256": "36583d718280dab64e154f4d47c5e99b059c1bd7a8c1de64c17a1728fc414512",
+      "bytes": 2463,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/NUVIA_INTEGRATION.md",
+      "sha256": "9a72e33b9c8f2bdf86a8b6c8d906a61bb7dcf9f50065316fed30084fad74da61",
+      "bytes": 2525,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/README.md",
+      "sha256": "27cbf95caa06b55fdc8a14aaf9c82a9265c699d2b07588e42eb990192d356b48",
+      "bytes": 6060,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.0.md",
+      "sha256": "22bccf646d4a815ec51d4bd4f52e3bbb75cf8b48e288ea762ee3708568e09c27",
+      "bytes": 17172,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.1.md",
+      "sha256": "5be4d3c734eba200f00c087030074c524fdd14a84adb3a4043da24603d9ad51a",
+      "bytes": 5184,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.2.md",
+      "sha256": "bf19a2b9427138d192c4243d6bbd1303221a022a1aa3518649fa590d4f59c9c9",
+      "bytes": 4989,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.5-star.md",
+      "sha256": "17f32e328d0f5d42f4f44fe947998ae7bdbb72dc0b3208a0634e2aadf4458262",
+      "bytes": 4743,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.5.md",
+      "sha256": "0ed742b49a51fd148a212627f3dff8c3d6d9bbde670f2f8c5ed3b1c0380dcf40",
+      "bytes": 15773,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/INTEGRATION.md",
+      "sha256": "c04a1c34ea1560a81b12e3b38e14c551744aa7df86138f5e35ce731d92016492",
+      "bytes": 8095,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/QA-1.5-I18N-2026-11-04.md",
+      "sha256": "39d9e65f003a28be4291c72aeade5639574cb9c8064ffbbf9362504d81a171f3",
+      "bytes": 9977,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/QA-1.5-REPORT-HISTORY-2026-11-05.md",
+      "sha256": "abba3ef3a761ca673273e0e3eb487ce7f0bb52aa3086c962f29c414f66d29e26",
+      "bytes": 6049,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/QA-1.5-U09-SETTINGS-2026-11-05.md",
+      "sha256": "fe9505953d1e5e89e4a8e77244434cca8f8439bc0e4697bbc74c595ebeafc780",
+      "bytes": 5363,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/QA-STAR.md",
+      "sha256": "0cc8a2a87bb7df5c511c75410bcef850ab8f90de3c3ec44b602359a3f97687f8",
+      "bytes": 8617,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/STAR-HANDOFF.md",
+      "sha256": "2ba71135aca60449afff964d7f82367fa8aa6fe7c9eaab50e729a8b58a1fcb30",
+      "bytes": 4050,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/STUDIO-API.md",
+      "sha256": "8421faad96da87c5b563624009dcaf5514f855fe93b9cb57904cc70a84395caf",
+      "bytes": 4559,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/VALIDATION-1.5.md",
+      "sha256": "6023fe4ec007f073b40185b00e35fe397ed486d64bcf86808429359ab25579e6",
+      "bytes": 7953,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/docs/lesson-lab/VALIDATION.md",
+      "sha256": "a2568690974bf858953c302d43dc7ef892fab4d21f6bec76e45ce401a22de9c6",
+      "bytes": 10081,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ar-fonts.txt",
+      "sha256": "eeae7e2874c53f5d2885474e06c88bae357d5b04ec70d569219d6b5f9a8035a5",
+      "bytes": 2280,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ar-result-summary.txt",
+      "sha256": "aace30fa1651d3a4a8a4ab9a14c2a5b226c57c9a81970c3f1eca65ef19d51288",
+      "bytes": 2718,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/az-fonts.txt",
+      "sha256": "54a2ba4735acdfc375ad5fa4926ff8668f0f68b4705200e1394ab411c1ff3885",
+      "bytes": 2565,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/az-result-summary.txt",
+      "sha256": "431c33bf98eb87e2b79e81aa5d9c7de6c0d30cee6686e639aedd4fd77ce8118f",
+      "bytes": 845,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/en-fonts.txt",
+      "sha256": "9e5801ef36f0394bcf7977a8ea8187e626f08f1fa89795e5098315e88263f273",
+      "bytes": 1425,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/en-result-summary.txt",
+      "sha256": "c05ca4ff79283435307c933c2d0ae840b5a109962c515219dc94b0bbbfa21b73",
+      "bytes": 776,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/es-fonts.txt",
+      "sha256": "9f48acea145ec9a83735be6897ff190fb6a6efa042d0379d176804e496f8b026",
+      "bytes": 1615,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/es-result-summary.txt",
+      "sha256": "b52c4c14e38b59b565c7207f8afc2295bbf2f962897b9870e2c24fa3619f3c5f",
+      "bytes": 833,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/fr-fonts.txt",
+      "sha256": "2ff1e139b3a8c4673f212ec36ca2af4613324e9349d76b507c435b307a2f756a",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/fr-result-summary.txt",
+      "sha256": "acb79d2d8c8cb5a05f0989e96016a8ea22fda577cbf3e286f6b561de583c9e43",
+      "bytes": 852,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/it-fonts.txt",
+      "sha256": "9e5801ef36f0394bcf7977a8ea8187e626f08f1fa89795e5098315e88263f273",
+      "bytes": 1425,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/it-result-summary.txt",
+      "sha256": "ba6c2a81961966f38e1b96c80e8386842d8f9cc570a0ee875bc6b5a6d841b217",
+      "bytes": 843,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ja-fonts.txt",
+      "sha256": "9ece6ed29294e215d54bfa17dabcb1dfe2ef7fb228739b215fea825a84b88067",
+      "bytes": 5130,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ja-result-summary.txt",
+      "sha256": "a54373bf58b6ab153f9e5e388fb5438f221d06585a2694b938f1b8024ac795fa",
+      "bytes": 808,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/km-fonts.txt",
+      "sha256": "3507a8653da89cf32c7f20d541f85c9d4c103ed3791569af06803909a119dca3",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/km-result-summary.txt",
+      "sha256": "af294e42049f13c7ae5472b5a66f43b1df63d92405146f77dbd52fa8d8f6915b",
+      "bytes": 1287,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ko-fonts.txt",
+      "sha256": "1138c718e6e5b262617ebafc69eb791b3d979d1b88f555cc5a793ddeb511687d",
+      "bytes": 2090,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ko-result-summary.txt",
+      "sha256": "d58fd6131a1300cdc80d654b0d9130299bec241ac8899c08e1be4fdc549702ca",
+      "bytes": 776,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/mn-fonts.txt",
+      "sha256": "f100575268028d3c6220630ee99a7dc0b87e71f5db5714b35a933ef4efeae0ef",
+      "bytes": 2090,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/mn-result-summary.txt",
+      "sha256": "5f5668576050a4f737121e83983ca149d00c5682b584800adfb86d35c9679453",
+      "bytes": 1002,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ru-fonts.txt",
+      "sha256": "844b9ee49cab2d1baa5ab6af74634dc6fdf0e92eeadde342598c990712e0b2f1",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/ru-result-summary.txt",
+      "sha256": "dd7e75d9787ab97b4112af75ae2e17e6abd008acbf745b22066a599b9a69b6da",
+      "bytes": 1064,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/th-fonts.txt",
+      "sha256": "6fc132c94bf66211b1b612b46b62809e7a5c78a0520e5956acc8dcb948c534f2",
+      "bytes": 1615,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/th-result-summary.txt",
+      "sha256": "cefda4c1a592b980eb957e7a5b0e045967116580aacf40b0346a25bc12a703fb",
+      "bytes": 1211,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/vi-fonts.txt",
+      "sha256": "ec4b20b782cb7bd8eda44f76b67fa55a1cd8f8a36c4e099bb9508bac67885312",
+      "bytes": 2755,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/vi-result-summary.txt",
+      "sha256": "4649807a4e7bb36fc719497a33bdb39e1439e4c475e1f82b31691c1fcaf583e2",
+      "bytes": 917,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/zh-CN-fonts.txt",
+      "sha256": "2fb1665638f21c11c4f4a185220c35236ac051311d77862391c58777890cb964",
+      "bytes": 5605,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/zh-CN-result-summary.txt",
+      "sha256": "fb5996a5477f412893390d2bd1b96d5fac18100c7af70ec6c88065adb51a2a00",
+      "bytes": 815,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/zh-TW-fonts.txt",
+      "sha256": "1586bcc858ba74c8753324f18479dd9cc1e4c93a481934041acfd8462a5dcd03",
+      "bytes": 5605,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/handoff-replay/zh-TW-result-summary.txt",
+      "sha256": "535a849bb2c78d489c588ba5197441fef27c382127f2665e56c7a4cc1d4dee4b",
+      "bytes": 826,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ar-fonts.txt",
+      "sha256": "eeae7e2874c53f5d2885474e06c88bae357d5b04ec70d569219d6b5f9a8035a5",
+      "bytes": 2280,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ar-result-summary.txt",
+      "sha256": "5b79492cfc5356730f585280c75244f32a74448881cab97d05dc11f473c09c5b",
+      "bytes": 2719,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/az-fonts.txt",
+      "sha256": "54a2ba4735acdfc375ad5fa4926ff8668f0f68b4705200e1394ab411c1ff3885",
+      "bytes": 2565,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/az-result-summary.txt",
+      "sha256": "7f87b754a7a0f9d28289abd5f0586cff3d0c830fa8d52bb7a92788950d121432",
+      "bytes": 845,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/en-fonts.txt",
+      "sha256": "9e5801ef36f0394bcf7977a8ea8187e626f08f1fa89795e5098315e88263f273",
+      "bytes": 1425,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/en-result-summary.txt",
+      "sha256": "99407c475a54d27c90935b0e81b33879b5a9e73e5b324ece90eafe464a0eca84",
+      "bytes": 772,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/es-fonts.txt",
+      "sha256": "9f48acea145ec9a83735be6897ff190fb6a6efa042d0379d176804e496f8b026",
+      "bytes": 1615,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/es-result-summary.txt",
+      "sha256": "b7eac0039a2215e18ac97bfe83ac88cd275f81506d3f6710e0bdbb6f3874b995",
+      "bytes": 833,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/fr-fonts.txt",
+      "sha256": "2ff1e139b3a8c4673f212ec36ca2af4613324e9349d76b507c435b307a2f756a",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/fr-result-summary.txt",
+      "sha256": "2f3ef154d4d79fde00aa08b4585728809b73b875764e7c14ac4167ee345ac79a",
+      "bytes": 852,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/it-fonts.txt",
+      "sha256": "9e5801ef36f0394bcf7977a8ea8187e626f08f1fa89795e5098315e88263f273",
+      "bytes": 1425,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/it-result-summary.txt",
+      "sha256": "647d660e659fe729e032930ad3d9b25672742de83e1aefa3452b5fb5be6b83b7",
+      "bytes": 843,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ja-fonts.txt",
+      "sha256": "9ece6ed29294e215d54bfa17dabcb1dfe2ef7fb228739b215fea825a84b88067",
+      "bytes": 5130,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ja-result-summary.txt",
+      "sha256": "9cc194af530f60c50fca039d3f46e172310ebcbb8cce51ad295e14173089e631",
+      "bytes": 808,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/km-fonts.txt",
+      "sha256": "3507a8653da89cf32c7f20d541f85c9d4c103ed3791569af06803909a119dca3",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/km-result-summary.txt",
+      "sha256": "010a29ab2a6fc97d74deef4de4a066b64bda87b5680482968ab71c612535cf56",
+      "bytes": 1285,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ko-fonts.txt",
+      "sha256": "01cd36b9fef40dc18301f82e10d739539ead44ae9323b5bb44499cb4de3ca8f4",
+      "bytes": 2185,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ko-result-summary.txt",
+      "sha256": "1fb3f2650427b123a0e462d341bfbf0ef225d2dc7501090f471e2adbf6b21259",
+      "bytes": 774,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/mn-fonts.txt",
+      "sha256": "f100575268028d3c6220630ee99a7dc0b87e71f5db5714b35a933ef4efeae0ef",
+      "bytes": 2090,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/mn-result-summary.txt",
+      "sha256": "2884f6c703673f79ecb075144bb8449fc5e426924dc8ea50d0d731d034c094e1",
+      "bytes": 998,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ru-fonts.txt",
+      "sha256": "844b9ee49cab2d1baa5ab6af74634dc6fdf0e92eeadde342598c990712e0b2f1",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/ru-result-summary.txt",
+      "sha256": "c214e56b20a47448e6a51c650b7f8a7ccbf3c61b5bb3953e28e30b3b8de5b2b3",
+      "bytes": 1064,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/th-fonts.txt",
+      "sha256": "6fc132c94bf66211b1b612b46b62809e7a5c78a0520e5956acc8dcb948c534f2",
+      "bytes": 1615,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/th-result-summary.txt",
+      "sha256": "930ae8b44403f8fd0a6feb105436265bf7bc2b43c495f91027d2e3a2ea8ab1f6",
+      "bytes": 1211,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/vi-fonts.txt",
+      "sha256": "ec4b20b782cb7bd8eda44f76b67fa55a1cd8f8a36c4e099bb9508bac67885312",
+      "bytes": 2755,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/vi-result-summary.txt",
+      "sha256": "d738b15985cdd3f7ec79dd09ea39efe68b5087414c4240904c433edbd45868aa",
+      "bytes": 917,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/zh-CN-fonts.txt",
+      "sha256": "2fb1665638f21c11c4f4a185220c35236ac051311d77862391c58777890cb964",
+      "bytes": 5605,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/zh-CN-result-summary.txt",
+      "sha256": "559cd0dc5b776b73bb45b69f37447f64134b3d11d8711e90f868a97d5c0021a7",
+      "bytes": 815,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/zh-TW-fonts.txt",
+      "sha256": "1586bcc858ba74c8753324f18479dd9cc1e4c93a481934041acfd8462a5dcd03",
+      "bytes": 5605,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/latest-564/zh-TW-result-summary.txt",
+      "sha256": "d955564369d7f707f0ca911b38e2499c742b7db3ea24a24cf6ff18ac0f090498",
+      "bytes": 824,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-mixed-a5-ar-fonts.txt",
+      "sha256": "19ef4bda53003e82c59d3c42ef46ce1222eb96eafa4f10e9b074c13ddf9f0040",
+      "bytes": 3325,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-mixed-a5-ar.txt",
+      "sha256": "8baf1d8f762a0ba75bb23eda14882e8e75741fcf1169531e021c4ff554f576d5",
+      "bytes": 79807,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-mixed-a5-en-fonts.txt",
+      "sha256": "50fc3476c9c7f97aa931567a707f6f8c42a9cf9ebea7e32685777a609362bcf2",
+      "bytes": 2090,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-mixed-a5-en.txt",
+      "sha256": "8f182da8e20ce1f4d5206e371c5cb64dbb909b11c025c6de3630205678dab2c4",
+      "bytes": 22562,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-mixed-a5-ko-fonts.txt",
+      "sha256": "acb8d19bca827bf8640b906f9e560a3e7d592ee9278feecca0f1522fbd794afe",
+      "bytes": 3610,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-mixed-a5-ko.txt",
+      "sha256": "d49b1c5d5c7ff237c5aed33ab8859895cfbcfd15b5f5723f84c255e7b1cf273f",
+      "bytes": 21318,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ar-fonts.txt",
+      "sha256": "278b857fc29359a531b766fab1130e125ae49efb4492886fa59aa07edc537ae0",
+      "bytes": 2660,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ar.txt",
+      "sha256": "367720cab2cb57149437571ab179709e7adaf061dd64412a577121ea05a2fccc",
+      "bytes": 27655,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-az-fonts.txt",
+      "sha256": "f2f100a1c98d27c4d322f3c58f860c07f74106a4bacf6a17aefa9ae65bda7e0f",
+      "bytes": 3040,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-az.txt",
+      "sha256": "61204a8e57449b3d6f86ab1fac31ff084535d55b8c833ed0a16b36b95566c40e",
+      "bytes": 8584,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-en-fonts.txt",
+      "sha256": "88ae1458aa170b6475fe8fb1b7d8555f04e942c9e148c8306b86a542b6d60ed0",
+      "bytes": 1615,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-en.txt",
+      "sha256": "c6c6aa3e70ec74adf32e91054b334f4c1a91f4ab7f89d7e15cfb3ee0e7ffaa52",
+      "bytes": 7819,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-es-fonts.txt",
+      "sha256": "a7dfeea34069aa4318c9bfba4a94c69971c6891615b8cdd7e236323503914e5d",
+      "bytes": 2090,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-es.txt",
+      "sha256": "7db34f7f8a46d9306f48774e08dbad90f4be08fd348f2ef1fb2f6c32c63754e0",
+      "bytes": 8346,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-fr-fonts.txt",
+      "sha256": "0a155d29cb66d80a189a4e86bd5e7dea09d940a43b901177be2c5b73e0da89dc",
+      "bytes": 1995,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-fr.txt",
+      "sha256": "db64a177d5c14f7cc517f40f459aaebf8c3dccc498956d9f2ec7386df6162e6e",
+      "bytes": 8855,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-it-fonts.txt",
+      "sha256": "60a3dbb37e15d75b3c1ce630905d6c398298b099f2c8455d6b16276f44e11244",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-it.txt",
+      "sha256": "a3422e06974822015ccac817668d946483d7f9ab568f0f9a8f67fc3a9e4e2b45",
+      "bytes": 8246,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ja-fonts.txt",
+      "sha256": "1ec7ac8c6894e37dfff85de1ba22001f07d3d165e42dc58acba6fad6e8828520",
+      "bytes": 13490,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ja.txt",
+      "sha256": "09fbb9f4d54f769d32d748490c69aa6cb253734596f6ec706c39dcb0f5b253a8",
+      "bytes": 7911,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-km-fonts.txt",
+      "sha256": "d5b9afa45f2ddc420fac6a754e4827abc41bab9a0ffdf4d9eab02ca2ce9300cb",
+      "bytes": 1995,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-km.txt",
+      "sha256": "11a62e386036ffeb493fd9032dc9c8dc6936b1be49dd51b077b43abad680e6b0",
+      "bytes": 15354,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ko-fonts.txt",
+      "sha256": "4543470e4cd38ceabc5354e209483cf6642ea37f3737a34fe052e9cf0b3b34e5",
+      "bytes": 3420,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ko.txt",
+      "sha256": "a630d0d953fc9f4200e0874d13b36c089d0ea894d34f1467235abbde5251cf89",
+      "bytes": 7471,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-mn-fonts.txt",
+      "sha256": "398b1527bd9245477ca8b28fa47168227d913806f14a522aeb2da4f7ef4bb795",
+      "bytes": 2375,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-mn.txt",
+      "sha256": "6c8ee6447b2b64904e5302596596ab47b20f3b04e32fb820937b6d17ba184beb",
+      "bytes": 11670,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ru-fonts.txt",
+      "sha256": "6c1c6170ed50349e732d7ad4b2081f637985c68b68f75a9a5152235d15f493fa",
+      "bytes": 1995,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-ru.txt",
+      "sha256": "2f1b6fb38514585038d9368085a4ef2e030cec23a676e1e3e74be5839da7b0c4",
+      "bytes": 11803,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-th-fonts.txt",
+      "sha256": "6a262458627088374d1b431299cffce881e4d6fc2d2198156656de8f7a408db5",
+      "bytes": 1805,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-th.txt",
+      "sha256": "48cc716c48b71d27d564df18fbc574f930b3bf76564918c1f172cf0e7357ef8c",
+      "bytes": 15060,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-vi-fonts.txt",
+      "sha256": "6f7eddce330225f71478942f3e50713ce4adb26385ea9739b79f746dae26db97",
+      "bytes": 3420,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-vi.txt",
+      "sha256": "6eec9ce6e0189a5b8948ee838274c02f159a795a865eb5743fa051baa5571439",
+      "bytes": 9565,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-zh-CN-fonts.txt",
+      "sha256": "c5f4759c417596efa0b8d31b934f1224564b319767b65ba588c32f8f0bca1cfd",
+      "bytes": 13870,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-zh-CN.txt",
+      "sha256": "0d362fcaa5429f421701d8dd8d8f334406ab5d54328ee1ec36d52cbf336bb594",
+      "bytes": 6774,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-zh-TW-fonts.txt",
+      "sha256": "72cef093df493a4129af5fc7ae07319db10a517c89b7a9af0d86fa3ca20fb845",
+      "bytes": 14725,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/star-worksheets-zh-TW.txt",
+      "sha256": "4a8d22bf5d34f2c2937f15ff3fc6631dc309bb0fe4a31b83e0438e9c954b4c72",
+      "bytes": 6838,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/teacher-guide-ar.pdf.txt",
+      "sha256": "cf1a9fa156d4284fc346e1d4bbf620a933b1108e1651af1911a2b9c6a516eb70",
+      "bytes": 58905,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "lab-lesson/qa/evidence/star-patch/teacher-guide-en.pdf.txt",
+      "sha256": "9661a8ab23c3297896ed260e748a9b17303b0c6c47dae8b50d90ac6cf7c400ae",
+      "bytes": 16534,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "nuvia",
+      "path": "packages/adapters/README.md",
+      "sha256": "6ab7e74e574bee9c59d93d46ff01d0318c2293c50266d8ddfdeb401bf86bd3c6",
+      "bytes": 1184,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": ".lovable/north-star/north-star.md",
+      "sha256": "4f422f78a6f6cf9d2442d0e5308d35db72a9391ebc4f3facd16f872128ecbbaf",
+      "bytes": 295,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": ".lovable/plan.md",
+      "sha256": "ced69c323e5893b9522fed3da6b78f5f096dde429291d3b2b35767816e316b1e",
+      "bytes": 5501,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": "AGENTS.md",
+      "sha256": "74d23169cede53a0b9c7811c6bc5e650953e03ba00d3a226ddf3e7575830f39e",
+      "bytes": 1737,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "kids",
+      "path": "README.md",
+      "sha256": "12f5b44f11e02fb705c15f12538cd65ff4bf4224feb21a2be035bc470be94f2d",
+      "bytes": 3829,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": "docs/difficulty-matrix.md",
+      "sha256": "c7d5d1e3fd3a06165ee8188901c540d86b84c1fdc357bfc43a6cb5ddba90df9e",
+      "bytes": 3529,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "kids",
+      "path": "docs/kpass-api.md",
+      "sha256": "2810846c210271d426e3ebc78ba09c076b781da580f19257e5ab1b4b7f27b8b5",
+      "bytes": 4494,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": "docs/pass-training-rules-v2.md",
+      "sha256": "6a1b1a3cb401759b3db4a0784fed3c5ee1c63ecac4a7ff3ab681db4c99e7c0b8",
+      "bytes": 10310,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "kids",
+      "path": "docs/review-2026-11-11.md",
+      "sha256": "d17a3732e93270191af9e79e22e1541a50066eb455258d7b60946c82eea6b567",
+      "bytes": 7419,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": "docs/session-algorithm.md",
+      "sha256": "030a17935a6c922c59a4c772685d5d01b4a5bc92f9bb49a2731e9e854ce5fdff",
+      "bytes": 3640,
+      "status": "candidate",
+      "basis": [
+        "filename-pattern"
+      ]
+    },
+    {
+      "source": "kids",
+      "path": "docs/unity-training-integration.md",
+      "sha256": "a5937e203c753e3eeefbeb53cd2f613c033fdd19b8158bd478ccb7d70781b761",
+      "bytes": 11642,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": "roadmap.md",
+      "sha256": "e1d8c4974017a8549d2931a277184d3cc5260a91d6eff820fdb25c6f49156475",
+      "bytes": 5739,
+      "status": "reference",
+      "basis": []
+    },
+    {
+      "source": "kids",
+      "path": "src/routes/README.md",
+      "sha256": "73feb3fc6b8f1e203baef0a8cc6199530846f459e670943ae2fbb481b0bffb12",
+      "bytes": 856,
+      "status": "reference",
+      "basis": []
+    }
+  ],
+  "excluded": [
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/STATUS.md",
+      "reason": "execution status record"
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/RULE_INDEX.md",
+      "reason": "generated by this script"
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/QA_LEDGER.md",
+      "reason": "QA status record"
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/CLAUDE_REVIEW_01.md",
+      "reason": "copy of a Claude review response log"
+    },
+    {
+      "source": "feelgood",
+      "path": "docs/ai-collaboration/CLAUDE_IMPLEMENTATION_QA.md",
+      "reason": "QA report that records tool hashes"
+    }
+  ],
+  "copies": [
+    {
+      "path": "AGENTS.md",
+      "copies": [
+        {
+          "source": "feelgood",
+          "sha256": "87c2911662e7e1fc7400e2532fd164a58d0e7fb63219861055784ce145b093a9"
+        },
+        {
+          "source": "nuvia",
+          "sha256": "45c31608906d0b200eafcc4da998b8ffef30e822f1cea6bfd000ce9c5b21e7cb"
+        },
+        {
+          "source": "kids",
+          "sha256": "74d23169cede53a0b9c7811c6bc5e650953e03ba00d3a226ddf3e7575830f39e"
+        }
+      ],
+      "identical": false
+    },
+    {
+      "path": "docs/ROUTE_DESTINATION_CONTRACT.md",
+      "copies": [
+        {
+          "source": "feelgood",
+          "sha256": "2ccd1da14ccdcf886cf2e842c63a83a86ee2be9467f4ff1a9ed5974601c001c9"
+        },
+        {
+          "source": "nuvia",
+          "sha256": "50fb63cc9afd515b9e75dff92937969cbcf7e724ccb3f5731511af3f0bfb8cd7"
+        }
+      ],
+      "identical": false
+    },
+    {
+      "path": "docs/UPSTREAM_RELEASE_SYNC_RULES.md",
+      "copies": [
+        {
+          "source": "feelgood",
+          "sha256": "2133860d4bca9a634664c66910d9251c7cf775b66fac3a63526caaf25baaf4f1"
+        },
+        {
+          "source": "nuvia",
+          "sha256": "8391d8812bb37900fe1e30961d0eb394885d55fae81fa744f64d75e763b606c5"
+        }
+      ],
+      "identical": false
+    },
+    {
+      "path": "README.md",
+      "copies": [
+        {
+          "source": "nuvia",
+          "sha256": "114c7ee58d760725ee96527511349fb114122f3b590ba7274add600b953a2c5c"
+        },
+        {
+          "source": "kids",
+          "sha256": "12f5b44f11e02fb705c15f12538cd65ff4bf4224feb21a2be035bc470be94f2d"
+        }
+      ],
+      "identical": false
+    }
+  ],
+  "warnings": []
+}

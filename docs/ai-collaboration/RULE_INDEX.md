@@ -1,0 +1,502 @@
+# 공유 규칙 원본 목록
+
+생성 시각: 2026-12-06T02:34:34.266Z. 문서 449개 (candidate 99 / reference 347 / tooling 3).
+
+원본 발견 목록이며 모든 항목의 현행성·Claude 수신·전체 QA를 보증하지 않는다. candidate는 본문과 대체 관계 확인이 필요한 규칙 후보이며 현행 승인이 아니다. 분류 근거(basis)는 rules-manifest.json에 있다: 파일명 패턴, 같은 소스의 AGENTS.md/CLAUDE.md가 경로로 지정, 또는 근거 문장이 확인된 명시 지정. reference는 인계·QA·설계 참고, tooling은 협업 실행기 코드다. 원격 최신성은 별도 확인한다.
+
+공통 현행 협업 규칙: [WORKFLOW.md](WORKFLOW.md). 파일 해시는 [rules-manifest.json](rules-manifest.json). 상태·QA 기록·리뷰 로그 사본은 자기 참조 변경을 막기 위해 해시 대상에서 제외하고 manifest의 `excluded`에 경로만 남긴다.
+
+## feelgood
+
+원본: `C:/Users/golde/GitHub/feelgood-app`
+기준선: codex/enterprise-scoring-rules / fc97bb2d3c048b8eb23090e559c0a0fd63285fd9 / dirty=true
+
+- [AGENTS.md](<../../AGENTS.md>) — candidate (designated-by:CLAUDE.md)
+- [CLAUDE.md](<../../CLAUDE.md>) — candidate (designated-by:AGENTS.md)
+- [deliverables/NUVIA_AI_Career_Plan_v3_20261023/README.txt](<../../deliverables/NUVIA_AI_Career_Plan_v3_20261023/README.txt>) — reference
+- [deliverables/NUVIA_AI_Career_Plan_v3_20261023/REPLIT_HANDOFF.txt](<../../deliverables/NUVIA_AI_Career_Plan_v3_20261023/REPLIT_HANDOFF.txt>) — reference
+- [deliverables/NUVIA_AI_Career_Plan_v3_20261023/SOURCE_AUDIT_AND_QA.txt](<../../deliverables/NUVIA_AI_Career_Plan_v3_20261023/SOURCE_AUDIT_AND_QA.txt>) — reference
+- [deliverables/NUVIA_AI_Career_Plan_v4_20261023/REPLIT_HANDOFF_FINAL.txt](<../../deliverables/NUVIA_AI_Career_Plan_v4_20261023/REPLIT_HANDOFF_FINAL.txt>) — reference
+- [deliverables/NUVIA_AI_Career_Plan_v4_20261023/UI_REVIEW_AND_QA.txt](<../../deliverables/NUVIA_AI_Career_Plan_v4_20261023/UI_REVIEW_AND_QA.txt>) — reference
+- [docs/BACKEND_ACCESS_CHECK_20261117.md](<../BACKEND_ACCESS_CHECK_20261117.md>) — reference
+- [docs/BACKEND_DEPLOYMENT_RULES.md](<../BACKEND_DEPLOYMENT_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/C_DRIVE_STORAGE_RULES.md](<../C_DRIVE_STORAGE_RULES.md>) — candidate
+- [docs/DCAS_RESULT_GUIDE_VIDEO_RULES.md](<../DCAS_RESULT_GUIDE_VIDEO_RULES.md>) — candidate
+- [docs/DEVELOPMENT_BASELINE.md](<../DEVELOPMENT_BASELINE.md>) — candidate (designated-by:AGENTS.md)
+- [docs/HANSEO_VIDEO_RULES.md](<../HANSEO_VIDEO_RULES.md>) — candidate
+- [docs/KPASS_ELEMENTARY_PRODUCTION_20261120.md](<../KPASS_ELEMENTARY_PRODUCTION_20261120.md>) — reference
+- [docs/NUVIA_CAREER_CONNECTED_FLOW_RULES.md](<../NUVIA_CAREER_CONNECTED_FLOW_RULES.md>) — candidate
+- [docs/NUVIA_LOGGED_IN_SIMULATION_20261118.md](<../NUVIA_LOGGED_IN_SIMULATION_20261118.md>) — reference
+- [docs/NUVIA_TEACHER_LESSON_FOLLOWUP.md](<../NUVIA_TEACHER_LESSON_FOLLOWUP.md>) — reference
+- [docs/PLANNER_PREVIEW_PRODUCTION_GAP_20261121.md](<../PLANNER_PREVIEW_PRODUCTION_GAP_20261121.md>) — reference
+- [docs/REPORT_PERSONAL_ENTRY_RELEASE_20261121.md](<../REPORT_PERSONAL_ENTRY_RELEASE_20261121.md>) — reference
+- [docs/ROUTE_DESTINATION_CONTRACT.md](<../ROUTE_DESTINATION_CONTRACT.md>) — candidate (designated-by:AGENTS.md)
+- [docs/UPSTREAM_RELEASE_SYNC_RULES.md](<../UPSTREAM_RELEASE_SYNC_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md](<../VIDEO_LIPSYNC_PARTIAL_REPAIR.md>) — reference
+- [docs/VIDEO_PRODUCTION_RULES.md](<../VIDEO_PRODUCTION_RULES.md>) — candidate
+- [docs/VIDEO_PRODUCT_MOTION_CLAUDE_REFERENCE.md](<../VIDEO_PRODUCT_MOTION_CLAUDE_REFERENCE.md>) — reference
+- [docs/ai-collaboration/IMPLEMENT_BRIDGE.md](<IMPLEMENT_BRIDGE.md>) — reference
+- [docs/ai-collaboration/INITIAL_REVIEW.md](<INITIAL_REVIEW.md>) — candidate (designated-by:CLAUDE.md)
+- [docs/ai-collaboration/NUVIA_REGRESSION_QA_20261122.md](<NUVIA_REGRESSION_QA_20261122.md>) — reference
+- [docs/ai-collaboration/RULE_EXECUTION_UPDATE_20261206.md](<RULE_EXECUTION_UPDATE_20261206.md>) — candidate
+- [docs/ai-collaboration/RULE_RESOLUTION.md](<RULE_RESOLUTION.md>) — candidate (designated-by:AGENTS.md)
+- [docs/ai-collaboration/UPSTREAM_CONFLICTS.md](<UPSTREAM_CONFLICTS.md>) — reference
+- [docs/ai-collaboration/WORKFLOW.md](<WORKFLOW.md>) — candidate (designated-by:AGENTS.md, designated-by:CLAUDE.md)
+- [docs/history/BACKEND_DEPLOYMENT_EVIDENCE_20261119.md](<../history/BACKEND_DEPLOYMENT_EVIDENCE_20261119.md>) — reference
+- [docs/history/DISK_CLEANUP_20261127.md](<../history/DISK_CLEANUP_20261127.md>) — reference
+- [docs/history/NUVIA_HISTORY_1MONTH_REPLAN_v2_2026-10-05.md](<../history/NUVIA_HISTORY_1MONTH_REPLAN_v2_2026-10-05.md>) — reference
+- [docs/history/NUVIA_HISTORY_48W_96CONDITIONS_RULES_v3_1_AGES5_19.md](<../history/NUVIA_HISTORY_48W_96CONDITIONS_RULES_v3_1_AGES5_19.md>) — candidate
+- [docs/history/NUVIA_HISTORY_96_CONDITION_RULEBOOK_REVIEW.md](<../history/NUVIA_HISTORY_96_CONDITION_RULEBOOK_REVIEW.md>) — candidate
+- [docs/history/NUVIA_HISTORY_BUTTON_ONLY_PREVENTION_v0_2_REVIEW.md](<../history/NUVIA_HISTORY_BUTTON_ONLY_PREVENTION_v0_2_REVIEW.md>) — reference
+- [docs/history/NUVIA_HISTORY_CLAUDE_PLANNING_HANDOFF_2026-10-04.md](<../history/NUVIA_HISTORY_CLAUDE_PLANNING_HANDOFF_2026-10-04.md>) — reference
+- [docs/history/NUVIA_HISTORY_COMMON_ACTIVITY_ACCEPTANCE_v3_2.md](<../history/NUVIA_HISTORY_COMMON_ACTIVITY_ACCEPTANCE_v3_2.md>) — reference
+- [docs/history/NUVIA_HISTORY_EARLY_TO_HIGH_STAGE_RULES_v0_2.md](<../history/NUVIA_HISTORY_EARLY_TO_HIGH_STAGE_RULES_v0_2.md>) — candidate
+- [docs/history/NUVIA_HISTORY_GAME_DEPTH_RULES_v0_1_REVIEW.md](<../history/NUVIA_HISTORY_GAME_DEPTH_RULES_v0_1_REVIEW.md>) — candidate
+- [docs/history/NUVIA_HISTORY_GUTENBERG_V3_REPLIT_BUILD_REQUEST.md](<../history/NUVIA_HISTORY_GUTENBERG_V3_REPLIT_BUILD_REQUEST.md>) — reference
+- [docs/history/NUVIA_HISTORY_MISSION_RULES_v1_3_CLAUDE_REVIEW.md](<../history/NUVIA_HISTORY_MISSION_RULES_v1_3_CLAUDE_REVIEW.md>) — candidate
+- [docs/history/NUVIA_HISTORY_ONE_PAGE_ACTIVITY_CONTRACT_PRESCHOOL_PLAN_v1_0.md](<../history/NUVIA_HISTORY_ONE_PAGE_ACTIVITY_CONTRACT_PRESCHOOL_PLAN_v1_0.md>) — candidate
+- [docs/history/NUVIA_HISTORY_PASS_TRAINING_DESIGN_v0_1_REVIEW.md](<../history/NUVIA_HISTORY_PASS_TRAINING_DESIGN_v0_1_REVIEW.md>) — reference
+- [docs/history/NUVIA_HISTORY_PRESCHOOL_CREATIVE_STAMP_DEMO_CONTRACT.md](<../history/NUVIA_HISTORY_PRESCHOOL_CREATIVE_STAMP_DEMO_CONTRACT.md>) — candidate
+- [docs/history/NUVIA_HISTORY_REPLIT_STAMP_SCALE_BOOK_RENDER_REQUEST.md](<../history/NUVIA_HISTORY_REPLIT_STAMP_SCALE_BOOK_RENDER_REQUEST.md>) — reference
+- [docs/history/NUVIA_HISTORY_V3_2_DEMO_QA.md](<../history/NUVIA_HISTORY_V3_2_DEMO_QA.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/ASSET_INVENTORY.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/ASSET_INVENTORY.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/NUVIA_HISTORY_1MONTH_INTEGRATED_RULEBOOK.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/NUVIA_HISTORY_1MONTH_INTEGRATED_RULEBOOK.md>) — candidate
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/README_REPLIT_DELIVERY.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/README_REPLIT_DELIVERY.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/01_REVIEW.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/01_REVIEW.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/02_IMPLEMENTATION_ADDENDUM.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/02_IMPLEMENTATION_ADDENDUM.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/03_REPLIT_HANDOFF.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/03_REPLIT_HANDOFF.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/README.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/README.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/sources/NUVIA_HISTORY_1month_plan.md](<../history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/source_package/NUVIA_HISTORY_1MONTH_v1_1/sources/NUVIA_HISTORY_1month_plan.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_IMAGE_CONCEPTS_2026-10-04/README.md](<../history/deliverables/NUVIA_HISTORY_IMAGE_CONCEPTS_2026-10-04/README.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_OPERATION_FLOW_2026-10-04/README.md](<../history/deliverables/NUVIA_HISTORY_OPERATION_FLOW_2026-10-04/README.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_UIUX_CONCEPTS_2026-10-04/README.md](<../history/deliverables/NUVIA_HISTORY_UIUX_CONCEPTS_2026-10-04/README.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/PROMPTS.md](<../history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/PROMPTS.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/REPLIT_DEMO_CONTRACT.md](<../history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/REPLIT_DEMO_CONTRACT.md>) — candidate
+- [docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/UIUX_PLAN.md](<../history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/UIUX_PLAN.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/W04_GAMEPLAY_VISUAL_AND_INTERACTION_ACCEPTANCE_2026-10-06.md](<../history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/W04_GAMEPLAY_VISUAL_AND_INTERACTION_ACCEPTANCE_2026-10-06.md>) — reference
+- [docs/history/deliverables/NUVIA_HISTORY_UPPER_ELEMENTARY_UIUX_2026-10-05/README.md](<../history/deliverables/NUVIA_HISTORY_UPPER_ELEMENTARY_UIUX_2026-10-05/README.md>) — reference
+- [docs/i18n/README.md](<../i18n/README.md>) — candidate (designated-by:AGENTS.md)
+- [docs/marketing/B2C_AUTOMATION_LAUNCH_RULES.md](<../marketing/B2C_AUTOMATION_LAUNCH_RULES.md>) — candidate
+- [docs/marketing/INSTAGRAM_MEASUREMENT_RULES.md](<../marketing/INSTAGRAM_MEASUREMENT_RULES.md>) — candidate
+- [docs/marketing/INSTITUTION_PERSONALIZATION_RULES.md](<../marketing/INSTITUTION_PERSONALIZATION_RULES.md>) — candidate
+- [docs/marketing/OUTREACH_MEASUREMENT_RULES.md](<../marketing/OUTREACH_MEASUREMENT_RULES.md>) — candidate
+- [docs/marketing/OUTREACH_OPERATION_RULES.md](<../marketing/OUTREACH_OPERATION_RULES.md>) — candidate
+- [docs/marketing/REPORT_DELIVERY_RULES.md](<../marketing/REPORT_DELIVERY_RULES.md>) — candidate
+- [docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md](<../marketing/RESPONSE_LED_DISCOVERY_RULES.md>) — candidate
+- [docs/marketing/SOCIAL_CONTENT_RULES.md](<../marketing/SOCIAL_CONTENT_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/rules/CLAUDE_QA_REQUEST.md](<../rules/CLAUDE_QA_REQUEST.md>) — candidate
+- [docs/rules/DOMAIN_RULES.md](<../rules/DOMAIN_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/rules/EXECUTION_RULES.md](<../rules/EXECUTION_RULES.md>) — candidate (designated-by:AGENTS.md, designated-by:CLAUDE.md)
+- [docs/rules/MAINTENANCE_PLAN_20261206.md](<../rules/MAINTENANCE_PLAN_20261206.md>) — candidate
+- [docs/rules/README.md](<../rules/README.md>) — candidate (designated-by:AGENTS.md, designated-by:CLAUDE.md)
+- [docs/rules/REPLACEMENT_RULES.md](<../rules/REPLACEMENT_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/rules/REPORTING_RULES.md](<../rules/REPORTING_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/rules/RULE_MAINTENANCE.md](<../rules/RULE_MAINTENANCE.md>) — candidate (designated-by:AGENTS.md)
+- [docs/rules/STORAGE_RULES.md](<../rules/STORAGE_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/rules/archive/MASTER_BEFORE_20261206.txt](<../rules/archive/MASTER_BEFORE_20261206.txt>) — candidate
+- [docs/rules/evidence/CLAUDE_REVIEW_01.txt](<../rules/evidence/CLAUDE_REVIEW_01.txt>) — candidate
+- [docs/rules/evidence/HOOK_INSTALLATION.txt](<../rules/evidence/HOOK_INSTALLATION.txt>) — candidate
+- [docs/rules/evidence/LOCAL_VERIFICATION.txt](<../rules/evidence/LOCAL_VERIFICATION.txt>) — candidate
+- [docs/rules/evidence/LOCAL_VERIFICATION_V2.txt](<../rules/evidence/LOCAL_VERIFICATION_V2.txt>) — candidate
+- [docs/rules/evidence/REVIEW_FIXES.txt](<../rules/evidence/REVIEW_FIXES.txt>) — candidate
+- [docs/video-handoffs/DCAS_안경_인사_립싱크_참고.txt](<../video-handoffs/DCAS_안경_인사_립싱크_참고.txt>) — reference
+- [docs/video-handoffs/DCAS_청소년_안경_원테이크_Codex_인계.md](<../video-handoffs/DCAS_청소년_안경_원테이크_Codex_인계.md>) — reference
+- [enterprise-dashboard/DATA_CONTRACT.md](<../../enterprise-dashboard/DATA_CONTRACT.md>) — candidate
+- [enterprise-dashboard/DEVELOPER_HANDOFF.md](<../../enterprise-dashboard/DEVELOPER_HANDOFF.md>) — reference
+- [enterprise-dashboard/ORGANIZATION_SCORING_RULES.md](<../../enterprise-dashboard/ORGANIZATION_SCORING_RULES.md>) — candidate
+- [enterprise-dashboard/PRODUCT_PLAN.md](<../../enterprise-dashboard/PRODUCT_PLAN.md>) — reference
+- [enterprise-dashboard/README.md](<../../enterprise-dashboard/README.md>) — reference
+- [enterprise-dashboard/TALENT_SCORING_RULES.md](<../../enterprise-dashboard/TALENT_SCORING_RULES.md>) — candidate
+- [school-dashboard-demo/FORMAL_DASHBOARD_RECOMMENDATIONS.md](<../../school-dashboard-demo/FORMAL_DASHBOARD_RECOMMENDATIONS.md>) — reference
+- [school-dashboard-demo/README.md](<../../school-dashboard-demo/README.md>) — reference
+- [school-dashboard-demo/RESULT_DATA_CONTRACT.md](<../../school-dashboard-demo/RESULT_DATA_CONTRACT.md>) — candidate
+- [scripts/invoke-claude-review.ps1](<../../scripts/invoke-claude-review.ps1>) — tooling
+- [scripts/sync-ai-rules.mjs](<../../scripts/sync-ai-rules.mjs>) — tooling
+- [scripts/test-ai-collaboration.ps1](<../../scripts/test-ai-collaboration.ps1>) — tooling
+- [teacher-guide/DEVELOPER_HANDOFF.md](<../../teacher-guide/DEVELOPER_HANDOFF.md>) — reference
+- [teacher-guide/README.md](<../../teacher-guide/README.md>) — reference
+- [teacher-guide/docs/CODEX_전자교사가이드_B안_본제작_프롬프트.md](<../../teacher-guide/docs/CODEX_전자교사가이드_B안_본제작_프롬프트.md>) — reference
+- [teacher-guide/docs/KPASS_DCAS_NUVIA_전자교사가이드_통합기획_v2.0.md](<../../teacher-guide/docs/KPASS_DCAS_NUVIA_전자교사가이드_통합기획_v2.0.md>) — reference
+- [teacher-guide/docs/교사용_쉬운말_실행중심_콘텐츠_규칙.md](<../../teacher-guide/docs/교사용_쉬운말_실행중심_콘텐츠_규칙.md>) — candidate
+
+## backend
+
+원본: `C:/Users/golde/GitHub/feelgood-app/.report-stage/Feelgood_Backend`
+기준선: 미확인 / 미확인 / dirty=null
+
+
+## nuvia
+
+원본: `C:/Users/golde/OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia`
+기준선: codex/aviation-job-search-20261116 / fe910f0c82e5d16806c13c42a4aece77a5e37f2b / dirty=true
+
+- [AGENTS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/AGENTS.md>) — candidate
+- [README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/README.md>) — reference
+- [apps/history/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/history/README.md>) — reference
+- [apps/kids/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/kids/README.md>) — reference
+- [apps/planner/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/README.md>) — reference
+- [apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_ACCEPTANCE.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_ACCEPTANCE.md>) — reference
+- [apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_CHECKPOINT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_CHECKPOINT.md>) — reference
+- [apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_FINAL_HANDOFF.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_FINAL_HANDOFF.md>) — reference
+- [apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_HOST_EXTENSION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_HOST_EXTENSION.md>) — reference
+- [apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_P2_LAYOUT_HANDOFF.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_P2_LAYOUT_HANDOFF.md>) — reference
+- [apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_PORTABLE_INSTALL.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/docs/timed-decision/STUDIO_TIMED_DECISION_PORTABLE_INSTALL.md>) — reference
+- [apps/planner/server-only/company-lab-v12/reference/timed-decision-receiver-1.2.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/server-only/company-lab-v12/reference/timed-decision-receiver-1.2.ko.md>) — reference
+- [apps/planner/src/adult-studio/garden/art/BUTTONS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/adult-studio/garden/art/BUTTONS.md>) — reference
+- [apps/planner/src/enhancement/CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/enhancement/CONTRACT.md>) — candidate
+- [apps/planner/src/personal/CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/personal/CONTRACT.md>) — candidate
+- [apps/planner/src/personal/INSIGHTS_CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/personal/INSIGHTS_CONTRACT.md>) — candidate
+- [apps/planner/src/planner-library/catalog/expansion/CARD_TEXTS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/planner-library/catalog/expansion/CARD_TEXTS.md>) — reference
+- [apps/planner/src/planner-library/catalog/expansion/CATALOG.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/planner-library/catalog/expansion/CATALOG.md>) — reference
+- [apps/planner/src/studio/CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/studio/CONTRACT.md>) — candidate
+- [apps/planner/src/studio/INSIGHTS_CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/studio/INSIGHTS_CONTRACT.md>) — candidate
+- [apps/planner/src/studio/STUDIO_CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/studio/STUDIO_CONTRACT.md>) — candidate
+- [apps/planner/src/timed-decision/l10n/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/planner/src/timed-decision/l10n/README.md>) — reference
+- [apps/shell/INCREMENT6_QA.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/shell/INCREMENT6_QA.md>) — reference
+- [apps/shell/INTEGRATION_READINESS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/shell/INTEGRATION_READINESS.md>) — reference
+- [apps/shell/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/shell/README.md>) — reference
+- [apps/shell/TEST_CASES.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/apps/shell/TEST_CASES.md>) — reference
+- [career/AGENTS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/AGENTS.md>) — candidate
+- [career/README-HANDOFF.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/README-HANDOFF.md>) — reference
+- [career/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/README.md>) — reference
+- [career/artifacts/api-server/src/lib/assets/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/artifacts/api-server/src/lib/assets/README.md>) — reference
+- [career/docs/AI_OUTPUT_LIMIT_QA_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/AI_OUTPUT_LIMIT_QA_20261117.md>) — reference
+- [career/docs/AI_PERSONALIZED_STAR_SPEC.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/AI_PERSONALIZED_STAR_SPEC.md>) — candidate (designated-by:career/AGENTS.md)
+- [career/docs/COMPANY_SHARING_EVIDENCE_RULES.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/COMPANY_SHARING_EVIDENCE_RULES.md>) — candidate (designated-by:career/AGENTS.md)
+- [career/docs/EXPORT_CLASSROOM_QA_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/EXPORT_CLASSROOM_QA_20261117.md>) — reference
+- [career/docs/KOREAN_AI_DELIVERY_20261115.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/KOREAN_AI_DELIVERY_20261115.md>) — reference
+- [career/docs/STRENGTH_STORYBOARD_RULES.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/STRENGTH_STORYBOARD_RULES.md>) — candidate (designated-by:career/AGENTS.md)
+- [career/docs/career-flow-api-contract.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/career-flow-api-contract.md>) — candidate
+- [career/docs/career-flow-handoff-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/career-flow-handoff-ko.md>) — reference
+- [career/docs/career-flow-i18n-hub-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/career-flow-i18n-hub-ko.md>) — reference
+- [career/docs/nuvia-async-ai-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-async-ai-handoff.md>) — reference
+- [career/docs/nuvia-async-ai-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-async-ai-qa.md>) — reference
+- [career/docs/nuvia-classroom-ai-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-classroom-ai-handoff.md>) — reference
+- [career/docs/nuvia-classroom-ai-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-classroom-ai-qa.md>) — reference
+- [career/docs/nuvia-frontend-integration-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-frontend-integration-handoff.md>) — reference
+- [career/docs/nuvia-integration-contract.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-integration-contract.md>) — candidate
+- [career/docs/nuvia-job-connection-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-job-connection-handoff.md>) — reference
+- [career/docs/nuvia-job-connection-rules.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-job-connection-rules.md>) — candidate (designated-by:career/AGENTS.md)
+- [career/docs/nuvia-korean-final-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-korean-final-qa.md>) — reference
+- [career/docs/nuvia-managed-ai-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-managed-ai-handoff.md>) — reference
+- [career/docs/nuvia-managed-ai-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-managed-ai-qa.md>) — reference
+- [career/docs/nuvia-managed-ai-spec.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-managed-ai-spec.md>) — reference
+- [career/docs/nuvia-public-guide-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-public-guide-handoff.md>) — reference
+- [career/docs/nuvia-runbook.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-runbook.md>) — reference
+- [career/docs/nuvia-scoped-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-scoped-qa.md>) — reference
+- [career/docs/nuvia-star-story-patch.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-star-story-patch.md>) — reference
+- [career/docs/nuvia-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/docs/nuvia-verification.md>) — reference
+- [career/qa/managed-ai-ko-20261115/korean-final/evidence/QA synthetic 회사 xk3g3qkj_QA synthetic 직무.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/qa/managed-ai-ko-20261115/korean-final/evidence/QA synthetic 회사 xk3g3qkj_QA synthetic 직무.txt>) — reference
+- [career/qa/managed-ai-ko-20261115/package-checksums.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/qa/managed-ai-ko-20261115/package-checksums.txt>) — reference
+- [career/replit.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/career/replit.md>) — reference
+- [deploy/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/deploy/README.md>) — reference
+- [docs/AI_CLASSROOM_READINESS_20261115.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/AI_CLASSROOM_READINESS_20261115.md>) — reference
+- [docs/AI_SIMULATION_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/AI_SIMULATION_20261117.md>) — reference
+- [docs/AVIATION_COMPANY_EXPANSION_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/AVIATION_COMPANY_EXPANSION_20261117.md>) — reference
+- [docs/CAREER_SAVE_HOTFIX_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/CAREER_SAVE_HOTFIX_20261117.md>) — reference
+- [docs/COMPANY_SEARCH_QA_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/COMPANY_SEARCH_QA_20261117.md>) — reference
+- [docs/DEPLOY_READINESS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/DEPLOY_READINESS.md>) — reference
+- [docs/DEVELOPMENT_RULE_MAINTENANCE.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/DEVELOPMENT_RULE_MAINTENANCE.md>) — candidate (designated-by:AGENTS.md)
+- [docs/EVERYDAY_PRACTICE_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/EVERYDAY_PRACTICE_20261117.md>) — reference
+- [docs/EVERYDAY_QUESTIONS_20261122.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/EVERYDAY_QUESTIONS_20261122.md>) — reference
+- [docs/EVERYDAY_QUESTIONS_QA_HANDOFF_20261122.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/EVERYDAY_QUESTIONS_QA_HANDOFF_20261122.md>) — reference
+- [docs/HANSEO_CAMP_SAVE_INCIDENT_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/HANSEO_CAMP_SAVE_INCIDENT_20261117.md>) — reference
+- [docs/KPASS_PLANNER_DIRECT_20261120.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/KPASS_PLANNER_DIRECT_20261120.md>) — reference
+- [docs/LAB_DRAFT_WAIT_HOTFIX_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/LAB_DRAFT_WAIT_HOTFIX_20261117.md>) — reference
+- [docs/LAB_PROJECT_OWNERSHIP_20261122.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/LAB_PROJECT_OWNERSHIP_20261122.md>) — reference
+- [docs/LOGOUT_QA_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/LOGOUT_QA_20261117.md>) — reference
+- [docs/NUVIA_PLANNER_FINAL_DESIGN.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/NUVIA_PLANNER_FINAL_DESIGN.md>) — reference
+- [docs/NUVIA_PLANNER_FINAL_RULES_v3.1.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/NUVIA_PLANNER_FINAL_RULES_v3.1.md>) — candidate
+- [docs/NUVIA_PLANNER_RESULT_SERVER_INTEGRATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/NUVIA_PLANNER_RESULT_SERVER_INTEGRATION.md>) — reference
+- [docs/NUVIA_PLANNER_최종설계.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/NUVIA_PLANNER_최종설계.md>) — reference
+- [docs/PLANNER_AGE_ROUTING_20261120.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/PLANNER_AGE_ROUTING_20261120.md>) — candidate (designated-by:docs/ROUTE_DESTINATION_CONTRACT.md)
+- [docs/PLANNER_STUDENT_RESULT_DIAGNOSIS_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/PLANNER_STUDENT_RESULT_DIAGNOSIS_20261117.md>) — reference
+- [docs/PLANNER_STUDIO_SYNC_20261121.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/PLANNER_STUDIO_SYNC_20261121.md>) — candidate (designated-by:AGENTS.md)
+- [docs/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/README.md>) — reference
+- [docs/RELEASE_2_5.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/RELEASE_2_5.md>) — reference
+- [docs/RELEASE_COMPLETION_EVIDENCE.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/RELEASE_COMPLETION_EVIDENCE.md>) — candidate (designated-by:AGENTS.md, designated-by:docs/UPSTREAM_RELEASE_SYNC_RULES.md)
+- [docs/REPORT_ACTIVITY_DESTINATIONS_20261120.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/REPORT_ACTIVITY_DESTINATIONS_20261120.md>) — candidate (designated-by:AGENTS.md)
+- [docs/REPORT_ACTIVITY_INBOX_20261120.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/REPORT_ACTIVITY_INBOX_20261120.md>) — reference
+- [docs/REPORT_TOP5_LINK_20261119.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/REPORT_TOP5_LINK_20261119.md>) — reference
+- [docs/ROUTE_DESTINATION_CONTRACT.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/ROUTE_DESTINATION_CONTRACT.md>) — candidate (designated-by:AGENTS.md)
+- [docs/SERVICE_TABS_QA_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/SERVICE_TABS_QA_20261117.md>) — reference
+- [docs/STORYBOARD_BUILDER_PRODUCTION_20261120.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/STORYBOARD_BUILDER_PRODUCTION_20261120.md>) — reference
+- [docs/STORYBOARD_PRODUCTION_20261120.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/STORYBOARD_PRODUCTION_20261120.md>) — reference
+- [docs/UI_CANDIDATE_V2_QA_2026-09-30.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/UI_CANDIDATE_V2_QA_2026-09-30.md>) — reference
+- [docs/UPSTREAM_RELEASE_SYNC_RULES.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/UPSTREAM_RELEASE_SYNC_RULES.md>) — candidate (designated-by:AGENTS.md)
+- [docs/qa/planner-stage-choice-20261121/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/qa/planner-stage-choice-20261121/README.md>) — reference
+- [docs/qa/report-activity-20261120/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/qa/report-activity-20261120/README.md>) — reference
+- [docs/qa/report-audience-20261120/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/qa/report-audience-20261120/README.md>) — reference
+- [docs/qa/report-entry-20261121/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/docs/qa/report-entry-20261121/README.md>) — reference
+- [family/DEVELOPER-HANDOFF.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/DEVELOPER-HANDOFF.md>) — reference
+- [family/GITHUB-REGISTRATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/GITHUB-REGISTRATION.md>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/ar.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/ar.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/az.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/az.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/en.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/en.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/es.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/es.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/fr.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/fr.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/it.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/it.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/ja.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/ja.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/km.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/km.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/mn.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/mn.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/ru.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/ru.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/th.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/th.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/vi.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/vi.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/zh-CN.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/zh-CN.txt>) — reference
+- [family/artifacts/my-nuvia/src/i18n/src/zh-TW.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/artifacts/my-nuvia/src/i18n/src/zh-TW.txt>) — reference
+- [family/docs/MY-NUVIA-BROWSER-EVIDENCE.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/docs/MY-NUVIA-BROWSER-EVIDENCE.md>) — reference
+- [family/docs/MY-NUVIA-FULL-QA.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/docs/MY-NUVIA-FULL-QA.md>) — reference
+- [family/docs/MY-NUVIA-HANDOFF.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/docs/MY-NUVIA-HANDOFF.md>) — reference
+- [family/docs/MY-NUVIA-VERIFICATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/docs/MY-NUVIA-VERIFICATION.md>) — reference
+- [family/replit.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/family/replit.md>) — reference
+- [lab-career/.agents/memory/MEMORY.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/.agents/memory/MEMORY.md>) — candidate
+- [lab-career/.agents/memory/additive-recommendation-policy.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/.agents/memory/additive-recommendation-policy.md>) — candidate
+- [lab-career/.agents/memory/localized-example-review.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/.agents/memory/localized-example-review.md>) — candidate
+- [lab-career/.agents/memory/official-curriculum-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/.agents/memory/official-curriculum-verification.md>) — candidate
+- [lab-career/.agents/memory/practice-card-boundaries.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/.agents/memory/practice-card-boundaries.md>) — candidate
+- [lab-career/.agents/memory/shared-job-output.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/.agents/memory/shared-job-output.md>) — candidate
+- [lab-career/DEVELOPER_MESSAGE.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/DEVELOPER_MESSAGE.md>) — reference
+- [lab-career/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/README.md>) — reference
+- [lab-career/artifacts/career-lab/public/fonts/notosansarabic-OFL.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/artifacts/career-lab/public/fonts/notosansarabic-OFL.txt>) — reference
+- [lab-career/artifacts/career-lab/public/fonts/notosanskhmer-OFL.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/artifacts/career-lab/public/fonts/notosanskhmer-OFL.txt>) — reference
+- [lab-career/artifacts/career-lab/public/fonts/notosansthai-OFL.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/artifacts/career-lab/public/fonts/notosansthai-OFL.txt>) — reference
+- [lab-career/docs/CONSOLIDATION_HANDOFF_20261122.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/CONSOLIDATION_HANDOFF_20261122.md>) — reference
+- [lab-career/docs/activity-assistance-and-simulation.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/activity-assistance-and-simulation.md>) — reference
+- [lab-career/docs/additive-recommendations-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/additive-recommendations-verification.md>) — reference
+- [lab-career/docs/additive-recommendations.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/additive-recommendations.md>) — reference
+- [lab-career/docs/bulk-university-expansion.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/bulk-university-expansion.md>) — reference
+- [lab-career/docs/bulk-university-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/bulk-university-verification.md>) — reference
+- [lab-career/docs/career-flow-api-contract.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/career-flow-api-contract.md>) — candidate
+- [lab-career/docs/career-flow-handoff-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/career-flow-handoff-ko.md>) — reference
+- [lab-career/docs/career-flow-i18n-hub-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/career-flow-i18n-hub-ko.md>) — reference
+- [lab-career/docs/catalogue-search-and-expansion.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/catalogue-search-and-expansion.md>) — reference
+- [lab-career/docs/demo-release-verification-2026-10-29.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/demo-release-verification-2026-10-29.md>) — reference
+- [lab-career/docs/demo-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/demo-verification.md>) — reference
+- [lab-career/docs/existing-server-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/existing-server-handoff.md>) — reference
+- [lab-career/docs/global-curriculum-localization-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/global-curriculum-localization-handoff.md>) — reference
+- [lab-career/docs/i18n-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/i18n-verification.md>) — reference
+- [lab-career/docs/practice-card-audit-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/practice-card-audit-handoff.md>) — reference
+- [lab-career/docs/product-rules.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/product-rules.md>) — candidate
+- [lab-career/docs/public-catalogue-localization-fix.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/public-catalogue-localization-fix.md>) — reference
+- [lab-career/docs/strength-storyboard.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/strength-storyboard.md>) — reference
+- [lab-career/docs/university-data-expansion.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/university-data-expansion.md>) — reference
+- [lab-career/docs/university-expansion-verification.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/docs/university-expansion-verification.md>) — reference
+- [lab-career/replit.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-career/replit.md>) — reference
+- [lab-company/artifacts/api-server/data/competency-v4-rules.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/artifacts/api-server/data/competency-v4-rules.txt>) — candidate
+- [lab-company/docs/AVIATION-DISCOVERY-20261116.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/AVIATION-DISCOVERY-20261116.md>) — reference
+- [lab-company/docs/CAMP-FREE-REVIEW-20261113.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/CAMP-FREE-REVIEW-20261113.ko.md>) — reference
+- [lab-company/docs/CLASSROOM-55-AI-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/CLASSROOM-55-AI-HANDOFF.ko.md>) — reference
+- [lab-company/docs/CLASSROOM-55-FINAL.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/CLASSROOM-55-FINAL.ko.md>) — reference
+- [lab-company/docs/CLASSROOM-55-QA.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/CLASSROOM-55-QA.ko.md>) — reference
+- [lab-company/docs/CLASSROOM_REINFORCEMENT_20261117.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/CLASSROOM_REINFORCEMENT_20261117.md>) — reference
+- [lab-company/docs/COMPETENCY-AI-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-AI-HANDOFF.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-AI-QA.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-AI-QA.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-V4-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-V4-HANDOFF.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-V4-QA.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-V4-QA.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-V5-CORRECTION.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-V5-CORRECTION.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-V5-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-V5-HANDOFF.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-V5-QA.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-V5-QA.ko.md>) — reference
+- [lab-company/docs/COMPETENCY-V7-QA-SUPPLEMENT.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/COMPETENCY-V7-QA-SUPPLEMENT.ko.md>) — reference
+- [lab-company/docs/CONSOLIDATION_HANDOFF_20261122.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/CONSOLIDATION_HANDOFF_20261122.md>) — reference
+- [lab-company/docs/FINAL45-DEVELOPER-START.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/FINAL45-DEVELOPER-START.ko.md>) — reference
+- [lab-company/docs/FINAL45-QA-SCOPE.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/FINAL45-QA-SCOPE.ko.md>) — reference
+- [lab-company/docs/LAB-remaining-screen-QA.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/LAB-remaining-screen-QA.ko.md>) — reference
+- [lab-company/docs/LAB-selected-card-aviation-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/LAB-selected-card-aviation-HANDOFF.ko.md>) — reference
+- [lab-company/docs/NUVIA-DECISION13-COMBINED-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-DECISION13-COMBINED-HANDOFF.ko.md>) — reference
+- [lab-company/docs/NUVIA-LAB-v14-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-LAB-v14-HANDOFF.ko.md>) — reference
+- [lab-company/docs/NUVIA-LAB-v14-QA-SUMMARY.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-LAB-v14-QA-SUMMARY.ko.md>) — reference
+- [lab-company/docs/NUVIA-LAB-v15-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-LAB-v15-HANDOFF.ko.md>) — reference
+- [lab-company/docs/NUVIA-LAB-v15-KO-FIRST.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-LAB-v15-KO-FIRST.ko.md>) — reference
+- [lab-company/docs/NUVIA-LAB-v15-QA-SUMMARY.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-LAB-v15-QA-SUMMARY.ko.md>) — reference
+- [lab-company/docs/NUVIA-LAB-v16-STAR-FOLLOWUP.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-LAB-v16-STAR-FOLLOWUP.ko.md>) — reference
+- [lab-company/docs/NUVIA-TIMED-DECISION-KO-HANDOFF.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/NUVIA-TIMED-DECISION-KO-HANDOFF.ko.md>) — reference
+- [lab-company/docs/SCENARIO-PLANNER-REGISTER.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/SCENARIO-PLANNER-REGISTER.ko.md>) — reference
+- [lab-company/docs/STUDENT-PREVIEW-AND-QA-20261113.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/STUDENT-PREVIEW-AND-QA-20261113.ko.md>) — reference
+- [lab-company/docs/aviation-discovery-rules.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/aviation-discovery-rules.txt>) — candidate
+- [lab-company/docs/career-flow-api-contract.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/career-flow-api-contract.md>) — candidate
+- [lab-company/docs/career-flow-handoff-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/career-flow-handoff-ko.md>) — reference
+- [lab-company/docs/career-flow-i18n-hub-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/career-flow-i18n-hub-ko.md>) — reference
+- [lab-company/docs/classroom-flow-v3-scenario-adapter-review.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/classroom-flow-v3-scenario-adapter-review.md>) — reference
+- [lab-company/docs/competency-v10-reuse-handoff.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/competency-v10-reuse-handoff.md>) — reference
+- [lab-company/docs/competency-v11-followup.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/competency-v11-followup.md>) — reference
+- [lab-company/docs/competency-v12-korean-scope.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/competency-v12-korean-scope.md>) — reference
+- [lab-company/docs/competency-v9-reuse-status.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/competency-v9-reuse-status.md>) — reference
+- [lab-company/docs/dcas-lab-environment-rules-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/dcas-lab-environment-rules-qa.md>) — candidate
+- [lab-company/docs/dcas-lab-latest-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/dcas-lab-latest-qa.md>) — reference
+- [lab-company/docs/dcas-lab-operations.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/dcas-lab-operations.md>) — reference
+- [lab-company/docs/dcas-lab-organization-operations.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/dcas-lab-organization-operations.md>) — reference
+- [lab-company/docs/dcas-lab-private-publication-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/dcas-lab-private-publication-qa.md>) — reference
+- [lab-company/docs/dcas-lab-temperament-qa.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/dcas-lab-temperament-qa.md>) — reference
+- [lab-company/docs/direction-handoff-r3-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/direction-handoff-r3-ko.md>) — reference
+- [lab-company/docs/direction-handoff-v1-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/direction-handoff-v1-ko.md>) — reference
+- [lab-company/docs/lab-developer-handoff-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/lab-developer-handoff-ko.md>) — reference
+- [lab-company/docs/lab-final-qa-20261110-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/lab-final-qa-20261110-ko.md>) — reference
+- [lab-company/docs/lab-teacher-guide-ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/lab-teacher-guide-ko.md>) — reference
+- [lab-company/docs/scenario-card-before-after-examples.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/scenario-card-before-after-examples.md>) — reference
+- [lab-company/docs/scenario-card-integration-v1.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/scenario-card-integration-v1.md>) — reference
+- [lab-company/docs/scenario-card-qa-2026-11-10.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/scenario-card-qa-2026-11-10.md>) — reference
+- [lab-company/docs/scenario-card-rules-v1.0-2026-11-10.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/scenario-card-rules-v1.0-2026-11-10.md>) — candidate
+- [lab-company/docs/scenario-card-rules-v1.1-2026-11-10.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/scenario-card-rules-v1.1-2026-11-10.md>) — candidate
+- [lab-company/docs/selected-decision-1.3-receiver.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/selected-decision-1.3-receiver.ko.md>) — reference
+- [lab-company/docs/timed-decision-ko-content-review.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/timed-decision-ko-content-review.ko.md>) — reference
+- [lab-company/docs/timed-decision-receiver-1.2.ko.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/docs/timed-decision-receiver-1.2.ko.md>) — reference
+- [lab-company/library/competency/운영규칙서.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/library/competency/운영규칙서.txt>) — candidate
+- [lab-company/references/flow/SELECTED_AI_CARD.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/references/flow/SELECTED_AI_CARD.md>) — reference
+- [lab-company/replit.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-company/replit.md>) — reference
+- [lab-lesson/HANDOFF-VALIDATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/HANDOFF-VALIDATION.md>) — reference
+- [lab-lesson/INTEGRATION-TODO.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/INTEGRATION-TODO.md>) — reference
+- [lab-lesson/NUVIA_INTEGRATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/NUVIA_INTEGRATION.md>) — reference
+- [lab-lesson/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/README.md>) — reference
+- [lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.0.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.0.md>) — candidate
+- [lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.1.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.1.md>) — candidate
+- [lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.2.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.2.md>) — candidate
+- [lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.5-star.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.5-star.md>) — candidate
+- [lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.5.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/artifacts/teacher-lesson-lab/public/rules/lesson-lab-rules-1.5.md>) — candidate
+- [lab-lesson/docs/lesson-lab/INTEGRATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/INTEGRATION.md>) — reference
+- [lab-lesson/docs/lesson-lab/QA-1.5-I18N-2026-11-04.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/QA-1.5-I18N-2026-11-04.md>) — reference
+- [lab-lesson/docs/lesson-lab/QA-1.5-REPORT-HISTORY-2026-11-05.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/QA-1.5-REPORT-HISTORY-2026-11-05.md>) — reference
+- [lab-lesson/docs/lesson-lab/QA-1.5-U09-SETTINGS-2026-11-05.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/QA-1.5-U09-SETTINGS-2026-11-05.md>) — reference
+- [lab-lesson/docs/lesson-lab/QA-STAR.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/QA-STAR.md>) — reference
+- [lab-lesson/docs/lesson-lab/STAR-HANDOFF.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/STAR-HANDOFF.md>) — reference
+- [lab-lesson/docs/lesson-lab/STUDIO-API.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/STUDIO-API.md>) — reference
+- [lab-lesson/docs/lesson-lab/VALIDATION-1.5.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/VALIDATION-1.5.md>) — reference
+- [lab-lesson/docs/lesson-lab/VALIDATION.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/docs/lesson-lab/VALIDATION.md>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ar-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ar-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ar-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ar-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/az-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/az-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/az-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/az-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/en-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/en-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/en-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/en-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/es-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/es-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/es-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/es-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/fr-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/fr-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/fr-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/fr-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/it-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/it-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/it-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/it-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ja-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ja-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ja-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ja-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/km-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/km-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/km-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/km-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ko-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ko-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ko-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ko-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/mn-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/mn-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/mn-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/mn-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ru-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ru-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/ru-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/ru-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/th-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/th-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/th-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/th-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/vi-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/vi-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/vi-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/vi-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/zh-CN-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/zh-CN-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/zh-CN-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/zh-CN-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/zh-TW-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/zh-TW-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/handoff-replay/zh-TW-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/handoff-replay/zh-TW-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ar-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ar-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ar-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ar-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/az-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/az-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/az-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/az-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/en-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/en-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/en-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/en-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/es-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/es-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/es-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/es-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/fr-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/fr-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/fr-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/fr-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/it-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/it-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/it-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/it-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ja-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ja-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ja-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ja-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/km-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/km-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/km-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/km-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ko-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ko-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ko-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ko-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/mn-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/mn-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/mn-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/mn-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ru-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ru-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/ru-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/ru-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/th-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/th-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/th-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/th-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/vi-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/vi-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/vi-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/vi-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/zh-CN-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/zh-CN-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/zh-CN-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/zh-CN-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/zh-TW-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/zh-TW-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/latest-564/zh-TW-result-summary.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/latest-564/zh-TW-result-summary.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-mixed-a5-ar-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-mixed-a5-ar-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-mixed-a5-ar.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-mixed-a5-ar.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-mixed-a5-en-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-mixed-a5-en-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-mixed-a5-en.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-mixed-a5-en.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-mixed-a5-ko-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-mixed-a5-ko-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-mixed-a5-ko.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-mixed-a5-ko.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ar-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ar-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ar.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ar.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-az-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-az-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-az.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-az.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-en-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-en-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-en.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-en.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-es-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-es-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-es.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-es.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-fr-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-fr-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-fr.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-fr.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-it-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-it-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-it.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-it.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ja-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ja-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ja.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ja.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-km-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-km-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-km.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-km.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ko-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ko-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ko.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ko.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-mn-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-mn-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-mn.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-mn.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ru-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ru-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-ru.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-ru.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-th-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-th-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-th.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-th.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-vi-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-vi-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-vi.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-vi.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-zh-CN-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-zh-CN-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-zh-CN.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-zh-CN.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-zh-TW-fonts.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-zh-TW-fonts.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/star-worksheets-zh-TW.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/star-worksheets-zh-TW.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/teacher-guide-ar.pdf.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/teacher-guide-ar.pdf.txt>) — reference
+- [lab-lesson/qa/evidence/star-patch/teacher-guide-en.pdf.txt](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/lab-lesson/qa/evidence/star-patch/teacher-guide-en.pdf.txt>) — reference
+- [packages/adapters/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia/packages/adapters/README.md>) — reference
+
+## nuvia-stage
+
+원본: `C:/Users/golde/GitHub/feelgood-app/.report-stage/nuvia-top5`
+기준선: 미확인 / 미확인 / dirty=null
+
+
+## kids
+
+원본: `C:/Users/golde/OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review`
+기준선: main / a80b11b092a3bb012c3778fb39b92ca8c337eb7c / dirty=true
+
+- [.lovable/north-star/north-star.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/.lovable/north-star/north-star.md>) — reference
+- [.lovable/plan.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/.lovable/plan.md>) — reference
+- [AGENTS.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/AGENTS.md>) — candidate
+- [README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/README.md>) — reference
+- [docs/difficulty-matrix.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/docs/difficulty-matrix.md>) — candidate
+- [docs/kpass-api.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/docs/kpass-api.md>) — reference
+- [docs/pass-training-rules-v2.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/docs/pass-training-rules-v2.md>) — candidate
+- [docs/review-2026-11-11.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/docs/review-2026-11-11.md>) — reference
+- [docs/session-algorithm.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/docs/session-algorithm.md>) — candidate
+- [docs/unity-training-integration.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/docs/unity-training-integration.md>) — reference
+- [roadmap.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/roadmap.md>) — reference
+- [src/routes/README.md](<../../../../OneDrive/문서/ChatGPT/D-CAS 기업 직무 탐색LAB/nuvia-kids-review/src/routes/README.md>) — reference
+
+## planner-preview
+
+원본: `C:/Users/golde/GitHub/feelgood-app/.report-stage/planner-source-20261121`
+기준선: 미확인 / 미확인 / dirty=null
+
+
+## 같은 경로의 서로 다른 사본
+
+같은 상대 경로가 여러 checkout에 있고 내용 해시가 다르다. 어느 사본이 현행인지는 본문 근거로 판정한다.
+
+- `AGENTS.md` — feelgood:87c2911662e7, nuvia:45c31608906d, kids:74d23169cede
+- `docs/ROUTE_DESTINATION_CONTRACT.md` — feelgood:2ccd1da14ccd, nuvia:50fb63cc9afd
+- `docs/UPSTREAM_RELEASE_SYNC_RULES.md` — feelgood:2133860d4bca, nuvia:8391d8812bb3
+- `README.md` — nuvia:114c7ee58d76, kids:12f5b44f11e0
+

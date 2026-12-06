@@ -1,0 +1,37 @@
+Owner: Codex. Scope: rule tooling only; no product UI or production QA.
+Command: node --test scripts/test-rule-execution.mjs
+✔ valid evidence passes (8.4597ms)
+✔ missing evidence blocks pass (6.5413ms)
+✔ stale evidence blocks pass (6.0697ms)
+✔ changed rule invalidates prior result (5.7149ms)
+✔ unverified blocks completion but draft remains usable (7.2587ms)
+✔ uncovered rules and duplicate checks fail (4.3249ms)
+✔ required and forbidden text enforced (7.9663ms)
+✔ count cannot count same file twice (5.482ms)
+✔ exact locale set rejects missing or duplicate locales (15.9306ms)
+✔ PNG dimensions and unsupported formats (11.3529ms)
+✔ JPEG dimensions (0.8252ms)
+✔ manual review requires reviewer time and pinned final asset (7.3652ms)
+✔ path traversal rejected (4.4069ms)
+✔ retired rule cannot be reintroduced (7.0487ms)
+✔ all-excluded applied rules cannot complete without evidence (5.1252ms)
+✔ uncovered rule fails independently from unknown rule ID (6.667ms)
+✔ mandatory rule omission blocks draft and completion (5.0212ms)
+✔ version must be present in pinned rule source (6.835ms)
+✔ expected count must come from linked rule anchor (10.0627ms)
+✔ registry active version, anchor, dependencies and retired references (6.9007ms)
+✔ absolute paths and backslashes fail (7.1853ms)
+﹣ symlink cannot escape root (7.5871ms) # symlink creation unavailable
+✔ CLI returns nonzero on missing evidence and pending completion (655.1922ms)
+✔ archived completed ledger uses historical Git blobs (1162.7861ms)
+✔ staged snapshot rejects stale sources and retired file reintroduction (2883.7979ms)
+✔ fixture Git operations preserve an inherited caller index (459.6349ms)
+✔ absolute caller Git directory, index, config and HEAD are preserved (1260.4896ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 6710.0131

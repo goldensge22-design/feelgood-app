@@ -1,0 +1,38 @@
+Owner: Codex. Scope: rules and checker tooling only.
+Command: node --test scripts/test-rule-execution.mjs
+✔ valid evidence passes (9.4137ms)
+✔ missing evidence blocks pass (3.9436ms)
+✔ stale evidence blocks pass (4.1446ms)
+✔ changed rule invalidates prior result (5.8314ms)
+✔ unverified blocks completion but draft remains usable (4.8508ms)
+✔ uncovered rules and duplicate checks fail (3.6935ms)
+✔ required and forbidden text enforced (5.0825ms)
+✔ count cannot count same file twice (5.9807ms)
+✔ exact locale set rejects missing or duplicate locales (12.358ms)
+✔ PNG dimensions and unsupported formats (9.0692ms)
+✔ JPEG dimensions (0.6087ms)
+✔ manual review requires reviewer time and pinned final asset (5.6464ms)
+✔ path traversal rejected (5.2042ms)
+✔ retired rule cannot be reintroduced (5.662ms)
+✔ all-excluded applied rules cannot complete without evidence (3.4664ms)
+✔ uncovered rule fails independently from unknown rule ID (5.6165ms)
+✔ mandatory rule omission blocks draft and completion (3.4701ms)
+✔ version must be present in pinned rule source (4.6537ms)
+✔ expected count must come from linked rule anchor (6.4546ms)
+✔ registry active version, anchor, dependencies and retired references (6.6293ms)
+✔ absolute paths and backslashes fail (4.2907ms)
+﹣ symlink cannot escape root (7.3713ms) # symlink creation unavailable
+✔ CLI returns nonzero on missing evidence and pending completion (657.5352ms)
+✔ archived completed ledger uses historical Git blobs (1234.85ms)
+✔ staged snapshot rejects stale sources and retired file reintroduction (2991.8024ms)
+✔ fixture Git operations preserve an inherited caller index (421.8013ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 5539.183
+
+Fixture Git environment is isolated from the parent index. Original user index remains unchanged.

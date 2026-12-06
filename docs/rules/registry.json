@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "scope": "현재 feelgood 저장소 규칙 후보와 이번 통합/검사 파일. 외부 checkout은 수정·삭제하지 않음.",
+  "excludedDirtySources": [
+    {
+      "path": "docs/DEVELOPMENT_BASELINE.md",
+      "reason": "다른 작업의 미커밋 변경을 이번 보존 커밋에 포함하지 않음; 기존 파일 로컬 보존"
+    },
+    {
+      "path": "docs/ROUTE_DESTINATION_CONTRACT.md",
+      "reason": "다른 작업의 미커밋 변경을 이번 보존 커밋에 포함하지 않음; 기존 파일 로컬 보존"
+    },
+    {
+      "path": "docs/i18n/README.md",
+      "reason": "다른 작업의 미커밋 변경을 이번 보존 커밋에 포함하지 않음; 기존 파일 로컬 보존"
+    },
+    {
+      "path": "school-dashboard-demo/RESULT_DATA_CONTRACT.md",
+      "reason": "다른 작업의 미커밋 변경을 이번 보존 커밋에 포함하지 않음; 기존 파일 로컬 보존"
+    }
+  ],
+  "entries": [
+    {
+      "path": "AGENTS.md",
+      "status": "active",
+      "version": "개정일 2026-12-06",
+      "anchor": "# FeelGood / NUVIA MASTER DEVELOPMENT RULES",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "446d59817b66572ebc3e94e89c201b8a6819a0fef2c41163e1b628e39aa33c0e",
+      "dependencies": [
+        "docs/rules/EXECUTION_RULES.md",
+        "docs/rules/REPORTING_RULES.md",
+        "docs/rules/RULE_MAINTENANCE.md",
+        "docs/rules/STORAGE_RULES.md",
+        "docs/rules/DOMAIN_RULES.md",
+        "docs/rules/REPLACEMENT_RULES.md",
+        "docs/ai-collaboration/WORKFLOW.md",
+        "docs/ai-collaboration/RULE_RESOLUTION.md",
+        "docs/rules/README.md"
+      ],
+      "retiredReferences": [
+        "docs/ai-collaboration/BRIDGE_REVIEW.md",
+        "docs/history/NUVIA_HISTORY_PRESCHOOL_STAMP_PASS_RULES_v0_1.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "CLAUDE.md",
+      "status": "active",
+      "version": "2026-12-06",
+      "anchor": "@AGENTS.md",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "a355a85913a2d28d898bf83690fc0c101643572d452363f1982094635b3d0c5e",
+      "dependencies": [],
+      "retiredReferences": [
+        "docs/ai-collaboration/BRIDGE_REVIEW.md",
+        "docs/history/NUVIA_HISTORY_PRESCHOOL_STAMP_PASS_RULES_v0_1.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/BACKEND_DEPLOYMENT_RULES.md",
+      "status": "active",
+      "version": "2026-12-06",
+      "anchor": "# FeelGood 백엔드 배포 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "1b7ec27b7038374e79a3e6037bf988131d6c4acb8425ce4e6f048b09a7dc1433",
+      "dependencies": [
+        "docs/history/BACKEND_DEPLOYMENT_EVIDENCE_20261119.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/C_DRIVE_STORAGE_RULES.md",
+      "status": "active",
+      "version": "규칙 버전 1.2",
+      "anchor": "# C 드라이브 최소 보관과 작업별 정리 의무",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "3352cbed1fdea32b1c9e9d726a0f22b80d281c7b206603d316bbcde9c01d7e04",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/DCAS_RESULT_GUIDE_VIDEO_RULES.md",
+      "status": "active",
+      "version": "버전 1.18",
+      "anchor": "# D-CAS 결과 안내 영상 조립·검수 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "4f8444b0c032b27b32df75d68b0b0bb2cae722c5bf58130f7300c1aa4df22ec7",
+      "dependencies": [
+        "AGENTS.md",
+        "docs/VIDEO_PRODUCTION_RULES.md",
+        "docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/HANSEO_VIDEO_RULES.md",
+      "status": "active",
+      "version": "버전 1.1",
+      "anchor": "# 한서대학교 홍보영상 — 대학용 템플릿 적용 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "2b55228cb00cf77b557e994956792483fd2c8fa8f23bfddeab9fb589e23a3239",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/NUVIA_CAREER_CONNECTED_FLOW_RULES.md",
+      "status": "active",
+      "version": "개정안 1.5",
+      "anchor": "# NUVIA 결과지 기업 직무 탐색 활동 강점 스토리보드 연결 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "7814efb76b58fd5c82af2ff7fa9419b00c130839786585ce6019d100c510a0ba",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/UPSTREAM_RELEASE_SYNC_RULES.md",
+      "status": "active",
+      "version": "개정일: 2026-11-20",
+      "anchor": "# 최신 수정본과 운영 배포본 일치 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "2133860d4bca9a634664c66910d9251c7cf775b66fac3a63526caaf25baaf4f1",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md",
+      "status": "active",
+      "version": "버전 1.0",
+      "anchor": "# 립싱크 부분 보정 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "a0c819b92919b3ca7aa46af2ed34da76513412712994676997a1031b4ea4b696",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/VIDEO_PRODUCTION_RULES.md",
+      "status": "active",
+      "version": "버전 1.26",
+      "anchor": "# FeelGood / NUVIA 영상 제작 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "51787059653e1f8c74664ed802e68149745b91e8415b3ed60201a66bbefa24f4",
+      "dependencies": [
+        "docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md",
+        "docs/marketing/B2C_AUTOMATION_LAUNCH_RULES.md",
+        "docs/HANSEO_VIDEO_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/ai-collaboration/INITIAL_REVIEW.md",
+      "status": "reference",
+      "version": "v1.3",
+      "anchor": "# 최초 공동 검토 요청",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "b7f32b3d30d97313181bf00b9946ff4094c53dbf5cf002154a0e408e87817f07"
+    },
+    {
+      "path": "docs/ai-collaboration/RULE_EXECUTION_UPDATE_20261206.md",
+      "status": "reference",
+      "version": "v1.1",
+      "anchor": "# 실행 검사·보존 원칙 반영 기록",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "f027651e1983cce531ee1a5f6fbe4f59eb5f585a316913b3a425b3e9dec47407"
+    },
+    {
+      "path": "docs/ai-collaboration/RULE_RESOLUTION.md",
+      "status": "active",
+      "version": "v1.1",
+      "anchor": "# 현행 규칙 선택과 대체 기록",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "6b88426ae079088b423bfdee8549678834473cfbf2b00d1895216e455ce3b446",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/ai-collaboration/WORKFLOW.md",
+      "status": "active",
+      "version": "규칙 버전 1.3",
+      "anchor": "# Codex–Claude 공동 개발·QA 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "3e65f99260fb92fc882ea5592518df8b2b29cee8794d96f3ec02133e1407f301",
+      "dependencies": [
+        "docs/rules/EXECUTION_RULES.md",
+        "docs/rules/REPLACEMENT_RULES.md"
+      ],
+      "retiredReferences": [
+        "docs/ai-collaboration/BRIDGE_REVIEW.md",
+        "docs/history/NUVIA_HISTORY_PRESCHOOL_STAMP_PASS_RULES_v0_1.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_48W_96CONDITIONS_RULES_v3_1_AGES5_19.md",
+      "status": "uncertain",
+      "version": "v3.1",
+      "anchor": "# NUVIA HISTORY 만 5~19세·48주·96조건 통합 공통 규칙 v3.1",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "95cc89163cc4291596813fdf94aa6f1e0c76480c4161da57a6a95535f7ff2c4b"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_96_CONDITION_RULEBOOK_REVIEW.md",
+      "status": "uncertain",
+      "version": "v0.1",
+      "anchor": "# NUVIA HISTORY 96조건 규칙·검수 목록 — Claude 검토용",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "fc39b9987e79378e62253b34657176edf31eb1b54512587f5e0705a91c503a2c"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_EARLY_TO_HIGH_STAGE_RULES_v0_2.md",
+      "status": "uncertain",
+      "version": "v0.2",
+      "anchor": "# NUVIA HISTORY 유아~고등 교육단계 확장 규칙 v0.2",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "ee05f544578a87fda04ffdbc9f1454c7ec2b4e58c378cd3364038feefa10dbc2"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_GAME_DEPTH_RULES_v0_1_REVIEW.md",
+      "status": "uncertain",
+      "version": "v0.1",
+      "anchor": "# NUVIA HISTORY 게임 깊이·난이도 규칙 v0.1 — 검토 후보",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "ff25fcd193388bd45e548a482e93fc09817cea7b89e2f747f8b261a2cf6c6a13"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_MISSION_RULES_v1_3_CLAUDE_REVIEW.md",
+      "status": "uncertain",
+      "version": "v1.3",
+      "anchor": "# NUVIA HISTORY 역사 톱니바퀴 미션 규칙 v1.3 — Claude 교차 검토본",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "719e6beca05c8cfb9eb75e57958e9d870839fde987d633f9fd8b40a5649810ee"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_ONE_PAGE_ACTIVITY_CONTRACT_PRESCHOOL_PLAN_v1_0.md",
+      "status": "uncertain",
+      "version": "v3.2",
+      "anchor": "# NUVIA HISTORY 한 장 활동 계약 · 유아 도장 이야기 · 계획/하",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "0ef3cc9e6c9992ccc17938d03fa5897a7510d016d3898398cbe32f5772db561a"
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_PRESCHOOL_CREATIVE_STAMP_DEMO_CONTRACT.md",
+      "status": "uncertain",
+      "version": "v3.2",
+      "anchor": "# 유아 역사·도장 이야기 데모 구현 계약",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "01fee5d0b591ea9b41b0ed58595d3d6d6b2942ad01e2f0e6cb1766088b5f48a0"
+    },
+    {
+      "path": "docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04/NUVIA_HISTORY_1MONTH_INTEGRATED_RULEBOOK.md",
+      "status": "uncertain",
+      "version": "v3.2",
+      "anchor": "# NUVIA HISTORY 1개월 통합 기획·개발 규칙서",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "aef0947df3e9ac14b231f6453a8506c7355c216ae4885103c7c8c98c2e18aa4a"
+    },
+    {
+      "path": "docs/history/deliverables/NUVIA_HISTORY_UIUX_PLAN_2026-10-05/REPLIT_DEMO_CONTRACT.md",
+      "status": "uncertain",
+      "version": "v2.1",
+      "anchor": "# NUVIA HISTORY 승인 UIUX 기반 대표 데모 제작 계약",
+      "reason": "계획/리뷰/구버전의 전체 승계 관계 미확인; 필요 가능성이 있어 원문 보존·판정 대기",
+      "sha256": "889b58469accdd57776b9ea0b57df10f80465d763e1ed6f3a8db0675f977f3a5"
+    },
+    {
+      "path": "docs/marketing/B2C_AUTOMATION_LAUNCH_RULES.md",
+      "status": "active",
+      "version": "2026-12-01 사용자 최신 정정",
+      "anchor": "# HomeAI 연계 B2C 온라인 자동화 마케팅 출시 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "035a22bc37c9f398d90ae8f306c7912de23cbe357084fb4e1438a4a92efbe80b",
+      "dependencies": [
+        "docs/marketing/SOCIAL_CONTENT_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/INSTAGRAM_MEASUREMENT_RULES.md",
+      "status": "active",
+      "version": "v1.3",
+      "anchor": "# Instagram 성과 측정·이메일 보고",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "1041f9aae532f72ec37195da3cc7fc40a79f8b8ebf4fa983ebd0b3cc47624490",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/INSTITUTION_PERSONALIZATION_RULES.md",
+      "status": "active",
+      "version": "v1.6",
+      "anchor": "# 기관 특성분석·개별 연락 필수 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "d559fc659712d84372e61403fe89947e6544672c83401c808f829c312c3c55d4",
+      "dependencies": [
+        "docs/marketing/OUTREACH_OPERATION_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/OUTREACH_MEASUREMENT_RULES.md",
+      "status": "active",
+      "version": "규칙 버전 1.2",
+      "anchor": "# FeelGood/NUVIA 바이어 메일 성과측정·제목 실험 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "5b928210ae368158669d94498239c9ece107ac376d83b93454fd72e978285414",
+      "dependencies": [
+        "docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+      "status": "active",
+      "version": "운영 1.7",
+      "anchor": "# 바이어 발굴·발송 자동화 운영 계약",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "b0576dade0b048ba5f30958af518148a5ceffbc23758158a4b49705d4fa53a21",
+      "dependencies": [
+        "docs/marketing/REPORT_DELIVERY_RULES.md",
+        "docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/REPORT_DELIVERY_RULES.md",
+      "status": "active",
+      "version": "2026-11-30 추가",
+      "anchor": "# 바이어 성과보고 이메일 전달 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "d7b910a5b8792f61beddb88e771054ddb916d990182f903fa48d28456eb29276",
+      "dependencies": [
+        "docs/marketing/INSTAGRAM_MEASUREMENT_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md",
+      "status": "active",
+      "version": "개정1.3",
+      "anchor": "# 응답 근거로 발굴 방향을 조정하는 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "b2acfdae54442541b86dbf69e35cd672d510a02876e561e0ba79a11d1420eb24",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/marketing/SOCIAL_CONTENT_RULES.md",
+      "status": "active",
+      "version": "v3.1",
+      "anchor": "# SNS·블로그 콘텐츠 운영 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "052b34a540d66a5b7a22d486925db6f879003b5454ee0809339ef7a124c9a34b",
+      "dependencies": [
+        "docs/marketing/INSTAGRAM_MEASUREMENT_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "enterprise-dashboard/DATA_CONTRACT.md",
+      "status": "active",
+      "version": "unversioned",
+      "anchor": "# 기업 인재전략 대시보드 데이터 계약",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "28546e3b3e6ed8a3c5cab5cd36eedcd5dabd0cbb3e8c6e153f4e5d9b34ba6136",
+      "dependencies": [
+        "enterprise-dashboard/TALENT_SCORING_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "enterprise-dashboard/ORGANIZATION_SCORING_RULES.md",
+      "status": "active",
+      "version": "v1.0",
+      "anchor": "# 조직·팀 분석 산출 규칙 v1.0",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "7264a730127180f841d09684cd1c8ab8c9aff8a6d99979c15f5ce15db30af269",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "enterprise-dashboard/TALENT_SCORING_RULES.md",
+      "status": "active",
+      "version": "v1.1",
+      "anchor": "# 기업 인재전략 산출 기본 규칙 v1.1",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "9999459f36e73057b8b08ad61ce4867da2fa42c14696c9754a0bff6e9faf4f4c",
+      "dependencies": [
+        "enterprise-dashboard/ORGANIZATION_SCORING_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "teacher-guide/docs/교사용_쉬운말_실행중심_콘텐츠_규칙.md",
+      "status": "active",
+      "version": "unversioned",
+      "anchor": "# 교사용 쉬운 말·실행 중심 콘텐츠 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "3118223be4b5ea10558af1749f8512adb0fdd92d10fb12414daad0918f4f8d33",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/rules/CLAUDE_QA_REQUEST.md",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "# 규칙 정리와 실행 검사 도구 독립 검토",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "706d18b877b537560785a835f813e04fb7f1554ad080145d1f3947dd949e1388"
+    },
+    {
+      "path": "docs/rules/DOMAIN_RULES.md",
+      "status": "active",
+      "version": "2026-12-06 통합",
+      "anchor": "# 분야별 규칙과 마케팅 공동기획",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "0d4838fe6d4ded9dd37bcd9e855e2dac6f9b5273b3441c092f00e51ceb48aa17",
+      "dependencies": [
+        "docs/marketing/SOCIAL_CONTENT_RULES.md",
+        "docs/VIDEO_PRODUCTION_RULES.md",
+        "docs/VIDEO_LIPSYNC_PARTIAL_REPAIR.md",
+        "docs/DCAS_RESULT_GUIDE_VIDEO_RULES.md",
+        "docs/marketing/OUTREACH_MEASUREMENT_RULES.md",
+        "docs/marketing/RESPONSE_LED_DISCOVERY_RULES.md",
+        "docs/marketing/REPORT_DELIVERY_RULES.md",
+        "docs/marketing/INSTITUTION_PERSONALIZATION_RULES.md",
+        "docs/marketing/OUTREACH_OPERATION_RULES.md",
+        "docs/marketing/B2C_AUTOMATION_LAUNCH_RULES.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/rules/EXECUTION_RULES.md",
+      "status": "active",
+      "version": "RULE-EXECUTION-1 v1.1",
+      "anchor": "# 작업별 규칙 실행과 검증",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b",
+      "dependencies": [],
+      "mandatoryForAllTasks": true
+    },
+    {
+      "path": "docs/rules/README.md",
+      "status": "active",
+      "version": "버전 1.0",
+      "anchor": "# 규칙 검사 운영",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "b3b007f0430ca5e74c59cbe4cfd3ed1148ae025130608d4dd687a1e179330982",
+      "dependencies": [
+        "docs/ai-collaboration/RULE_RESOLUTION.md"
+      ],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/rules/REPLACEMENT_RULES.md",
+      "status": "active",
+      "version": "2026-12-06 통합",
+      "anchor": "# 기능 교체 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "a825f651934a0a435334e2ef525fa4c0b638152924a6aa61b15770c2432500eb",
+      "dependencies": [],
+      "mandatoryForAllTasks": false
+    },
+    {
+      "path": "docs/rules/REPORTING_RULES.md",
+      "status": "active",
+      "version": "2026-12-06 통합",
+      "anchor": "# 실행·증거·진행 보고",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "49376051b379c14a66daa3ab25bbb40ae18071005285e4897960c22f48b01dbc",
+      "dependencies": [],
+      "mandatoryForAllTasks": true
+    },
+    {
+      "path": "docs/rules/RULE_MAINTENANCE.md",
+      "status": "active",
+      "version": "2026-12-06 통합",
+      "anchor": "# 규칙 갱신과 대체",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "9d1ba209260ab431617b1cf51602330ab1ad8a60733f648e21edc2d0619ffaa1",
+      "dependencies": [],
+      "mandatoryForAllTasks": true
+    },
+    {
+      "path": "docs/rules/STORAGE_RULES.md",
+      "status": "active",
+      "version": "2026-12-06 통합",
+      "anchor": "# 보존·원격 검증·정리 규칙",
+      "reason": "MASTER의 지정·승계 원본. 날짜만으로 타 프로그램 규칙을 폐기하지 않음",
+      "sha256": "d7ec2547b4cceb96944bd248b42f31eed16e6c1db6a0ce9989c9df2bf6dad022",
+      "dependencies": [
+        "docs/C_DRIVE_STORAGE_RULES.md"
+      ],
+      "mandatoryForAllTasks": true
+    },
+    {
+      "path": "docs/history/BACKEND_DEPLOYMENT_EVIDENCE_20261119.md",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "# 과거 백엔드 접근·배포 검증 기록",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "b9b514ecd9bf0cab74492c102c1f61c55246b3e60f549a48e21b3e166b41be73"
+    },
+    {
+      "path": "scripts/check-rule-execution.mjs",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "// No packages or network access. Checks evidence, never grants publication/deployment approval.",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "9dc94a28cfd25193724dfdb46ab2cfb8bde63421881e5730fbd55d8a2fa98921"
+    },
+    {
+      "path": "scripts/test-rule-execution.mjs",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "import { test } from 'node:test';",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "0c9b31380b75aa0470f2a7986eada4d6920efdf2bfac452483521427b6e8ec4c"
+    },
+    {
+      "path": "scripts/run-rule-checks.mjs",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "import { readFileSync, readdirSync } from 'node:fs';",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "243c261e09d10d3b2c0facf011c308c995271a48137801213e6aa1f657639a7e"
+    },
+    {
+      "path": "scripts/check-staged-rules.mjs",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "import { execFileSync } from 'node:child_process';",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "7b4aca75770dc0d53251c6de9ba46ac37fe0582cfea3e4295dd5f03217acf2f1"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "#!/bin/sh",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "4653185198c78cb3c183f9267b4830ae4f3b17290e5c325474094b1bf12e7537"
+    },
+    {
+      "path": ".github/workflows/rule-checks.yml",
+      "status": "reference",
+      "version": "원본 기준 2026-12-06",
+      "anchor": "name: Rule checks",
+      "reason": "요청·실행 기록 또는 검사 코드; 현행 제품 정책으로 채택하지 않음",
+      "sha256": "534e7a9dd27efc58e8b17e7a20c6b799813ef8c6e9d8fd97599b5957ffeef231"
+    },
+    {
+      "path": "docs/ai-collaboration/BRIDGE_REVIEW.md",
+      "status": "retired",
+      "reason": "2026-11-22 삭제 근거를 RULE_RESOLUTION.md에서 확인; 재도입 차단",
+      "replacements": [
+        "docs/ai-collaboration/WORKFLOW.md"
+      ]
+    },
+    {
+      "path": "docs/history/NUVIA_HISTORY_PRESCHOOL_STAMP_PASS_RULES_v0_1.md",
+      "status": "retired",
+      "reason": "2026-11-22 삭제 근거를 RULE_RESOLUTION.md에서 확인; 재도입 차단",
+      "replacements": [
+        "docs/history/NUVIA_HISTORY_EARLY_TO_HIGH_STAGE_RULES_v0_2.md",
+        "docs/history/NUVIA_HISTORY_48W_96CONDITIONS_RULES_v3_1_AGES5_19.md"
+      ]
+    },
+    {
+      "path": "docs/rules/MAINTENANCE_PLAN_20261206.md",
+      "status": "active",
+      "reason": "이번 작업의 검사 기대값 명세",
+      "version": "2026-12-06",
+      "anchor": "# 규칙 정리 작업의 검사 명세",
+      "mandatoryForAllTasks": false,
+      "sha256": "9de0be4870ae2c889eff0dc251b92b79034ecef5e705ff97e9b38a62326280c8"
+    },
+    {
+      "path": "docs/rules/archive/MASTER_BEFORE_20261206.txt",
+      "status": "reference",
+      "reason": "통합 이전 원문 검증 기준본. 현재 지시로 적용하지 않음",
+      "sha256": "5d3f2246dd5aef9222913262c043b8fed6f29faa7c56eae0aa913893006bfdf4"
+    },
+    {
+      "path": "scripts/check-rule-consolidation.mjs",
+      "status": "reference",
+      "reason": "원문 승계 검증 코드",
+      "sha256": "800b6e4778ec74dbb93f427012803dd770619220f8c69b0cc3454fb8db5ade8b"
+    }
+  ],
+  "externalActiveSources": [
+    {
+      "path": "docs/ROUTE_DESTINATION_CONTRACT.md",
+      "status": "active-outside-pinned-scope",
+      "reason": "MASTER 필수 원본. 기존 다른 작업 변경 또는 기존 등록부는 보존하고 이번 커밋 해시 고정에서 제외; 해당 기능 작업에서 원본 대조"
+    },
+    {
+      "path": "docs/DEVELOPMENT_BASELINE.md",
+      "status": "active-outside-pinned-scope",
+      "reason": "MASTER 필수 원본. 기존 다른 작업 변경 또는 기존 등록부는 보존하고 이번 커밋 해시 고정에서 제외; 해당 기능 작업에서 원본 대조"
+    },
+    {
+      "path": "docs/i18n/README.md",
+      "status": "active-outside-pinned-scope",
+      "reason": "MASTER 필수 원본. 기존 다른 작업 변경 또는 기존 등록부는 보존하고 이번 커밋 해시 고정에서 제외; 해당 기능 작업에서 원본 대조"
+    },
+    {
+      "path": "i18n/programs.json",
+      "status": "active-outside-pinned-scope",
+      "reason": "MASTER 필수 원본. 기존 다른 작업 변경 또는 기존 등록부는 보존하고 이번 커밋 해시 고정에서 제외; 해당 기능 작업에서 원본 대조"
+    }
+  ]
+}
