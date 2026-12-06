@@ -1622,6 +1622,41 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <figure><a target="_blank" rel="noopener noreferrer"><img alt="NUVIA PLANNER" loading="lazy" decoding="async"></a><figcaption>NUVIA PLANNER</figcaption></figure>
     </div>
   </section>
+  <div id="educationProposalVideos"></div>
+  <template id="educationProposalVideosKo">
+    <section class="proposal-walkthrough" lang="ko" aria-labelledby="educationProposalVideosTitle">
+      <h2 id="educationProposalVideosTitle">대학교·교육기관 활용 영상</h2>
+      <div class="dcas-guide-videos">
+        <article>
+          <h3 id="universityProposalFilmTitle">대학교용 · D-CAS 진로·취업 지원</h3>
+          <p>D-CAS 검사에서 발견한 강점을 직무 탐색, 실습과 활동 기록으로 연결해 학생의 진로·취업 준비를 돕는 과정을 소개합니다.</p>
+          <video controls playsinline preload="none" aria-labelledby="universityProposalFilmTitle" data-university-proposal-film></video>
+        </article>
+        <article>
+          <h3>교육기관용 · 소속관리자 이용 안내</h3>
+          <p>소속관리자 페이지에서 관리하는 소속과 학생 정보를 확인하는 기본 사용법을 소개합니다.</p>
+          <a class="btn-ol" href="https://www.youtube.com/watch?v=SuzKbQHOMJc" target="_blank" rel="noopener noreferrer">한국어 관리자 안내 보기</a>
+        </article>
+      </div>
+    </section>
+  </template>
+  <template id="educationProposalVideosEn">
+    <section class="proposal-walkthrough" lang="en" dir="ltr" aria-labelledby="educationProposalVideosTitle">
+      <h2 id="educationProposalVideosTitle">Videos for Universities and Education Organizations</h2>
+      <div class="dcas-guide-videos">
+        <article>
+          <h3 id="universityProposalFilmTitle">For Universities · Career and Employment Support</h3>
+          <p>See how university students use their D-CAS strengths to explore roles, practice job-related tasks, and build evidence for career planning and applications.</p>
+          <video controls playsinline preload="none" aria-labelledby="universityProposalFilmTitle" data-university-proposal-film></video>
+        </article>
+        <article>
+          <h3 id="educationAdminFilmTitle">For Education Organizations · Affiliation Manager Guide</h3>
+          <p>See how staff use department or classroom dashboards to plan student support, discuss career pathways within a major, and help students explore double majors.</p>
+          <video controls playsinline preload="none" aria-labelledby="educationAdminFilmTitle" data-education-admin-film></video>
+        </article>
+      </div>
+    </section>
+  </template>
   <div id="dcasResultGuides"></div>
   <template id="dcasResultGuideKoTemplate">
     <section class="proposal-walkthrough" lang="ko" aria-labelledby="dcasResultGuideTitle">
@@ -3106,6 +3141,26 @@ function updateProposalWalkthrough(lang) {
   document.getElementById('walkthroughReport').href = report.href;
 }
 
+const educationProposalVideos = document.getElementById('educationProposalVideos');
+const educationAdminEnglishVideo = 'proposal/videos/feelgood-education-organization-admin-en.mp4';
+const educationAdminEnglishPoster = 'proposal/images/feelgood-education-organization-admin-en.jpg';
+const schoolVideoSelector = '#proposalWalkthroughVideo, #educationProposalVideos video, #dcasResultGuides video';
+
+function updateEducationProposalVideos(lang) {
+  const language = lang === 'ko' ? 'ko' : 'en';
+  if (educationProposalVideos.firstElementChild?.lang === language) return;
+  educationProposalVideos.querySelectorAll('video').forEach(video => video.pause());
+  const template = document.getElementById(language === 'ko' ? 'educationProposalVideosKo' : 'educationProposalVideosEn');
+  const content = template.content.cloneNode(true);
+  content.querySelector('[data-university-proposal-film]').src = I18N_CONFIG.promoVideos[`university-${language}`];
+  const adminVideo = content.querySelector('[data-education-admin-film]');
+  if (adminVideo) {
+    adminVideo.src = educationAdminEnglishVideo;
+    adminVideo.poster = educationAdminEnglishPoster;
+  }
+  educationProposalVideos.replaceChildren(content);
+}
+
 const dcasResultGuides = document.getElementById('dcasResultGuides');
 const dcasResultGuideTemplates = {
   ko: document.getElementById('dcasResultGuideKoTemplate'),
@@ -3130,8 +3185,8 @@ function updateDcasResultGuides(lang) {
 }
 
 document.getElementById('sec-school').addEventListener('play', function (event) {
-  if (!event.target.matches('#proposalWalkthroughVideo, #dcasResultGuides video')) return;
-  this.querySelectorAll('#proposalWalkthroughVideo, #dcasResultGuides video').forEach(video => {
+  if (!event.target.matches(schoolVideoSelector)) return;
+  this.querySelectorAll(schoolVideoSelector).forEach(video => {
     if (video !== event.target) video.pause();
   });
 }, true);
@@ -3233,6 +3288,7 @@ function setLang(lang) {
   if (sel) sel.value = lang;
   applyKoOnly(lang);
   updateProposalWalkthrough(lang);
+  updateEducationProposalVideos(lang);
   updateDcasResultGuides(lang);
   updateHeroPromoVideo(lang);
   updateVideos(lang);
@@ -3408,7 +3464,7 @@ function show(id, options) {
   if (SECTIONS.indexOf(id) < 0) id = 'home';
   if (id !== 'home') document.getElementById('heroPromoVideo').pause();
   if (id !== 'school') {
-    document.querySelectorAll('#proposalWalkthroughVideo, #dcasResultGuides video').forEach(video => video.pause());
+    document.querySelectorAll(schoolVideoSelector).forEach(video => video.pause());
   }
   SECTIONS.forEach(s => {
     const sec = document.getElementById('sec-' + s);
@@ -3580,11 +3636,15 @@ function updateVideos(lang) {
   var vids = ['vid1','vid3'];
   vids.forEach(function(v) {
     var key = 'test_' + v + '_id';
-    var id = LANG[lang][key];
+    var id = v === 'vid3' ? LANG.ko[key] : LANG[lang][key];
     if (!id && v === 'vid0') id = INTRO_VIDEO_FALLBACK;
     if (!id) return;
     var url = 'https://www.youtube.com/watch?v=' + id;
     var thumb = 'https://img.youtube.com/vi/' + id + '/hqdefault.jpg';
+    if (v === 'vid3' && lang !== 'ko') {
+      url = educationAdminEnglishVideo;
+      thumb = educationAdminEnglishPoster;
+    }
     var link = document.getElementById(v + '-link');
     var thumbEl = document.getElementById(v + '-thumb');
     // 재생 중이었다면 새 언어의 썸네일로 되돌린다
@@ -3598,6 +3658,17 @@ function updateVideos(lang) {
     if (link) link.href = url;
     if (thumbEl) thumbEl.src = thumb;
     if (ytBtn) ytBtn.href = url;
+    if (v === 'vid3') {
+      const watchLabel = wrap?.querySelector('.vwatch-txt');
+      const buttonLabel = ytBtn?.querySelector('span');
+      if (lang !== 'ko') {
+        if (watchLabel) watchLabel.textContent = 'Watch the English guide';
+        if (buttonLabel) buttonLabel.textContent = 'Open the English video';
+      } else {
+        if (watchLabel) watchLabel.textContent = LANG.ko.test_ytwatch;
+        if (buttonLabel) buttonLabel.textContent = LANG.ko.test_ytbtn;
+      }
+    }
   });
   var tryBtn = document.getElementById('bm-dash-try-btn');
   var ctaBtn2 = document.getElementById('bm-cta-btn2');
@@ -3629,7 +3700,7 @@ function playInline(link) {
 
 document.addEventListener('click', function (e) {
   var link = e.target.closest ? e.target.closest('.vthumb-link') : null;
-  if (!link) return;
+  if (!link || (link.id === 'vid3-link' && link.getAttribute('href') === educationAdminEnglishVideo)) return;
   e.preventDefault();
   playInline(link);
 });
