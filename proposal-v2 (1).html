@@ -1659,11 +1659,6 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
           <p>See how staff use department or classroom dashboards to plan student support, discuss career pathways within a major, and help students explore double majors.</p>
           <video controls playsinline preload="none" aria-labelledby="educationAdminFilmTitle" data-education-admin-film></video>
         </article>
-        <article>
-          <h3 id="universityProposalFilmTitle">For Universities · D-CAS Adult User Guide</h3>
-          <p>Follow the D-CAS assessment, results, NUVIA career tools, and Planner. See how activity records become a strengths story students can use in an interview.</p>
-          <video controls playsinline preload="none" aria-labelledby="universityProposalFilmTitle" data-university-proposal-film></video>
-        </article>
         <article hidden>
           <h3 id="dcasYouthGuideTitle">Middle and High School Students</h3>
           <video controls playsinline preload="metadata" aria-labelledby="dcasYouthGuideTitle" data-guide-src="proposal/videos/dcas-result-guide-youth-en.mp4">Your browser does not support video playback.</video>
@@ -3097,14 +3092,12 @@ walkthroughCaptures[1].querySelector('figcaption').dataset.i18n = walkthrough.la
 
 function updateProposalWalkthrough(lang) {
   const isKorean = lang === 'ko';
-  const variant = isKorean ? 'KO' : 'EN';
-  const version = isKorean ? 'v4' : 'v5';
-  const asset = `FeelGood_NUVIA_${walkthrough.audience}_Walkthrough_${variant}_${version}`;
+  const koreanDemo = `FeelGood_NUVIA_${walkthrough.audience}_Walkthrough_KO_v4`;
   const video = document.getElementById('proposalWalkthroughVideo');
-  const source = `proposal/videos/${asset}.mp4`;
+  const source = isKorean ? `proposal/videos/${koreanDemo}.mp4` : I18N_CONFIG.promoVideos['university-en'];
   if (video.getAttribute('src') !== source) {
     video.pause();
-    video.poster = `proposal/images/${asset}.jpg`;
+    video.poster = isKorean ? `proposal/images/${koreanDemo}.jpg` : 'proposal/images/dcas-adult-user-guide-en.jpg';
     video.src = source;
   }
 
@@ -3148,8 +3141,6 @@ function updateDcasResultGuides(lang) {
     adminVideo.src = educationAdminEnglishVideo;
     adminVideo.poster = educationAdminEnglishPoster;
   }
-  const universityVideo = section.querySelector('[data-university-proposal-film]');
-  if (universityVideo) universityVideo.src = I18N_CONFIG.promoVideos['university-en'];
   section.querySelectorAll('video[data-guide-src]').forEach(video => {
     video.addEventListener('loadedmetadata', () => {
       video.closest('article').hidden = false;
