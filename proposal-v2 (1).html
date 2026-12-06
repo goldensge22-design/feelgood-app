@@ -1622,15 +1622,14 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <figure><a target="_blank" rel="noopener noreferrer"><img alt="NUVIA PLANNER" loading="lazy" decoding="async"></a><figcaption>NUVIA PLANNER</figcaption></figure>
     </div>
   </section>
-  <div id="educationProposalVideos"></div>
-  <template id="educationProposalVideosKo">
-    <section class="proposal-walkthrough" lang="ko" aria-labelledby="educationProposalVideosTitle">
-      <h2 id="educationProposalVideosTitle">대학교·교육기관 활용 영상</h2>
+  <div id="dcasResultGuides"></div>
+  <template id="dcasResultGuideKoTemplate">
+    <section class="proposal-walkthrough" lang="ko" aria-labelledby="dcasResultGuideTitle">
+      <h2 id="dcasResultGuideTitle">D-CAS 결과지 안내</h2>
       <div class="dcas-guide-videos">
         <article>
-          <h3 id="universityProposalFilmTitle">대학교용 · D-CAS 성인 결과지 안내</h3>
-          <p>D-CAS 성인 결과지에서 인지 강점과 보완점을 확인하고, 검사 결과를 일과 진로에 활용하는 방법을 소개합니다.</p>
-          <video controls playsinline preload="none" aria-labelledby="universityProposalFilmTitle" data-university-proposal-film></video>
+          <h3 id="dcasAdultGuideTitle">대학생·성인용</h3>
+          <video controls playsinline preload="none" aria-labelledby="dcasAdultGuideTitle" src="proposal/videos/dcas-result-guide-adult-ko.mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="proposal/videos/dcas-result-guide-adult-ko.mp4">대학생·성인용 영상 열기</a></video>
         </article>
         <article>
           <h3>교육기관용 · 소속관리자 이용 안내</h3>
@@ -1640,53 +1639,34 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
             <a class="btn-navy" data-education-admin-link target="_blank" rel="noopener noreferrer">영어 관리자 가이드 보기</a>
           </div>
         </article>
+        <article>
+          <h3 id="dcasYouthGuideTitle">중·고등학생용</h3>
+          <video controls playsinline preload="none" aria-labelledby="dcasYouthGuideTitle" src="proposal/videos/dcas-result-guide-youth-ko.mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="proposal/videos/dcas-result-guide-youth-ko.mp4">중·고등학생용 영상 열기</a></video>
+        </article>
       </div>
     </section>
   </template>
-  <template id="educationProposalVideosEn">
-    <section class="proposal-walkthrough" lang="en" dir="ltr" aria-labelledby="educationProposalVideosTitle">
-      <h2 id="educationProposalVideosTitle">Videos for Universities and Education Organizations</h2>
+  <template id="dcasResultGuideEnTemplate">
+    <section class="proposal-walkthrough" lang="en" dir="ltr" aria-labelledby="dcasResultGuideTitle">
+      <h2 id="dcasResultGuideTitle">D-CAS Report Guides</h2>
       <div class="dcas-guide-videos">
-        <article>
-          <h3 id="universityProposalFilmTitle">For Universities · D-CAS Adult User Guide</h3>
-          <p>Follow the D-CAS assessment, results, NUVIA career tools, and Planner. See how activity records become a strengths story students can use in an interview.</p>
-          <video controls playsinline preload="none" aria-labelledby="universityProposalFilmTitle" data-university-proposal-film></video>
+        <article hidden>
+          <h3 id="dcasAdultGuideTitle">University Students and Adults</h3>
+          <video controls playsinline preload="metadata" aria-labelledby="dcasAdultGuideTitle" data-guide-src="proposal/videos/dcas-result-guide-adult-en.mp4">Your browser does not support video playback.</video>
         </article>
         <article>
           <h3 id="educationAdminFilmTitle">For Education Organizations · Affiliation Manager Guide</h3>
           <p>See how staff use department or classroom dashboards to plan student support, discuss career pathways within a major, and help students explore double majors.</p>
           <video controls playsinline preload="none" aria-labelledby="educationAdminFilmTitle" data-education-admin-film></video>
         </article>
-      </div>
-    </section>
-  </template>
-  <div id="dcasResultGuides"></div>
-  <template id="dcasResultGuideKoTemplate">
-    <section class="proposal-walkthrough" lang="ko" aria-labelledby="dcasResultGuideTitle">
-      <h2 id="dcasResultGuideTitle">D-CAS 결과지 안내</h2>
-      <div class="dcas-guide-videos">
         <article>
-          <h3 id="dcasYouthGuideTitle">중·고등학생용</h3>
-          <video controls playsinline preload="none" aria-labelledby="dcasYouthGuideTitle" src="proposal/videos/dcas-result-guide-youth-ko.mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="proposal/videos/dcas-result-guide-youth-ko.mp4">중·고등학생용 영상 열기</a></video>
+          <h3 id="universityProposalFilmTitle">For Universities · D-CAS Adult User Guide</h3>
+          <p>Follow the D-CAS assessment, results, NUVIA career tools, and Planner. See how activity records become a strengths story students can use in an interview.</p>
+          <video controls playsinline preload="none" aria-labelledby="universityProposalFilmTitle" data-university-proposal-film></video>
         </article>
-        <article>
-          <h3 id="dcasAdultGuideTitle">대학생·성인용</h3>
-          <video controls playsinline preload="none" aria-labelledby="dcasAdultGuideTitle" src="proposal/videos/dcas-result-guide-adult-ko.mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="proposal/videos/dcas-result-guide-adult-ko.mp4">대학생·성인용 영상 열기</a></video>
-        </article>
-      </div>
-    </section>
-  </template>
-  <template id="dcasResultGuideEnTemplate">
-    <section class="proposal-walkthrough" lang="en" aria-labelledby="dcasResultGuideTitle" hidden>
-      <h2 id="dcasResultGuideTitle">D-CAS Report Guides</h2>
-      <div class="dcas-guide-videos">
         <article hidden>
           <h3 id="dcasYouthGuideTitle">Middle and High School Students</h3>
           <video controls playsinline preload="metadata" aria-labelledby="dcasYouthGuideTitle" data-guide-src="proposal/videos/dcas-result-guide-youth-en.mp4">Your browser does not support video playback.</video>
-        </article>
-        <article hidden>
-          <h3 id="dcasAdultGuideTitle">University Students and Adults</h3>
-          <video controls playsinline preload="metadata" aria-labelledby="dcasAdultGuideTitle" data-guide-src="proposal/videos/dcas-result-guide-adult-en.mp4">Your browser does not support video playback.</video>
         </article>
       </div>
     </section>
@@ -3144,27 +3124,9 @@ function updateProposalWalkthrough(lang) {
   document.getElementById('walkthroughReport').href = report.href;
 }
 
-const educationProposalVideos = document.getElementById('educationProposalVideos');
 const educationAdminEnglishVideo = 'proposal/videos/feelgood-education-organization-admin-en.mp4';
 const educationAdminEnglishPoster = 'proposal/images/feelgood-education-organization-admin-en.jpg';
-const schoolVideoSelector = '#proposalWalkthroughVideo, #educationProposalVideos video, #dcasResultGuides video';
-
-function updateEducationProposalVideos(lang) {
-  const language = lang === 'ko' ? 'ko' : 'en';
-  if (educationProposalVideos.firstElementChild?.lang === language) return;
-  educationProposalVideos.querySelectorAll('video').forEach(video => video.pause());
-  const template = document.getElementById(language === 'ko' ? 'educationProposalVideosKo' : 'educationProposalVideosEn');
-  const content = template.content.cloneNode(true);
-  content.querySelector('[data-university-proposal-film]').src = I18N_CONFIG.promoVideos[`university-${language}`];
-  const adminLink = content.querySelector('[data-education-admin-link]');
-  if (adminLink) adminLink.href = educationAdminEnglishVideo;
-  const adminVideo = content.querySelector('[data-education-admin-film]');
-  if (adminVideo) {
-    adminVideo.src = educationAdminEnglishVideo;
-    adminVideo.poster = educationAdminEnglishPoster;
-  }
-  educationProposalVideos.replaceChildren(content);
-}
+const schoolVideoSelector = '#proposalWalkthroughVideo, #dcasResultGuides video';
 
 const dcasResultGuides = document.getElementById('dcasResultGuides');
 const dcasResultGuideTemplates = {
@@ -3178,12 +3140,19 @@ function updateDcasResultGuides(lang) {
   dcasResultGuides.replaceChildren();
   if (guideLanguage === 'en' && !document.getElementById('sec-school').classList.contains('active')) return;
   dcasResultGuides.append(dcasResultGuideTemplates[guideLanguage].content.cloneNode(true));
-  if (guideLanguage === 'ko') return;
   const section = dcasResultGuides.firstElementChild;
-  section.querySelectorAll('video').forEach(video => {
+  const adminLink = section.querySelector('[data-education-admin-link]');
+  if (adminLink) adminLink.href = educationAdminEnglishVideo;
+  const adminVideo = section.querySelector('[data-education-admin-film]');
+  if (adminVideo) {
+    adminVideo.src = educationAdminEnglishVideo;
+    adminVideo.poster = educationAdminEnglishPoster;
+  }
+  const universityVideo = section.querySelector('[data-university-proposal-film]');
+  if (universityVideo) universityVideo.src = I18N_CONFIG.promoVideos['university-en'];
+  section.querySelectorAll('video[data-guide-src]').forEach(video => {
     video.addEventListener('loadedmetadata', () => {
       video.closest('article').hidden = false;
-      section.hidden = false;
     }, {once:true});
     video.src = video.dataset.guideSrc;
   });
@@ -3293,7 +3262,6 @@ function setLang(lang) {
   if (sel) sel.value = lang;
   applyKoOnly(lang);
   updateProposalWalkthrough(lang);
-  updateEducationProposalVideos(lang);
   updateDcasResultGuides(lang);
   updateHeroPromoVideo(lang);
   updateVideos(lang);
