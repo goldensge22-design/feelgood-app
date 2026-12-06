@@ -1053,7 +1053,7 @@ window.LANG["it"] = {
   "univ_video_title": "Scopri in video il percorso di progettazione della carriera",
   "univ_video_desc": "Presentiamo il percorso di crescita dello studente: da D-CAS e Storyboard dei punti di forza a PLANNER, esperienza lavorativa e Presentazione personale con IA.",
   "univ_title": "Trasformiamo i risultati in una storia di punti di forza<br>e la storia in prove di azione",
-  "univ_lede": "Il percorso non termina con la lettura del rapporto D-CAS. Lo studente struttura in uno storyboard le esperienze in cui sono emersi i suoi punti di forza e registra azioni e riflessioni in NUVIA PLANNER, creando prove utili alla preparazione professionale.",
+  "univ_lede": "Gli studenti esplorano i ruoli in LAB a partire dai risultati D-CAS. Annotano in NUVIA PLANNER ciò che hanno provato e imparato, poi usano le annotazioni per raccontare i propri punti di forza al colloquio.",
   "univ_story_title": "Storyboard dei punti di forza",
   "univ_story_p": "Visualizza un’esperienza reale attraverso la sequenza situazione, ruolo, azione e apprendimento.",
   "univ_story_c1": "I miei punti di forza cognitivi rilevati dalla valutazione",

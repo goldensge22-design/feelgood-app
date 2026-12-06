@@ -1053,7 +1053,7 @@ window.LANG.en = {
   "univ_video_title": "D-CAS Introduction for Universities",
   "univ_video_desc": "See what D-CAS measures, how to read an adult report, and how the results can guide learning and career exploration.",
   "univ_title": "Turn assessment results into a strengths story,<br>and the story into evidence of action",
-  "univ_lede": "The journey does not end with reading a D-CAS report. Students structure experiences where their strengths appeared in a storyboard, then record next actions and reflections in NUVIA PLANNER to build evidence they can use in career preparation.",
+  "univ_lede": "Students use their D-CAS results to explore roles in LAB. They record what they tried and learned in NUVIA PLANNER, then turn those records into a strengths story they can use in an interview.",
   "univ_story_title": "Strengths Storyboard",
   "univ_story_p": "Visualize an experience where strengths appeared through the sequence of scene, role, action, and learning.",
   "univ_story_c1": "My cognitive strengths identified by the assessment",

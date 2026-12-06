@@ -1053,7 +1053,7 @@ window.LANG["vi"] = {
   "univ_video_title": "Xem hành trình thiết kế nghề nghiệp đại học qua video",
   "univ_video_desc": "Giới thiệu lộ trình phát triển của sinh viên từ D-CAS, Bảng câu chuyện thế mạnh, PLANNER đến trải nghiệm công việc và Bài tự giới thiệu AI.",
   "univ_title": "Biến kết quả đánh giá thành câu chuyện thế mạnh,<br>và câu chuyện thành bằng chứng hành động",
-  "univ_lede": "Hành trình không dừng ở việc đọc báo cáo D-CAS. Sinh viên cấu trúc những trải nghiệm thể hiện thế mạnh thành bảng câu chuyện, rồi ghi lại hành động tiếp theo và suy ngẫm trong NUVIA PLANNER để tạo bằng chứng dùng cho chuẩn bị nghề nghiệp.",
+  "univ_lede": "Sinh viên dựa vào kết quả D-CAS để khám phá nghề trong LAB, ghi lại việc đã làm và những điều rút ra trong NUVIA PLANNER, rồi dùng các ghi chép đó để kể câu chuyện về thế mạnh khi phỏng vấn.",
   "univ_story_title": "Bảng câu chuyện thế mạnh",
   "univ_story_p": "Trực quan hóa trải nghiệm nơi thế mạnh thực sự xuất hiện theo trình tự bối cảnh, vai trò, hành động và bài học.",
   "univ_story_c1": "Thế mạnh nhận thức của tôi được phát hiện qua đánh giá",

@@ -1053,7 +1053,7 @@ window.LANG["fr"] = {
   "univ_video_title": "Découvrez en vidéo le parcours de conception de carrière",
   "univ_video_desc": "Du D-CAS au Scénario des forces, à PLANNER, à l’expérience métier et à la Présentation personnelle avec IA : découvrez le parcours de progression de l’étudiant.",
   "univ_title": "Transformer les résultats en histoire de forces,<br>puis l’histoire en preuves d’action",
-  "univ_lede": "Le parcours ne s’arrête pas à la lecture du rapport D-CAS. L’étudiant structure dans un scénario les expériences où ses forces se sont manifestées, puis consigne ses prochaines actions et réflexions dans NUVIA PLANNER afin de créer des preuves utiles à sa préparation professionnelle.",
+  "univ_lede": "Les étudiants s’appuient sur leurs résultats D-CAS pour explorer des métiers dans LAB. Ils consignent leurs essais et leurs apprentissages dans NUVIA PLANNER, puis s’en servent pour présenter leurs points forts en entretien.",
   "univ_story_title": "Scénario des forces",
   "univ_story_p": "Visualiser une expérience réelle selon la séquence contexte, rôle, action et apprentissage.",
   "univ_story_c1": "Mes forces cognitives révélées par l’évaluation",

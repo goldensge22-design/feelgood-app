@@ -1053,7 +1053,7 @@ window.LANG["az"] = {
   "univ_video_title": "Universitet karyera dizaynını videoda izləyin",
   "univ_video_desc": "D-CAS-dan Güclü tərəflər ssenarisi, PLANNER, iş təcrübəsi və AI şəxsi təqdimatına qədər tələbə inkişaf yolunu təqdim edirik.",
   "univ_title": "Qiymətləndirmə nəticələrini güclü tərəflər hekayəsinə,<br>hekayəni isə fəaliyyət sübutuna çeviririk",
-  "univ_lede": "Proses D-CAS hesabatını oxumaqla bitmir. Tələbə güclü tərəflərinin göründüyü təcrübələri ssenaridə qurur, sonra NUVIA PLANNER-də növbəti addımları və düşüncələrini qeyd edərək karyera hazırlığında istifadə olunan sübut yaradır.",
+  "univ_lede": "Tələbələr D-CAS nəticələrinə əsasən LAB-da peşə rollarını araşdırırlar. Nələri sınadıqlarını və öyrəndiklərini NUVIA PLANNER-də qeyd edir, sonra bu qeydlərdən müsahibədə güclü tərəflərini izah etmək üçün istifadə edirlər.",
   "univ_story_title": "Güclü tərəflər ssenarisi",
   "univ_story_p": "Güclü tərəflərin real göründüyü təcrübəni vəziyyət, rol, fəaliyyət və öyrənmə ardıcıllığında vizuallaşdırır.",
   "univ_story_c1": "Qiymətləndirmədə aşkar olunan idrak güclü tərəflərim",

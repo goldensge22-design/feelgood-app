@@ -1053,7 +1053,7 @@ window.LANG["es"] = {
   "univ_video_title": "Conoce en vídeo el diseño de carrera universitaria",
   "univ_video_desc": "Presentamos la ruta de crecimiento del estudiante desde D-CAS y el Guion de Fortalezas hasta PLANNER, la experiencia laboral y la Presentación Personal con IA.",
   "univ_title": "Convertimos los resultados en una historia de fortalezas<br>y la historia en evidencia de acción",
-  "univ_lede": "El recorrido no termina al leer el informe D-CAS. El estudiante estructura en un guion las experiencias donde aparecieron sus fortalezas y registra acciones y reflexiones en NUVIA PLANNER para crear evidencias útiles en su preparación profesional.",
+  "univ_lede": "El alumnado explora puestos en LAB a partir de sus resultados de D-CAS. Registra en NUVIA PLANNER lo que probó y aprendió y convierte esos registros en un relato sobre sus fortalezas para la entrevista.",
   "univ_story_title": "Guion de Fortalezas",
   "univ_story_p": "Visualiza una experiencia real mediante la secuencia de contexto, función, acción y aprendizaje.",
   "univ_story_c1": "Mis fortalezas cognitivas identificadas en la evaluación",

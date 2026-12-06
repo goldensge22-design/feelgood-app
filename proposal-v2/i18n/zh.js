@@ -1053,7 +1053,7 @@ window.LANG["zh"] = {
   "univ_video_title": "通过视频了解大学生涯与职业设计",
   "univ_video_desc": "介绍从 D-CAS、优势故事板、PLANNER 到岗位体验与 AI 自我介绍的大学生成长路径。",
   "univ_title": "把测评结果变成优势故事，<br>把优势故事变成行动证据",
-  "univ_lede": "不止于阅读 D-CAS 报告。学生把优势真实出现的经历整理成故事板，并在 NUVIA PLANNER 中记录下一步行动与反思，形成可用于就业准备的证据。",
+  "univ_lede": "学生根据 D-CAS 结果在 LAB 探索岗位，在 NUVIA PLANNER 中记录行动与反思，再将这些记录整理成面试时可以讲述的优势故事。",
   "univ_story_title": "优势故事板",
   "univ_story_p": "按照场景、角色、行动与学习收获的顺序，将优势真实发挥的经历可视化。",
   "univ_story_c1": "测评发现的我的认知优势",
