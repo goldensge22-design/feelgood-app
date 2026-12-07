@@ -3111,7 +3111,7 @@ document.getElementById('universityProposalPanel').hidden = !isUniversityProposa
 document.getElementById('generalSchoolProposal').hidden = isUniversityProposal;
 document.getElementById('universityVideoCta').hidden = !isUniversityProposal;
 </script>
-<script src="proposal-v2/i18n/manifest.js?v=20261207-logo"></script>
+<script src="proposal-v2/i18n/manifest.js?v=20261207-section-restore"></script>
 <script>
 // 번역 데이터와 언어 설정은 proposal-v2/i18n/에서 관리합니다.
 
@@ -3783,11 +3783,11 @@ window.addEventListener('resize', function () {
 });
 
 // ── 초기화 ───────────────────────────────────────────────────────
-window.history.replaceState({section: 'home'}, '', '#home');
 buildLangSelect();
 setLang(currentLang);
-show('home', {updateHistory: false, instant: true});
+syncSectionFromLocation();
 const openingVideo = document.getElementById('heroPromoVideo');
+if (document.getElementById('sec-home').classList.contains('active')) {
 openingVideo.play().catch(function (error) {
   if (error.name !== 'NotAllowedError' || !document.getElementById('sec-home').classList.contains('active')) return;
   openingVideo.muted = true;
@@ -3795,6 +3795,7 @@ openingVideo.play().catch(function (error) {
     // The sound button and native controls remain available.
   });
 });
+}
 window.addEventListener('popstate', syncSectionFromLocation);
 window.addEventListener('hashchange', syncSectionFromLocation);
 // footer 로고 = nav 로고와 동일
