@@ -7,7 +7,7 @@
   "promoVideos": {
     "ko": "proposal/videos/feelgood-promo-ko-v27.mp4",
     "en": "proposal/videos/feelgood-promo-en-v34.mp4",
-    "university-ko": "proposal/videos/dcas-result-guide-adult-ko.mp4?v=20261206-flight",
+    "university-ko": "proposal/videos/dcas-result-guide-adult-ko.mp4?v=20261207-logo",
     "university-en": "proposal/videos/dcas-result-guide-adult-en.mp4?v=20261206-flight"
   },
   "promoVideoLanguage": {
