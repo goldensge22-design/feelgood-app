@@ -1641,7 +1641,6 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
           <p>학과별 분석은 신입생의 학과 탐색 상담에 활용하고, 교육기관이 필요한 추가 분석은 보유 데이터와 활용 목적을 바탕으로 협의합니다.</p>
           <div class="walkthrough-actions">
             <a class="btn-ol" href="https://www.youtube.com/watch?v=SuzKbQHOMJc" target="_blank" rel="noopener noreferrer">한국어 관리자 안내 보기</a>
-            <a class="btn-navy" data-education-admin-link target="_blank" rel="noopener noreferrer">영어 관리자 가이드 보기</a>
           </div>
         </article>
         <article>
@@ -3103,7 +3102,7 @@ document.getElementById('universityProposalPanel').hidden = !isUniversityProposa
 document.getElementById('generalSchoolProposal').hidden = isUniversityProposal;
 document.getElementById('universityVideoCta').hidden = !isUniversityProposal;
 </script>
-<script src="proposal-v2/i18n/manifest.js?v=20261206-use-cases"></script>
+<script src="proposal-v2/i18n/manifest.js?v=20261207-video-locale"></script>
 <script>
 // 번역 데이터와 언어 설정은 proposal-v2/i18n/에서 관리합니다.
 
@@ -3782,11 +3781,11 @@ window.addEventListener('resize', function () {
 });
 
 // ── 초기화 ───────────────────────────────────────────────────────
-window.history.replaceState({section: 'home'}, '', '#home');
 buildLangSelect();
 setLang(currentLang);
-show('home', {updateHistory: false, instant: true});
+syncSectionFromLocation({replaceDefault: true, instant: true});
 const openingVideo = document.getElementById('heroPromoVideo');
+if (document.getElementById('sec-home').classList.contains('active')) {
 openingVideo.play().catch(function (error) {
   if (error.name !== 'NotAllowedError' || !document.getElementById('sec-home').classList.contains('active')) return;
   openingVideo.muted = true;
@@ -3794,6 +3793,7 @@ openingVideo.play().catch(function (error) {
     // The sound button and native controls remain available.
   });
 });
+}
 window.addEventListener('popstate', syncSectionFromLocation);
 window.addEventListener('hashchange', syncSectionFromLocation);
 // footer 로고 = nav 로고와 동일

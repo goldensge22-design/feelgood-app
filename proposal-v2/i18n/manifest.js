@@ -2,7 +2,7 @@
 // To add a language: add one entry here and create the matching <code>.js file.
 (function loadProposalLanguages(document) {
   var config = {
-  "assetVersion": "20261206-use-cases",
+  "assetVersion": "20261207-video-locale",
   "adultUserGuideVideo": "proposal/videos/dcas-adult-user-guide-en.mp4?v=20261206-flight",
   "promoVideos": {
     "ko": "proposal/videos/feelgood-promo-ko-v27.mp4",
