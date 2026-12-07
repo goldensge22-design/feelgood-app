@@ -25,3 +25,7 @@ Claude 독립 검수 및 실제 공개 반영 결과는 별도 기록한다. 확
 ## Claude 독립 검수 통과
 
 세션 d1aaf644-f595-4718-82e8-991aef3dd8c0이 후보 8a2c22d8의 실제 HTML/manifest 해시를 고정하고 PASS를 반환했다. 독립 브라우저 2,139 assertion 실패 0, 실제 공개 자산 54회 표지/34회 학교 영상의 짧은 재생 확인. P0/P1/P2 없음. 기존 미완성 영어 청소년 영상의 숨겨진 404 참조와 코드 들여쓰기 P3는 기록으로 보존한다. full audio/lipsync, Safari/Firefox/실기기 전체 검수로 확대하지 않는다. 별도 프로그램의 출시·통합 QA를 의미하지 않는다.
+
+## 운영 반영 확인
+
+운영 main `4601d65a9bc89287ba00fc371d36272c995c7c1f`, GitHub Pages run 47784992355 성공. 공개 HTML/manifest의 LF 정규화 SHA-256이 Claude가 통과시킨 Git blob과 각각 일치했다. 공개 사이트에서 90조합/360섹션 영상 선택·언어·URL·전환·새로고침 검사를 재실행해 통과했다. 실제 공개 한국어·영어 성인 영상도 재생 진행/디코딩 및 직접 진입·복원을 확인했다. 계정/저장·점수 계산은 변경하지 않았다. 상세 공개 검증은 proposal-production-source-check-20261207.json, proposal-production90-20261207.json, proposal-playback-production.json이다. 새 한국어 관리자/성인 사용 가이드와 프로그램 신기능은 완성·배포 증거 전 계속 미반영으로 유지한다.
