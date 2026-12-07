@@ -160,6 +160,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;height:62px;
 .dcas-guide-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.5vw,24px);}
 .dcas-guide-videos article{min-width:0;}
 .dcas-guide-videos h3{margin:0 0 10px;font-size:clamp(1rem,2.2vw,1.25rem);}
+#educationAdminAssessmentVideo[hidden]{display:none;}
 @media(max-width:760px){.dcas-guide-videos{grid-template-columns:1fr;}}
 .walkthrough-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px;}
 .walkthrough-actions a{white-space:normal;overflow-wrap:anywhere;text-align:center;min-width:0;}
@@ -1643,10 +1644,6 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
           <h3>교육기관용 · 소속관리자 이용 안내</h3>
           <p>학과·학급과 학년별로 강점과 지원이 필요한 영역을 살펴보고 상담을 설계합니다. 예를 들어 전공에 만족하지 못하는 학생과는 현재 전공에서 도전해 볼 직무군과 다른 학과의 복수전공 경로를 함께 탐색합니다.</p>
           <p>학과별 분석은 신입생의 학과 탐색 상담에 활용하고, 교육기관이 필요한 추가 분석은 보유 데이터와 활용 목적을 바탕으로 협의합니다.</p>
-          <div class="walkthrough-actions">
-            <a class="btn-ol" href="https://www.youtube.com/watch?v=SuzKbQHOMJc" target="_blank" rel="noopener noreferrer">한국어 관리자 안내 보기</a>
-            <a class="btn-navy" data-education-admin-link target="_blank" rel="noopener noreferrer">영어 관리자 가이드 보기</a>
-          </div>
         </article>
         <article>
           <h3 id="dcasYouthGuideTitle">중·고등학생용</h3>
@@ -1668,6 +1665,13 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
           <p>Use department or classroom dashboards to spot patterns by year group and plan student support. When a student is unhappy with their major, compare career pathways within it and explore double-major options with other departments.</p>
           <p>Department-level analysis can also inform advising for incoming students exploring majors. Education organizations can discuss additional analyses based on the data they hold and the questions they need to answer.</p>
           <video controls playsinline preload="none" aria-labelledby="educationAdminFilmTitle" data-education-admin-film></video>
+        </article>
+        <article>
+          <h3>D-CAS Adult User Guide · English</h3>
+          <p>Follow the assessment, results, NUVIA career tools, PLANNER, and Strengths Storyboard from start to finish.</p>
+          <div class="walkthrough-actions">
+            <a class="btn-navy" data-adult-user-guide-link target="_blank" rel="noopener noreferrer">Watch the English user guide</a>
+          </div>
         </article>
         <article hidden>
           <h3 id="dcasYouthGuideTitle">Middle and High School Students</h3>
@@ -1937,7 +1941,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
         </a>
       </div>
     </div>
-    <div class="v2c">
+    <div class="v2c" id="educationAdminAssessmentVideo" hidden>
       <a href="#" id="vid3-link" target="_blank" class="vthumb-link">
         <div class="vthumb-wrap">
           <img id="vid3-thumb" src="" alt="" class="vthumb-img">
@@ -3178,8 +3182,8 @@ function updateDcasResultGuides(lang) {
   dcasResultGuides.append(dcasResultGuideTemplates[guideLanguage].content.cloneNode(true));
   const section = dcasResultGuides.firstElementChild;
   if (isUniversityProposal) section.querySelector('#dcasAdultGuideTitle')?.closest('article').remove();
-  const adminLink = section.querySelector('[data-education-admin-link]');
-  if (adminLink) adminLink.href = educationAdminEnglishVideo;
+  const userGuideLink = section.querySelector('[data-adult-user-guide-link]');
+  if (userGuideLink) userGuideLink.href = I18N_CONFIG.adultUserGuideVideo;
   const adminVideo = section.querySelector('[data-education-admin-film]');
   if (adminVideo) {
     adminVideo.src = educationAdminEnglishVideo;
@@ -3650,22 +3654,20 @@ function updateHeroPromoVideo(lang) {
 })();
 
 // ── 비디오 URL 동적 업데이트 ─────────────────────────────────────
-// 소개 영상 기본값 — 언어별 i18n 의 test_vid0_id 가 없을 때 사용
-var INTRO_VIDEO_FALLBACK = '0D2frmT02BU';
-
 function updateVideos(lang) {
-  var vids = ['vid1','vid3'];
+  const adminCard = document.getElementById('educationAdminAssessmentVideo');
+  adminCard.hidden = lang === 'ko';
+  if (adminCard.hidden) {
+    adminCard.querySelectorAll('a').forEach(link => link.removeAttribute('href'));
+    adminCard.querySelector('img').removeAttribute('src');
+  }
+  var vids = adminCard.hidden ? ['vid1'] : ['vid1','vid3'];
   vids.forEach(function(v) {
     var key = 'test_' + v + '_id';
-    var id = v === 'vid3' ? LANG.ko[key] : LANG[lang][key];
-    if (!id && v === 'vid0') id = INTRO_VIDEO_FALLBACK;
-    if (!id) return;
-    var url = 'https://www.youtube.com/watch?v=' + id;
-    var thumb = 'https://img.youtube.com/vi/' + id + '/hqdefault.jpg';
-    if (v === 'vid3' && lang !== 'ko') {
-      url = educationAdminEnglishVideo;
-      thumb = educationAdminEnglishPoster;
-    }
+    var id = LANG[lang][key];
+    if (!id && v !== 'vid3') return;
+    var url = v === 'vid3' ? educationAdminEnglishVideo : 'https://www.youtube.com/watch?v=' + id;
+    var thumb = v === 'vid3' ? educationAdminEnglishPoster : 'https://img.youtube.com/vi/' + id + '/hqdefault.jpg';
     var link = document.getElementById(v + '-link');
     var thumbEl = document.getElementById(v + '-thumb');
     // 재생 중이었다면 새 언어의 썸네일로 되돌린다
@@ -3682,13 +3684,8 @@ function updateVideos(lang) {
     if (v === 'vid3') {
       const watchLabel = wrap?.querySelector('.vwatch-txt');
       const buttonLabel = ytBtn?.querySelector('span');
-      if (lang !== 'ko') {
-        if (watchLabel) watchLabel.textContent = 'Watch the English guide';
-        if (buttonLabel) buttonLabel.textContent = 'Open the English video';
-      } else {
-        if (watchLabel) watchLabel.textContent = LANG.ko.test_ytwatch;
-        if (buttonLabel) buttonLabel.textContent = LANG.ko.test_ytbtn;
-      }
+      if (watchLabel) watchLabel.textContent = 'Watch the English guide';
+      if (buttonLabel) buttonLabel.textContent = 'Open the English video';
     }
   });
   var tryBtn = document.getElementById('bm-dash-try-btn');
