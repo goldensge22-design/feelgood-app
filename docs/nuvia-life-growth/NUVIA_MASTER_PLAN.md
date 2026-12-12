@@ -1,4 +1,6 @@
 # NUVIA PLANNER 2.0 — 통합 개발 기획
+
+사용자 확정 2026-12-13 · GPT·Nano Banana·Claude·Gemini·Replit·Codex의 병렬 개발, 독립 검수와 승인 조건은 [병렬 개발·검수 규칙](PLANNER_PARALLEL_DEVELOPMENT_RULES.md)을 따른다.
 기준: 2026-12-12. 기획 문서이며 구현·배포 완료 증빙이 아니다. 최신 사용자 확정 사항이 이전 기획에 우선한다.
 
 ## 1. 제품 철학 및 확정 범위
