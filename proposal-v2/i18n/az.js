@@ -462,7 +462,7 @@ window.LANG["az"] = {
   "test_vid0_title": "K-PASS Oyun İmtahan Demo",
   "test_vid0_desc": "Proqramda real oyun-based qiyməti izləyin və uşaqların prosesi ilə necə işləyir.",
   "test_vid0_id": "0D2frmT02BU",
-  "report_sample_title": "Oxunub",
+  "report_sample_title": "Özünüz sınayın",
   "report_sample_sub": "Sizin telefon kamera ilə QR kodu, real qiymət ekran və nümunələri görmək üçün.",
   "report_kp_badge": "K-PASS Demo",
   "report_kp_desc": "Uşaqlar üçün oyun-based digital<br>bilişsel qiymət",

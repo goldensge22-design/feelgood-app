@@ -25,6 +25,13 @@ try{const context=await browser.newContext();await context.route('**/*',r=>/\.mp
     return {lang:document.documentElement.lang,dir:document.documentElement.dir,url:location.href,trial:document.querySelectorAll('a[data-enterprise-planner-demo],img[src*="qr-"][src*="planner"]').length,overflow:[...document.querySelectorAll('.pl20-story *')].filter(x=>visible(x)&&x.scrollWidth>x.clientWidth+2&&x.clientWidth>0).map(x=>x.tagName+'.'+x.className),missing:qa.missingByLanguage[document.documentElement.lang],mismatch:qa.renderMismatch.filter(x=>String(x.key||'').startsWith('pl20_')),videos:[...document.querySelectorAll('video[src]')].map(v=>v.getAttribute('src')),bodyOverflow:document.documentElement.scrollWidth>innerWidth+2};});
     assert.equal(state.lang,lang);assert.equal(state.dir,lang==='ar'?'rtl':'ltr');assert.equal(state.trial,0);assert.equal(new URL(state.url).searchParams.get('keep'),'planner qa');assert.equal(new URL(state.url).searchParams.get('audience'),audience||null);assert.deepEqual(state.missing,[]);assert.deepEqual(state.mismatch,[]);assert.deepEqual(state.overflow,[],lang+' '+width+' '+section);assert.equal(state.bodyOverflow,false,lang+' body '+width+' '+section);
     for(const src of state.videos)assert.match(src,lang==='ko'?/(?:-ko(?:-|\.)|_KO_)/:/(?:-en(?:-|\.)|_EN_)/);
+    if(section==='biz'){
+     const geometry=await page.locator('.ep-try-grid').evaluate(g=>({columns:getComputedStyle(g).gridTemplateColumns.trim().split(/\s+/).length,cards:[...g.children].map(c=>({width:c.getBoundingClientRect().width,top:c.getBoundingClientRect().top,start:getComputedStyle(c).gridColumnStart,end:getComputedStyle(c).gridColumnEnd}))}));
+     assert.equal(geometry.columns,width<=760?1:2,lang+' enterprise columns '+width);
+     assert.equal(geometry.cards.length,2);assert.ok(Math.abs(geometry.cards[0].width-geometry.cards[1].width)<2,lang+' unequal enterprise cards '+width);
+     if(width>760)assert.ok(Math.abs(geometry.cards[0].top-geometry.cards[1].top)<2,lang+' misaligned enterprise cards '+width);
+     for(const card of geometry.cards){assert.equal(card.start,'auto');assert.equal(card.end,'auto');}
+    }
    }
    await page.reload({waitUntil:'domcontentloaded'});assert.equal(await page.locator('#sec-biz').evaluate(x=>x.classList.contains('active')),true);assert.equal(await page.locator('#langSelect').inputValue(),lang);
    results.push({width,audience:audience||'general',lang,sections:4,reload:true});
