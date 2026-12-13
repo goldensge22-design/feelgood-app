@@ -31,7 +31,7 @@
 - 결과지·수신함은 `docs/ROUTE_DESTINATION_CONTRACT.md`, NUVIA의 `apps/shell/src/app/programs/planner/report-activity/page.tsx`, `apps/shell/src/lib/lab-inbox.ts`, `apps/planner/src/integration/labInbox.ts`와 서비스별 권한 계약을 따른다.
 - 상담·교안 LAB은 `apps/shell/src/components/bluebird/CounselorPanel.tsx`, `apps/shell/src/lib/approved-counseling-activity.ts`, `apps/shell/src/app/api/counseling/parent-approval/route.ts`, `lab-lesson/artifacts/teacher-lesson-lab/src/App.tsx`, `apps/shell/src/app/api/lesson/planner/route.ts`를 참조한다. 공개 교안 LAB은 비로그인 요청에서 별도 진입 화면으로 이동했다.
 - 보호자·가족은 `apps/shell/src/app/my-nuvia/page.tsx`, `apps/shell/src/components/parent/ParentNuviaShell.tsx`, `apps/shell/src/lib/family-gateway.ts`, `family/artifacts/my-nuvia/src/App.tsx`, `family/artifacts/my-nuvia/src/pages/planner.tsx`, `family/artifacts/api-server/src/routes/nuvia.ts`를 참조한다.
-- 청소년은 `lab-career/artifacts/career-lab/src/pages/planner.tsx`의 연결된 활동카드와 출처를, 성인은 `lab-company/artifacts/dcas-lab/src/lib/planner-handoff.ts` 및 `lab-company/artifacts/api-server/src/lib/nuvia-planner-adapter.ts`의 전달 경계를 먼저 대조한다. 스토리보드 소스는 `career/`에 있다. 각 연령의 기존 원본 진입 → 조사 → 카드 생성 → PLANNER 표시·실행 → 새로고침·재접속, 같은 카드 재전달 시 중복 방지를 새 UI에서 별도로 검증한다.
+- 청소년은 `lab-career/artifacts/career-lab/src/pages/planner.tsx`의 연결된 활동카드와 출처를, 성인은 `lab-company/artifacts/dcas-lab/src/lib/planner-handoff.ts` 및 `lab-company/artifacts/api-server/src/lib/nuvia-planner-adapter.ts`의 전달 경계를 먼저 대조한다. 청소년 LAB 내부의 카드 연결과 중앙 수신함으로 탐색 방향을 보내는 경로는 별개다. 성인 기존 카드 인계·소유자 확인·동일 카드 재등록 방지와 혼용하지 않는다. 기존 PLANNER에 화면을 적용할 때 연령별 기존 계약을 각각 사용하며, 청소년의 최종 연결 경로는 실제 원본 동선에서 확인한다. 스토리보드 소스는 `career/`에 있다. 각 연령의 기존 원본 진입 → 조사 → 카드 생성 → PLANNER 표시·실행 → 새로고침·재접속, 같은 카드 재전달 시 중복 방지를 새 UI에서 별도로 검증한다.
 
 ## 보호자 알림과 휴대폰 푸시
 
