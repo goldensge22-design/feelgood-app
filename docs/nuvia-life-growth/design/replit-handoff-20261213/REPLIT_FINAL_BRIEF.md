@@ -32,6 +32,7 @@ Free 허용 범위 안에서 먼저 주간 입력 → 오늘 계획 → 한 활�
 | NUVIA 셸 및 MY NUVIA | 기존 세션, 권한 대상, 이용권, 정확한 검사 출처, 서버의 학교급과 결과지의 방문 힌트, locale, 로그인 복귀. MY NUVIA 대시보드·검사·성장·프로그램·학습자 선택은 원래 자리에서 유지한다. | 만료·다른 대상·오래된 불완전 링크를 현재 계정이나 성인 기본 화면으로 치환하지 않는다. 주간표 입력은 새 흐름의 최초 PLANNER에만 둔다. |
 | 기존 PLANNER | 활동 추가·단계·준비물·실행, 기존 반복, 시간을 기록하는 블록, 일시중단·이어하기, 활동 기록·저장/복원, 개인화 후보, 박물관·전시 기록을 재사용 후보로 한다. | 새 주간 시리즈·날짜 예외를 별도로 다루고 기존 daily/weekdays/none 및 완료 후 후속 생성 계약을 재정의하지 않는다. |
 | 작업공간·기록 | 각 프로필 범위, revision 기반 저장/충돌 처리, 안정 이벤트 키, 자기보고·행동·외부 확인 분리, 보상 한 번 지급. | 기존 API/DB 스키마 변경과 권한 수정은 통합 단계의 별도 작업이다. 이번 체험판은 합성 데이터의 격리 저장으로 재현한다. |
+| 결과지 활동카드 | K-PASS·D-CAS 원본 결과지의 기존 활동카드 생성·동의·저장 흐름과 PLANNER 목적지를 보존한다. | 합성 카드로 새 화면의 표시·실행을 검증하고, Codex 통합에서 양쪽 원본 결과지의 원래 버튼부터 새로고침·재접속·중복까지 확인한다. |
 | 가족·LAB·기타 프로그램 | 기존 가족·LAB·HISTORY·WHAT IF 및 결과지 화면을 보존한다. 청소년 진로·성인 직무 LAB의 기존 조사 → 활동카드 생성 → PLANNER 복귀 흐름은 새 UI를 설계할 때 포함한다. | 체험판은 합성 카드로 각 연령의 기존 흐름과 복귀 화면을 검증한다. 운영 통합은 기존 PLANNER 위에 적용한다. Codex는 새 화면에서 기존 LAB 조사·카드 생성 흐름을 호출하고 결과 수신·표시를 연결한다. 별도 카드 생성 로직과 운영 저장을 체험판에 만들지 않는다. 신규 LAB TO LIFE 확장은 후속이다. |
 
 소스 대조 지점은 플래너 launch/page.tsx와 PlannerFrame, report-activity 페이지와 API, planner-assessment-launch, planner-launch-subject/return, my-nuvia-locale, adaptive/workspace·timeBlocks·engine, domain/personalization, persistence/types, api/planner/_lib/handlers·scope·authorize, adult-studio/garden이다. 확인하지 않은 기능을 포함했다고 보고하지 않는다.
