@@ -1,0 +1,71 @@
+{
+  "status": "DEPLOYED_VERIFIED",
+  "checkedAt": "2026-12-13T05:29:06.692Z",
+  "productionCommit": "8a07c32094c16cb878571da014139894e95b6cc7",
+  "localCommit": "ea97906db1937924276b5d18c96d836893641f51",
+  "sourceTree": "7313812a65a76103fe61998170577ed36a59d967",
+  "baseline": "4601d65a9bc89287ba00fc371d36272c995c7c1f",
+  "productionURL": "https://goldensge22-design.github.io/feelgood-app/proposal-v2%20%281%29.html",
+  "workflow": {
+    "id": 49071348600,
+    "conclusion": "success"
+  },
+  "claude": {
+    "session": "9da4e1cb-8575-4441-a6e2-2b637acd8234",
+    "finalVerdict": "PASS",
+    "candidate": "8a07c32094c16cb878571da014139894e95b6cc7",
+    "revalidated": [
+      "enterprise grid",
+      "az heading",
+      "44px touch target"
+    ],
+    "semanticReview": "15 locales, machine meaning review; not professional native certification"
+  },
+  "operating": {
+    "sourceAssetsMatched": 27,
+    "browserCombinations": 90,
+    "sectionChecks": 360,
+    "pageErrors": 0,
+    "plannerTrialAnchors": 0,
+    "plannerQR": 0,
+    "otherDemosPreserved": true
+  },
+  "requirements": {
+    "motto": "나에게 맞는 일상 관리가, 스스로 해내는 힘으로.",
+    "school": "숙제: 초·중·고",
+    "university": "취업 준비",
+    "company": "업무효율",
+    "existingTemplateAndMuseumImages": true,
+    "trialGate": "No PLANNER trial button, link, QR or placeholder before completion. After required independent QA and verified public target URL, create trial QR.",
+    "samePublicURL": true,
+    "unchangedProgramsAndDB": true,
+    "rootDirtyWorkPreserved": true
+  },
+  "checks": {
+    "proposalI18n": "PASS",
+    "scopedCommonI18nAndStrictHardcoded": "PASS",
+    "unrelatedTranslations": "Preserved, except two approved hero keys and one independently found az mistranslation correction",
+    "actualUnchangedHeroPlayback": "ko/en progression and decoded frames PASS; full audio not reapproved"
+  },
+  "limits": [
+    "Headless Chrome viewports; physical iOS/Android not certified.",
+    "15-locale new-copy meaning reviewed by machine; native professional certification not performed.",
+    "Full shared registry on baseline main is missing an unrelated teacher-guide manifest; affected proposal-v2 registration passes.",
+    "Pre-existing ar navbar horizontal placement retained, not part of this content change."
+  ],
+  "rollback": {
+    "baseline": "4601d65a",
+    "releaseCommits": [
+      "d67709a799be344e05b04fc2f656560ef2b2dd0b",
+      "3153979c361c2ce031b83fd5ca7a5a117fbe2613",
+      "8a07c32094c16cb878571da014139894e95b6cc7"
+    ],
+    "conditions": "Use isolated recovery candidate and preserve unrelated main changes. Do not blindly restore old PLANNER trial/QR when reverting content; no automatic rollback or force push."
+  },
+  "automation": {
+    "id": "automation-4",
+    "status": "ACTIVE",
+    "interval": "existing six-hour schedule preserved",
+    "futurePlannerTrialGateUpdated": true
+  }
+}
