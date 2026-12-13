@@ -22,7 +22,7 @@
 | 공통 활동 수신함 | 상담 승인 활동, 교사 미션, 결과지 활동 등 이미 동일 서버 수신함으로 전달. 학습자와 요청 ID를 기준으로 중복 전달을 제어 | 출처·학습자·수락·중복 제거 계약을 재사용한다 |
 | 보호자 MY NUVIA | 연결 자녀 선택, 개요·인지 프로필·성장·지원 팁·프로그램, 자녀별 결과지 연결과 이용 가능한 상담 | 보호자 화면과 연결 자녀 권한을 재사용한다 |
 | 별도 가족 플래너 | 자녀별 첫 주 계획 초안, 보호자 승인·저장, 활동 실행·중단·복귀, 활동 이력·주간 리뷰 코드. 셸 연동은 기능 플래그와 역할에 따라 달라짐 | 계획 승인·주간 리뷰는 우선 기존 경로를 대조한다. 비로그인 `/family/` 요청은 `/my-nuvia`로 이동했다. 로그인 후 제공 범위는 확인이 남았다 |
-| 진로·성인 LAB과 강점 스토리보드 | 별도 진로 LAB·성인 LAB·스토리보드 코드와 기존 LAB 수신 출처 | 기존 출처·링크를 보존한다. 새로운 LAB TO LIFE 연동은 후속 범위다 |
+| 진로·성인 LAB 활동카드와 강점 스토리보드 | 청소년 진로 조사 및 성인 직무 조사에서 PLANNER로 연결하는 기존 카드 흐름과 LAB 출처 | 조사·카드 생성 로직과 ID·출처·권한·저장을 유지하고, 새 플래너의 연령별 진입·카드 생성 동선·이어서 확인 및 실행 화면에 연결한다. 신규 LAB TO LIFE 확장은 후속 범위다 |
 
 ### 주요 소스 위치
 
@@ -31,7 +31,7 @@
 - 결과지·수신함은 `docs/ROUTE_DESTINATION_CONTRACT.md`, NUVIA의 `apps/shell/src/app/programs/planner/report-activity/page.tsx`, `apps/shell/src/lib/lab-inbox.ts`, `apps/planner/src/integration/labInbox.ts`와 서비스별 권한 계약을 따른다.
 - 상담·교안 LAB은 `apps/shell/src/components/bluebird/CounselorPanel.tsx`, `apps/shell/src/lib/approved-counseling-activity.ts`, `apps/shell/src/app/api/counseling/parent-approval/route.ts`, `lab-lesson/artifacts/teacher-lesson-lab/src/App.tsx`, `apps/shell/src/app/api/lesson/planner/route.ts`를 참조한다. 공개 교안 LAB은 비로그인 요청에서 별도 진입 화면으로 이동했다.
 - 보호자·가족은 `apps/shell/src/app/my-nuvia/page.tsx`, `apps/shell/src/components/parent/ParentNuviaShell.tsx`, `apps/shell/src/lib/family-gateway.ts`, `family/artifacts/my-nuvia/src/App.tsx`, `family/artifacts/my-nuvia/src/pages/planner.tsx`, `family/artifacts/api-server/src/routes/nuvia.ts`를 참조한다.
-- 진로·성인 LAB과 스토리보드 소스는 `lab-career/`, `lab-company/`, `career/`에 있다.
+- 청소년은 `lab-career/artifacts/career-lab/src/pages/planner.tsx`의 연결된 활동카드와 출처를, 성인은 `lab-company/artifacts/dcas-lab/src/lib/planner-handoff.ts` 및 `lab-company/artifacts/api-server/src/lib/nuvia-planner-adapter.ts`의 전달 경계를 먼저 대조한다. 스토리보드 소스는 `career/`에 있다. 각 연령의 기존 원본 진입 → 조사 → 카드 생성 → PLANNER 표시·실행 → 새로고침·재접속, 같은 카드 재전달 시 중복 방지를 새 UI에서 별도로 검증한다.
 
 ## 보호자 알림과 휴대폰 푸시
 
