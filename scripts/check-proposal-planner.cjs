@@ -19,6 +19,8 @@ try{const context=await browser.newContext();await context.route('**/*',r=>/\.mp
   assert.equal(await page.locator('#heroPromoVideo').evaluate(v=>v.paused),true);
   const langs=await page.locator('#langSelect option').evaluateAll(xs=>xs.map(x=>x.value));assert.equal(langs.length,15);
   for(const lang of langs){await page.selectOption('#langSelect',lang);
+   const languageBox=await page.locator('#langSelect').boundingBox();
+   assert.ok(languageBox&&languageBox.height>=44&&languageBox.width>=44&&languageBox.x>=0&&languageBox.x+languageBox.width<=width+1,lang+' language selector touch area '+width);
    for(const section of ['home','school','brainmap','biz']){await page.evaluate(s=>show(s,{instant:true}),section);const state=await page.evaluate(()=>{
     const visible=x=>!!x.getClientRects().length;
     const qa=runI18nQA(document.documentElement.lang);
