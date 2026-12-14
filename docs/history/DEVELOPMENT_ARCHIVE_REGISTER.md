@@ -15,7 +15,50 @@
 | `FeelGood_Mac_Development_20261207-214321.zip` | 31338101 | `73021448de776e1610c20091789671cb23870242b68baaeecafd3d867db11248` |
 | `FeelGood_Mac_Development_20261207-214645.zip` | 31342345 | `a36ce9e3191d0a6dc742a72023d530e9c6a8ae5836f1023757d6be025df86d0a` |
 
-ZIP 6개를 Drive에서 다시 조회해 파일 크기, SHA-256, 소유자 권한을 확인했다. Windows의 이전 Mac 전달 작업용 압축 해제 사본은 ZIP과 파일 단위로 대조했다.
+ZIP 6개를 Drive에서 다시 조회해 파일 크기, SHA-256, 소유자 권한을 확인했다. Windows의 이전 Mac 전달 작업용 압축 해제 사본은 ZIP과 파일 단위로 대조했다. 보관 목록을 GitHub에서 조회한 뒤 Windows 로컬 사본을 정리했다.
+
+### 분할 보관한 이전 개발 백업
+
+아래 ZIP 두 개는 Drive에 조각으로 보관한다. 회사 보관 폴더에서 필요한 조각을 모두 같은 폴더에 받는다. 조각별 Drive 파일 크기와 SHA-256을 원본 조각과 확인했고, 조각을 순서대로 이어 붙인 결과의 SHA-256이 기존 ZIP과 일치했다.
+
+| 복구할 ZIP | 조각 수 | 복구 ZIP 크기 | 복구 ZIP SHA-256 |
+| --- | ---: | ---: | --- |
+| `feelgood-app-source.zip` | 3 | 298152259 | `5c52c5a7bec8656e8156fdf9699885b4e97e51337e686625c00e968083a37cf8` |
+| `feelgood-app-imac-source.zip` | 5 | 429521612 | `8f0ccda26132202cfd459bb8d54832463e7d35a3e41097f6da2e76bc3867e154` |
+
+```powershell
+# 내려받은 조각이 있는 폴더에서 실행한다.
+$archive = 'feelgood-app-source.zip'
+$count = 3
+# iMac 백업은 'feelgood-app-imac-source.zip' 및 5로 변경한다.
+$parts = @(1..$count | ForEach-Object {
+    (Resolve-Path -LiteralPath ('{0}.part{1:D2}' -f $archive, $_) -ErrorAction Stop).ProviderPath
+})
+$destination = [IO.File]::Open((Join-Path (Get-Location) $archive), [IO.FileMode]::CreateNew)
+try {
+    foreach ($part in $parts) {
+        $inputFile = [IO.File]::OpenRead($part)
+        try { $inputFile.CopyTo($destination) } finally { $inputFile.Dispose() }
+    }
+} finally {
+    $destination.Dispose()
+}
+Get-FileHash -Algorithm SHA256 -LiteralPath $archive
+```
+
+위 표의 SHA-256과 맞는 경우에만 압축을 푼다.
+
+| Drive 파일명 | 바이트 | 조각 SHA-256 |
+| --- | ---: | --- |
+| `feelgood-app-source.zip.part01` | 99614720 | `6e83c1b923cb0adba3f40b65b86a9fd8b927583a8f791e5fad41a576d037fba4` |
+| `feelgood-app-source.zip.part02` | 99614720 | `00d9f44960a8f9e7df14ec2ca1a82822b19826ea01019f03ec279e6fefb08368` |
+| `feelgood-app-source.zip.part03` | 98922819 | `f6d87a3f003c7677e3100b69ec00556b1653c2e5c3e4ce2fb316dd765370517d` |
+| `feelgood-app-imac-source.zip.part01` | 99614720 | `dc597a3047ab1928c5d65f6d5ca3e286f21c924aa03dd87aa9a67d3925e49671` |
+| `feelgood-app-imac-source.zip.part02` | 99614720 | `b3b380725695b44feff635971dd92f168741eed868690210c9e6c38b40d4c554` |
+| `feelgood-app-imac-source.zip.part03` | 99614720 | `9999712cf37758c2894aab0120340b0d634a9f9f30c850dabda6fd29d0673f97` |
+| `feelgood-app-imac-source.zip.part04` | 99614720 | `af6ef09eae41eb6aeceb392dfd31b7db4d0d0b4e6e96560d8ffe5b2f958d34fc` |
+| `feelgood-app-imac-source.zip.part05` | 31062732 | `796d88a5f49097eb7bb71f879cfbb2d7859211975b81ba132f522536b86523f1` |
+
 
 ## 기존 보관본
 
