@@ -68,3 +68,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath $archive
 ## 로컬 정리 기준
 
 현재 개발 중인 소스와 실행 환경을 C에 둔다. 비활성 자료의 보관 위치, 복구 방법, 해시 또는 Git 커밋을 이 목록에 기록하고 보관본 검증을 마친 뒤 로컬 중복 사본을 삭제한다. 보존 여부가 확인되지 않은 원본, 로컬에만 있는 Git 이력, 결과지 원본과 학생 기록은 보호된 보관 경로가 확인될 때까지 유지한다.
+
+## 재생성 가능한 개발 파일 정리
+
+2026-12-14. 공개 npm 레지스트리에서 다시 받을 수 있는 Yarn·npm 다운로드 캐시, 이전 검수용 Gradle 생성 캐시, 소속관리자 2026-12-07 검수용 `node_modules`를 C에서 정리했다. 검수 작업의 소스와 로그, `pnpm-lock.yaml`, `package-lock.json`은 보존했다. 같은 검수가 다시 필요하면 보존한 프로젝트에서 당시 사용한 패키지 관리자와 잠금 파일로 의존성을 설치한다.
+
+이전 검수용 Temurin JDK 17.0.21.1+2와 Gradle 7.3 설치 사본은 현재 남겨 둔 설치본과 각각 492개, 234개 파일의 SHA-256을 대조한 뒤 정리했다. 설치본을 다시 받아야 할 경우 제조사 릴리스를 사용한다. [Temurin 설치본](https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.zip) · [Gradle 배포 파일과 체크섬](https://gradle.org/release-checksums/)
+
+추가 정리에서 삭제를 확인한 파일은 86,118개, 파일 크기 합계는 2,170,181,380바이트다. Git 이력 백업은 양방향 동기화 폴더에 있어 보존했다.
