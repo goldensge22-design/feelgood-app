@@ -110,3 +110,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath $archive
 | `FeelGood_NUVIA_Youth_Walkthrough_EN_v5.mp4` | 1329150 | [GitHub 원본](https://github.com/goldensge22-design/feelgood-app/blob/8a07c32094c16cb878571da014139894e95b6cc7/proposal/videos/FeelGood_NUVIA_Youth_Walkthrough_EN_v5.mp4) | `a2b3fcf819b8bb49bb4006c8237ef5783245f6c0098f459b1d7865a727b28c04` |
 
 위 25개 C 사본은 삭제 후 경로가 남아 있지 않음을 확인했다. 합계는 582,134,147바이트다. 별도로 이전 격리 검수의 Gradle 생성 캐시와 재다운로드할 수 있는 Gradle·Microsoft JDK 설치 압축본 664,164,814바이트를 정리했다. 설치를 다시 받아야 할 때는 제조사에서 같은 버전을 받는다. 현재 실행 중인 검수 환경의 설치본과 Gradle 캐시는 보존했다. [Gradle 7.3](https://downloads.gradle.org/distributions/gradle-7.3-bin.zip) · [Microsoft JDK 17.0.21.1](https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-windows-x64.zip)
+
+## 2026-12-15 이전 Mac 이전 작업용 로컬 사본
+
+2026-12-07 Windows에서 iMac으로 옮길 때 만든 Downloads의 별도 작업 사본을 이전 자료 보관 대상으로 확인했다. 위 회사 Google Drive의 `feelgood-app-imac-source.zip` 조각 5개를 다시 조회해 크기·SHA-256·소유자 권한을 대조했다. 복구 ZIP의 SHA-256은 `8f0ccda26132202cfd459bb8d54832463e7d35a3e41097f6da2e76bc3867e154`이다. 위 분할 ZIP 복구 절차로 다시 합친 뒤 빈 위치에 푼다.
+
+이전 당시의 파일별 SHA-256 명세와 일치한 로컬 일반 파일 697개, 466,346,648바이트를 확인했다. 원본 명세의 SHA-256은 `8ac7c07c3a26486457d9e9000eefb5bf5139e363a9d65cabb225c6713c5744d5`이며 현재 개발 저장소와 옛 사본의 Git 메타데이터는 정리 범위에서 제외했다.
