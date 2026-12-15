@@ -116,3 +116,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath $archive
 2026-12-07 Windows에서 iMac으로 옮길 때 만든 Downloads의 별도 작업 사본을 이전 자료 보관 대상으로 확인했다. 위 회사 Google Drive의 `feelgood-app-imac-source.zip` 조각 5개를 다시 조회해 크기·SHA-256·소유자 권한을 대조했다. 복구 ZIP의 SHA-256은 `8f0ccda26132202cfd459bb8d54832463e7d35a3e41097f6da2e76bc3867e154`이다. 위 분할 ZIP 복구 절차로 다시 합친 뒤 빈 위치에 푼다.
 
 이전 당시의 파일별 SHA-256 명세와 일치한 로컬 일반 파일 697개, 466,346,648바이트를 확인했다. 원본 명세의 SHA-256은 `8ac7c07c3a26486457d9e9000eefb5bf5139e363a9d65cabb225c6713c5744d5`이며 현재 개발 저장소와 옛 사본의 Git 메타데이터는 정리 범위에서 제외했다.
+
+C 드라이브에서 일반 파일 668개, 466,273,043바이트의 삭제를 확인했다. Windows에서 읽기 전용으로 표시된 소량의 사본과 옛 저장소의 Git 메타데이터는 보존했다. 회사 Drive의 백업과 다른 기기의 동기화 설정도 유지했다.
