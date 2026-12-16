@@ -932,3 +932,5 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 ## 2026-12-17 MySQL 검수 환경의 정적 개발 라이브러리
 
 이전 임시 검수 환경에 남은 SDK의 `lib/mysqlclient.lib`, `lib/mysqlservices.lib`, `lib/libmysql.lib`는 [MySQL 8.4.13.1 Windows 공식 ZIP](https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.1-winx64.zip)에서 원래 이름과 경로로 복원할 수 있다. 공식 서버의 ZIP 항목을 읽어 각 파일의 SHA-256과 크기를 C 사본과 대조했다. 세 파일의 합계는 79,341,966바이트다.
+
+복원 검증 후 임시 SDK의 정적 라이브러리 세 파일을 C에서 제거했다. MySQL 서버 실행 파일과 검수 데이터가 기존 경로에 남아 있음을 확인했다. 재생성 가능한 3일 이상 지난 Node 컴파일 캐시 1,923개(19,792,204바이트)도 제거했다.
