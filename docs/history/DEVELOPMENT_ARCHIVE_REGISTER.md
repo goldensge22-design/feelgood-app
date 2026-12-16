@@ -1043,3 +1043,13 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 12월 7일 홍보 이미지 96개(231,632,720바이트)의 C 사본을 삭제했다. 기존 OneDrive의 오래된 자료 10개(58,903,333바이트)도 파일 식별자와 동기화 상태를 유지한 채 온라인 전용으로 전환됐다.
 
 사용자가 이전 플래너 검수 폴더의 C 사본을 정리했다. 해당 폴더의 동기화 제외, 원래 경로와 휴지통에 사본이 없다는 점을 확인했다. 확인한 대표 동기화 파일은 원격 인덱스에 남아 있었다. 두 복원 파일은 회사 비공개 Drive에 보존돼 있다.
+
+## 2026-12-17 12월 7일 홍보 이미지 검수용 렌더링 보관
+
+이전 검수 이미지 38개를 회사 비공개 Drive의 ZIP에 보관했다. 각 ZIP의 `RESTORE-MANIFEST.json`에는 원래 경로와 파일별 SHA-256이 들어 있다.
+
+| ZIP | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [feelgood-20261207-campaign-rendered-qa-part-1.zip](https://drive.google.com/file/d/1n14OjZ2t4b8Fp5L0aSASlh-ewFlJgqJR/view?usp=drivesdk) | 51249808 | `4cd0764ebab4c75596fbc6416e1c2f333d9942feaf98bda3923d3a93802d1503` |
+| [feelgood-20261207-campaign-rendered-qa-part-2.zip](https://drive.google.com/file/d/19UZmGN6wd0vc86ByE47oZ6_vVJ0KQHQV/view?usp=drivesdk) | 51160627 | `3722d3136f0c2ac359cd309fd05c5fcd5b1f277619ef2494dfd143e9b16aeb53` |
+| [feelgood-20261207-campaign-rendered-qa-part-3.zip](https://drive.google.com/file/d/18vCfKuM1O-fAzTmlXKEMaaRJTR5RkzQL/view?usp=drivesdk) | 48792282 | `b738772fb627cf66a60fe004cc9a89d2eebfa8b00f21b76dfa71039f49fd3432` |
