@@ -1087,5 +1087,6 @@ window.LANG["zh-TW"] = {
   "pl26_screen_reading": "閱讀後寫一句自己的想法",
   "pl26_screen_museum": "記錄日常實踐的我的博物館",
   "pl26_screen_month": "回顧一個月的實踐",
-  "pl26_sample": "程式畫面 · 虛構活動範例"
+  "pl26_sample": "程式畫面 · 虛構活動範例",
+  "pl26_screen_time": "自己安排活動時間"
 };

@@ -1087,5 +1087,6 @@ window.LANG.ko = {
   "pl26_screen_reading": "독서 후 내 생각 한 줄",
   "pl26_screen_museum": "실천을 남기는 나의 박물관",
   "pl26_screen_month": "한 달의 실천 돌아보기",
-  "pl26_sample": "프로그램 화면 · 가상 활동 예시"
+  "pl26_sample": "프로그램 화면 · 가상 활동 예시",
+  "pl26_screen_time": "활동 시간을 직접 정하기"
 };

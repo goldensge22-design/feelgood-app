@@ -1087,5 +1087,6 @@ window.LANG["fr"] = {
   "pl26_screen_reading": "Une pensée après ma lecture",
   "pl26_screen_museum": "Mon musée des efforts quotidiens",
   "pl26_screen_month": "Revenir sur un mois de pratique",
-  "pl26_sample": "Écrans du programme · exemples d’activités fictives"
+  "pl26_sample": "Écrans du programme · exemples d’activités fictives",
+  "pl26_screen_time": "Choisir soi-même l’heure de l’activité"
 };

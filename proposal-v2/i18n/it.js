@@ -1087,5 +1087,6 @@ window.LANG["it"] = {
   "pl26_screen_reading": "Un mio pensiero dopo la lettura",
   "pl26_screen_museum": "Il mio museo degli impegni quotidiani",
   "pl26_screen_month": "Ripercorrere un mese di attività",
-  "pl26_sample": "Schermate del programma · esempi di attività immaginarie"
+  "pl26_sample": "Schermate del programma · esempi di attività immaginarie",
+  "pl26_screen_time": "Scegliere personalmente l’orario dell’attività"
 };

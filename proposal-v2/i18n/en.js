@@ -1087,5 +1087,6 @@ window.LANG.en = {
   "pl26_screen_reading": "One line of my thoughts after reading",
   "pl26_screen_museum": "My museum of everyday efforts",
   "pl26_screen_month": "Reflecting on a month of action",
-  "pl26_sample": "Program screens · fictional activity examples"
+  "pl26_sample": "Program screens · fictional activity examples",
+  "pl26_screen_time": "Choose the activity time yourself"
 };

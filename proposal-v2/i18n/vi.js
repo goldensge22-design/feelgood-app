@@ -1087,5 +1087,6 @@ window.LANG["vi"] = {
   "pl26_screen_reading": "Một dòng suy nghĩ sau khi đọc",
   "pl26_screen_museum": "Bảo tàng lưu giữ nỗ lực của tôi",
   "pl26_screen_month": "Nhìn lại một tháng thực hiện",
-  "pl26_sample": "Màn hình chương trình · Ví dụ hoạt động giả định"
+  "pl26_sample": "Màn hình chương trình · Ví dụ hoạt động giả định",
+  "pl26_screen_time": "Tự chọn thời gian hoạt động"
 };

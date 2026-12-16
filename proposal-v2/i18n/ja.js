@@ -1087,5 +1087,6 @@ window.LANG["ja"] = {
   "pl26_screen_reading": "読書の後に、自分の考えを一行",
   "pl26_screen_museum": "実践を残す自分のミュージアム",
   "pl26_screen_month": "一か月の実践を振り返る",
-  "pl26_sample": "プログラム画面 · 架空の活動例"
+  "pl26_sample": "プログラム画面 · 架空の活動例",
+  "pl26_screen_time": "活動の時間を自分で決める"
 };

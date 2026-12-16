@@ -1087,5 +1087,6 @@ window.LANG["az"] = {
   "pl26_screen_reading": "Oxuduqdan sonra bir sətir fikrim",
   "pl26_screen_museum": "Gündəlik səylərimi saxlayan muzeyim",
   "pl26_screen_month": "Bir aylıq fəaliyyətə nəzər salmaq",
-  "pl26_sample": "Proqram ekranları · uydurma fəaliyyət nümunələri"
+  "pl26_sample": "Proqram ekranları · uydurma fəaliyyət nümunələri",
+  "pl26_screen_time": "Fəaliyyətin vaxtını özünüz seçin"
 };
