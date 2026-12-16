@@ -602,3 +602,16 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 | --- | ---: | --- |
 | [encoder_model_quantized.onnx](https://huggingface.co/Xenova/m2m100_418M/resolve/9c374f0b7aca709787cea97b047bfbbd1559d177/onnx/encoder_model_quantized.onnx) | 287856370 | `13a94e354a9140764eb81102d77d3ec6952d796e6f113c651eeb3c3443da0386` |
 | [decoder_model_merged_quantized.onnx](https://huggingface.co/Xenova/m2m100_418M/resolve/9c374f0b7aca709787cea97b047bfbbd1559d177/onnx/decoder_model_merged_quantized.onnx) | 344128178 | `007654bcabb6cea6fd3bde34ce933137b431330b3755781145d7b6906270b45a` |
+
+## 2026-12-16 NUVIA 말레이어 검수용 CTranslate2 모델 보관
+
+회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14` → `NUVIA 말레이어 QA 오프라인 번역 모델 2026-12-08`에 보관했다. 이전 말레이어 검수에서 사용한 오프라인 모델의 네 파일이다. 회사 Drive에서 크기·SHA-256과 비공개 상태를 대조했다. 상위의 검수 로그와 실행 스크립트는 기존 위치에 보존한다.
+
+복원하려면 네 파일을 함께 내려받아 각각의 해시를 대조한 뒤, NUVIA 작업 폴더 아래 `.qa/nuvia-multilang-release-9867532/.qa/malay-10-verify/ct2-pilot/model`에 둔다. C의 동기화 제외는 이 네 경로에만 적용한다.
+
+| 파일 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| `model.bin` | 2950208329 | `77b9fd9ab97c1259d07089b5f854393dad81bc5fb5647d3f9a5d101c94f40daa` |
+| `config.json` | 224 | `90fb54962455a4e0a0bc7235c0f063d7e46d9c1a1ae003af8059809abd6aeece` |
+| `shared_vocabulary.json` | 5477099 | `c327551ce3ca6efc7b437e11a267f79979893332dda8a1d146e2c950815193f8` |
+| `spiece.model` | 4427844 | `ef11ac9a22c7503492f56d48dce53be20e339b63605983e9f27d2cd0e0f3922c` |
