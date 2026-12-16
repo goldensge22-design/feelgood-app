@@ -407,3 +407,126 @@ C 드라이브에서 일반 파일 668개, 466,273,043바이트의 삭제를 확
 - [opencv-contrib-python 5.1.0.95](https://files.pythonhosted.org/packages/08/25/44cfef9bed5a9ff04ef607c8958cd0849dcbfe14731705dc6846806e1e69/opencv_contrib_python-5.1.0.95-cp37-abi3-win_amd64.whl) · `opencv_contrib_python-5.1.0.95-cp37-abi3-win_amd64.whl` · SHA-256 `327eb8c6399eb4bf71868c8fc0431c3b984bb444962d5ed958656d8c7b4bdbf6`
 - [pillow 13.0.0](https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl) · `pillow-13.0.0-cp312-cp312-win_amd64.whl` · SHA-256 `ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b`
 - [imageio-ffmpeg 0.8.2](https://files.pythonhosted.org/packages/d9/07/73b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd/imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl) · `imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl` · SHA-256 `c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7`
+
+## 2026-12-16 NUVIA 이전 미리보기 이미지 중복 정리
+
+후속 빌드나 소스가 보존된 이전 검수용 임시 미리보기 14곳의 이미지 1,274개를 정리했다. 삭제 파일은 [NUVIA GitHub 보관 커밋](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/89e86dbaae2630579390ac5f84ecb104b4252a47/apps/shell/public/planner-account/assets/nuvia) 및 남겨 둔 작업 사본과 SHA-256이 일치했다. 소스, 후속 빌드, 검수 결과와 로그를 보존했다. 삭제된 이미지가 필요한 경우 GitHub의 대응 파일을 이전 검수 폴더의 같은 이미지 상대 경로에 복원한다.
+
+오래된 파일 보기 임시 사본은 SHA-256이 동일한 로컬 사본을 한 벌씩 유지하고 중복 8개를 정리했다. 전체 삭제는 1,282개, 1,179,241,535바이트다.
+
+<details>
+<summary>이전 미리보기와 후속 사본</summary>
+
+- `account-history-candidate` (91개), 후속 사본 `account-history-after`
+- `activity-goal-release-build` (91개), 후속 사본 `activity-goal-final-build`
+- `activity-partial-save-build` (91개), 후속 사본 `activity-partial-save-recovery-build`
+- `approved-recommendations-candidate` (91개), 후속 사본 `after-approved-cards`
+- `compact-dialogs-build` (91개), 후속 사본 `compact-dialogs-final`
+- `daily-reading-note-build` (91개), 후속 사본 `daily-reading-note-final`
+- `followup-integration-build` (91개), 후속 사본 `followup-integration`
+- `homework-time-controls-candidate` (91개), 후속 사본 `timing-controls-source`
+- `mission-detail-candidate` (91개), 후속 사본 `mission-detail-source`
+- `museum-depth-preview` (91개), 후속 사본 `museum-wall-final`
+- `museum-wall-preview` (91개), 후속 사본 `museum-wall-final`
+- `prepared-homework-candidate` (91개), 후속 사본 `prepared-homework-final`
+- `reading-curation-build` (91개), 후속 사본 `reading-curation-final`
+- `today-suggestions-build` (91개), 후속 사본 `today-suggestions-final`
+
+</details>
+
+<details>
+<summary>이미지별 GitHub 복구 경로</summary>
+
+- `assets/nuvia/activities/adult-deep-work.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/adult-deep-work.webp` · SHA-256 `0c6cc58c3357a15f40246560d6a161e531a1aaacc49854d873a36aca7a3b9abf`
+- `assets/nuvia/activities/adult-fitness.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/adult-fitness.webp` · SHA-256 `92b87dca5e504962be29655a77d258b72a7208aad5d5d07e8fc60225df64161d`
+- `assets/nuvia/activities/adult-household.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/adult-household.webp` · SHA-256 `cc645c0f4ca53af3c141e24cd1deb25ede2f46364cd607186d3edfa4da7723cd`
+- `assets/nuvia/activities/adult-meeting.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/adult-meeting.webp` · SHA-256 `7eb495b2c0f86586a4a83826fc463bf01630827cfbdab5e718548c0d15a9ab0a`
+- `assets/nuvia/activities/art-palette.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/art-palette.webp` · SHA-256 `a8aed08edff81b39cfe7e3f10347b9a58f417c2705dc69b141b7533292805a5e`
+- `assets/nuvia/activities/english-speech.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/english-speech.webp` · SHA-256 `dff205c943f5d32ae6cc2c6e08e668cbbc684977f7a247b9c02482ef7fec4657`
+- `assets/nuvia/activities/exercise-rope.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/exercise-rope.webp` · SHA-256 `accc097db976c3d600ac399026f745039073d1624c9817d7fc2dfff838ce5cc2`
+- `assets/nuvia/activities/math-notebook.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/math-notebook.webp` · SHA-256 `fe7c5ea56237fc9321b9186b9679c70a92a4346cef60b7541b9a744c1ba1758a`
+- `assets/nuvia/activities/piano-practice.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/piano-practice.webp` · SHA-256 `c1d6ca92a59fdcd203408035dd73c6135149dd5e0ad6b5451a8885a85e643c36`
+- `assets/nuvia/activities/reading-book.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/reading-book.webp` · SHA-256 `b057c6e25f8324f03d16e512d2b76beece18b20662eb48ec92daf4e0b98b0d89`
+- `assets/nuvia/activities/rest-mug.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/rest-mug.webp` · SHA-256 `fc7fdadad8aac8594f1ef0a8e84b1da4188045fd1e5f2fd2b8fb6de69eb5838f`
+- `assets/nuvia/activities/study-backpack.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/study-backpack.webp` · SHA-256 `87326a8c2695ca894ebf18594f6178cb53449966fabb150d89e409dfb6813b8f`
+- `assets/nuvia/activities/teen-music.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/teen-music.webp` · SHA-256 `b4f3fbffcdd2c59c8bd79c7abde0947576b88064a8d0b046b9fac203885a1654`
+- `assets/nuvia/activities/teen-sport.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/teen-sport.webp` · SHA-256 `c9a637437877527eb2133bb4dceea5e45702db6dee81d88654108e7b140d636c`
+- `assets/nuvia/activities/teen-study.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/teen-study.webp` · SHA-256 `34ddcf30e5ad7d48924f10673cc450fa69d8355e38aed9b94e884cd11d984552`
+- `assets/nuvia/activities/teen-travel.webp` → `apps/shell/public/planner-account/assets/nuvia/activities/teen-travel.webp` · SHA-256 `fbdb0afa2e10e5a5714705f4b432df8d4f1c5d8dee08208748eaa43fd629bf5e`
+- `assets/nuvia/galleries/achievement-nano-empty-shelves.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/achievement-nano-empty-shelves.webp` · SHA-256 `9368fddc28ec63bd8314a3348ae49a57f1ae892186e03a6cd56e71d9a81e7b65`
+- `assets/nuvia/galleries/achievement-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/achievement-nano-primary.webp` · SHA-256 `b5dbc7a7cdf06e4991af0e4f116dafad45becc1b313dbd54c34ef74824d629b9`
+- `assets/nuvia/galleries/achievement.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/achievement.webp` · SHA-256 `00d0b135378a916b9d490bfb5f5736c643d69415a8ffc1cb2ffb8acedefd1665`
+- `assets/nuvia/galleries/depth-review/reading.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/depth-review/reading.webp` · SHA-256 `87e58323634dbcb956fa94dcc5c55dd7fdba59b6e007a31182073f356c8dde4d`
+- `assets/nuvia/galleries/depth-review/strategy.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/depth-review/strategy.webp` · SHA-256 `66eea48dfe64e6059449446dc9df36d3189112172b0e66cafb01e78ca1618eeb`
+- `assets/nuvia/galleries/growth-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/growth-nano-primary.webp` · SHA-256 `cf85c67e5035cddb19cddba7c9b8316dda897029435a4692a5cb4f6bbfc840cd`
+- `assets/nuvia/galleries/growth-nano-revised.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/growth-nano-revised.webp` · SHA-256 `5580334e415870801830aaf03ca84588f33bb9021780a4d3d24f5cca634f7d57`
+- `assets/nuvia/galleries/growth.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/growth.webp` · SHA-256 `f8e6b6a39d31ccbf61b2105a52f14623c07555435db927cb79d8eda93d340d31`
+- `assets/nuvia/galleries/health-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/health-nano-primary.webp` · SHA-256 `c459de3a6eb8ba995f37b0adc6027b44e9574bf4fe58e3179340ee0029210b48`
+- `assets/nuvia/galleries/health-nano-revised.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/health-nano-revised.webp` · SHA-256 `4284eaf989091a155f71db64543aa1e4530ee8f0619913b2ff84f4a4c524fa37`
+- `assets/nuvia/galleries/health.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/health.webp` · SHA-256 `458512baf77ac1af500b2bb20260665a1c294c1e329dde7a2926acc6a1aed420`
+- `assets/nuvia/galleries/learning-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/learning-nano-primary.webp` · SHA-256 `43e01e54166438034f81cbf2b0d03d6111ee5fc2a7eb1b3d77612961f475d4cd`
+- `assets/nuvia/galleries/learning-nano-revised.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/learning-nano-revised.webp` · SHA-256 `28fcf8186291724db40d2d36acae9c6fd58160f0cb9a54fccef5fa0b89a84adc`
+- `assets/nuvia/galleries/learning.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/learning.webp` · SHA-256 `08dd613b609820fa0fe8c619dafe32ba61696b68e6225720b3566eb176e9993c`
+- `assets/nuvia/galleries/lobby-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/lobby-nano-primary.webp` · SHA-256 `8c3cc3420d4398d92ed2493938d962df8047f5ec980e794618e917c08c419eb6`
+- `assets/nuvia/galleries/lobby.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/lobby.webp` · SHA-256 `97ed8189bf5fc7806b8fcf855e60a2d1553b0de3b317ebdfb40082721b3c7406`
+- `assets/nuvia/galleries/memories-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/memories-nano-primary.webp` · SHA-256 `58c130e14ef0ed10df560b95caf75107e12fdebacd4ab6df386972e817df3ec7`
+- `assets/nuvia/galleries/memories.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/memories.webp` · SHA-256 `e64b87cc6d26bd5c0549ac73311e094130109ff10465cc34a426253683ac7644`
+- `assets/nuvia/galleries/museum-nano-front-open.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/museum-nano-front-open.webp` · SHA-256 `82ab4d3361843ff78324e2ab2561fbc856b5fd4655b54f8a59c58d24c89e5c21`
+- `assets/nuvia/galleries/museum-nano-front.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/museum-nano-front.webp` · SHA-256 `a7f50a125e02c7c082bf7ad7f4f7f3b17962fba3750dfe1dce7b8f4310cab60f`
+- `assets/nuvia/galleries/reading-nano-empty-shelves.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/reading-nano-empty-shelves.webp` · SHA-256 `bac3d6899569a87f974ebb0c308728d66fa92e05315e3dd1f2e69714fcac3bf4`
+- `assets/nuvia/galleries/reading-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/reading-nano-primary.webp` · SHA-256 `372ca6b605af3c04d72707540a1a020f328cafeb0c8aea9e20a228b65873ed48`
+- `assets/nuvia/galleries/reading.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/reading.webp` · SHA-256 `c75fba098aa9c8a84ccf25f487863bca90f52249c54b0fe59027db904ea736d7`
+- `assets/nuvia/galleries/strategy-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/strategy-nano-primary.webp` · SHA-256 `f9c8d951517c53907325a911cb044ae3af48838091152c472d88c7d1d5e7fab8`
+- `assets/nuvia/galleries/strategy.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/strategy.webp` · SHA-256 `f8c4c6710393757031b5fb48f97232ee869345f9a63f0e57cde5440d26b6e806`
+- `assets/nuvia/galleries/talent-nano-primary.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/talent-nano-primary.webp` · SHA-256 `cfd952ab0f6c69ae4dc5bdd50cbb66c19abbcc9fb960a4a8ce3248ad07fc389d`
+- `assets/nuvia/galleries/talent-nano-revised.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/talent-nano-revised.webp` · SHA-256 `c39bf7cb6ccd7d634f01f7e9ea4cc2ee5b73fce4418828cef849c416547f968b`
+- `assets/nuvia/galleries/talent.webp` → `apps/shell/public/planner-account/assets/nuvia/galleries/talent.webp` · SHA-256 `cfee8fdfd3c3e31169e17ffa242ae2d539c9633b1f025516aa4fb524bf071f94`
+- `assets/nuvia/objects/check-scroll.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/check-scroll.webp` · SHA-256 `1b761397fe2f6df695111c6414c7631f9f45d33cf506208b67de189d8ee59d6c`
+- `assets/nuvia/objects/focus-lens.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/focus-lens.webp` · SHA-256 `b7e1f825c69040244948a400e63ffd9bdc84263543e266c1767ecc431206c4c2`
+- `assets/nuvia/objects/plan-compass.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/plan-compass.webp` · SHA-256 `22eac0fc8b5c46de06fdca892e42849aefd290c061bac30ad40b3a13454dc519`
+- `assets/nuvia/objects/recover-crystal.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/recover-crystal.webp` · SHA-256 `61e78074b3f5f4e2b764099047efc6cd52e029fc3b00b6f7a89d9fdcdb448910`
+- `assets/nuvia/objects/start-key-nano-clean.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/start-key-nano-clean.webp` · SHA-256 `46b25f9d515eea8a6dfd7261efe13c407609e76649552fb84a14c859b9850836`
+- `assets/nuvia/objects/start-key.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/start-key.webp` · SHA-256 `41673f753134c35da4ca27ccf86e41790149fa7057a7376e7974569b7419ec19`
+- `assets/nuvia/objects/time-hourglass.webp` → `apps/shell/public/planner-account/assets/nuvia/objects/time-hourglass.webp` · SHA-256 `a7b3d460bc142be3b29295b9348857785eda7d4972181d47551270c82a3648e5`
+- `assets/nuvia/profiles/a-focus.webp` → `apps/shell/public/planner-account/assets/nuvia/profiles/a-focus.webp` · SHA-256 `3c60ed305594cd849e5ece20f359244dd26d0eb331409b3112f679cd040d472c`
+- `assets/nuvia/profiles/p-plan.webp` → `apps/shell/public/planner-account/assets/nuvia/profiles/p-plan.webp` · SHA-256 `332e0e1a0205089003a88f14ead198fd236a890762f27c91e31cd4f5e730bd1d`
+- `assets/nuvia/profiles/q-steps.webp` → `apps/shell/public/planner-account/assets/nuvia/profiles/q-steps.webp` · SHA-256 `9e95e4660fc6c503333708522a5ebf849e50ea42df79e34ae6aa3b48582a86b6`
+- `assets/nuvia/profiles/s-connections.webp` → `apps/shell/public/planner-account/assets/nuvia/profiles/s-connections.webp` · SHA-256 `69cdd5702adcb5cb2c1c28b464d96d2539e205a9f308d39f1e737672497323aa`
+- `assets/nuvia/scenes/a-schedule-board-nano.jpg` → `apps/shell/public/planner-account/assets/nuvia/scenes/a-schedule-board-nano.jpg` · SHA-256 `018fe0fbf3100f224bf40985b756f9f32382ff0028499033a75e8dc1d7b3ab20`
+- `assets/nuvia/scenes/adult-a-focus-room-1530x2720.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/adult-a-focus-room-1530x2720.webp` · SHA-256 `fc003ef3c9c020562b9d288c0108081d13e8062d050dc2f4f62f5f6e1f3b925d`
+- `assets/nuvia/scenes/adult-my-day-room-1530x2720.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/adult-my-day-room-1530x2720.webp` · SHA-256 `3dd79710bf6c3cc3089312c2693a06695ba9adf8702d26a056d04646345bb582`
+- `assets/nuvia/scenes/elementary-a-focus-room-1530x2720.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/elementary-a-focus-room-1530x2720.webp` · SHA-256 `f4a1064919ca1899ffb99e4ba4ff6009c7718e587954ce7ecb7461a8a86fbe59`
+- `assets/nuvia/scenes/elementary-my-day-room-1530x2720.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/elementary-my-day-room-1530x2720.webp` · SHA-256 `677dfd09b712a60406e428cc23fdee6df5e4fe8599671ea5a1526716b9c46c62`
+- `assets/nuvia/scenes/first-week-world-nano-banana.jpg` → `apps/shell/public/planner-account/assets/nuvia/scenes/first-week-world-nano-banana.jpg` · SHA-256 `392d1462225ba3daf3c703b67fa448d8f32808f342183e37e1aa710a9eb3337d`
+- `assets/nuvia/scenes/home-entry-2p5d.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/home-entry-2p5d.webp` · SHA-256 `d07169dbc6a2b50d5dc43bdc492cea478d4e6e2dfb5f91d97401cceaa3c1258b`
+- `assets/nuvia/scenes/map-plinth.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/map-plinth.webp` · SHA-256 `c11148748474e6410f88bf706a0c7e143327ee9a9ee39ac97b3bbdd7ea6801a6`
+- `assets/nuvia/scenes/museum-stage.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/museum-stage.webp` · SHA-256 `b1c30851c53e63a4bb4bade9d25bdbeb33ac926a152a57a10cbfcb76fc1264bd`
+- `assets/nuvia/scenes/nano-banana-s-world-map.jpg` → `apps/shell/public/planner-account/assets/nuvia/scenes/nano-banana-s-world-map.jpg` · SHA-256 `2eb82355ff8c8b70d3a13dc34db7c5a5acde88cb197ba81a454bd8698d006f7c`
+- `assets/nuvia/scenes/teen-a-focus-room-1530x2720.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/teen-a-focus-room-1530x2720.webp` · SHA-256 `1bd42c1433206c5e0996d4d3072511842e67e30dd04b3466739b0a15f59e5565`
+- `assets/nuvia/scenes/teen-my-day-room-1530x2720.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/teen-my-day-room-1530x2720.webp` · SHA-256 `7738352574dc4397942ad3d3983584c81524ec87847a3a43a2ce43371f8875f0`
+- `assets/nuvia/scenes/today-space-nano-banana-map.webp` → `apps/shell/public/planner-account/assets/nuvia/scenes/today-space-nano-banana-map.webp` · SHA-256 `c16b453f60be7b003d52e88cab7b0d8c7e76ffa725ca1fe4ae636b565afdf7ec`
+- `assets/nuvia/surfaces/bar-wide-ivory.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/bar-wide-ivory.webp` · SHA-256 `5431fdad72d22474f6fd472adf2e966ec7773e893fa84f3f4ad8c8a227f53a74`
+- `assets/nuvia/surfaces/btn-angled-apricot.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-angled-apricot.webp` · SHA-256 `ec5ae726f652b54c62b24dd4365c3e59a5fdfece5bdd8f951447c623789ea229`
+- `assets/nuvia/surfaces/btn-angled-blue.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-angled-blue.webp` · SHA-256 `68f12f6cc6eedb2a7b3d2dfda23222347c13b6f0d32111bb69d8f91cb7a8c21b`
+- `assets/nuvia/surfaces/btn-angled-ivory.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-angled-ivory.webp` · SHA-256 `2e5be58d41a012a0fefa7760e19e91789eca280138e1f4fd560331bad14133b8`
+- `assets/nuvia/surfaces/btn-angled-sage.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-angled-sage.webp` · SHA-256 `a218c62ea54361374446ed8383e24c4b95d4e61acf6474ac8fe42c9b5c796c30`
+- `assets/nuvia/surfaces/btn-angled-slate.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-angled-slate.webp` · SHA-256 `e4b22d95b8863cacfdb5067f18b2a02bf5f227b861b3ca687ff8426af21e5709`
+- `assets/nuvia/surfaces/btn-apricot.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-apricot.webp` · SHA-256 `437aabc611ab9a127b133a35be59e24a145a7886fdfae5ac5c79a3bfd9362c7b`
+- `assets/nuvia/surfaces/btn-disabled-stone.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-disabled-stone.webp` · SHA-256 `4b9f4f42d5fa280e4cf651e9ff3b6f81a6d7451b418451e812122ea940322943`
+- `assets/nuvia/surfaces/btn-feelgood-blue-soft.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-feelgood-blue-soft.webp` · SHA-256 `26ce76130a4fe6f6c9a870bca25b46d005db83164d8dbe62876adcb7d1829584`
+- `assets/nuvia/surfaces/btn-feelgood-slate.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-feelgood-slate.webp` · SHA-256 `49814b7e5d8de5e6b660f6a486a1ebadcedb89ef4cbc0aa2fc95d763c6a3c9a0`
+- `assets/nuvia/surfaces/btn-ivory.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-ivory.webp` · SHA-256 `a9718e49c1960f54b32ad13236624b1decf4f8fb1371cf22907a5b54c788905f`
+- `assets/nuvia/surfaces/btn-sage.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/btn-sage.webp` · SHA-256 `1a466831c99be9b91e1385178037f924c3310ebb3f1f53fdea190b356c3bbee2`
+- `assets/nuvia/surfaces/chip-ivory-blue.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/chip-ivory-blue.webp` · SHA-256 `d2f4b8a12a84a7c750e269e83375ae3a66549dcdfa33947d08f8116da1d1879b`
+- `assets/nuvia/surfaces/chip-ivory-square.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/chip-ivory-square.webp` · SHA-256 `4035fae187c7fd9ea2b76e253b0c0acbadb0a8ad36e92befbb53949518ab244a`
+- `assets/nuvia/surfaces/panel-tall-ivory.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/panel-tall-ivory.webp` · SHA-256 `489ac8395c1dd2dd66ae9676544301cb104aa74710ad66d3dfd7ab227786d5c3`
+- `assets/nuvia/surfaces/reading-activity-popup-front.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/reading-activity-popup-front.webp` · SHA-256 `38f57272343a54b373dc365444c5e421f95dc7dd5d0a2ee8bfa102df90217a0e`
+- `assets/nuvia/surfaces/weekday-fri-slate.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-fri-slate.webp` · SHA-256 `6a194ca81aa21f0c84923e0b669edb25a03aa3b7bb1530e9e8774f3f7b11369d`
+- `assets/nuvia/surfaces/weekday-mon-blue.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-mon-blue.webp` · SHA-256 `dc439bfb6ec7a9013f18e881f54b4b49d3da9527d9304fb655c705a362f6d02f`
+- `assets/nuvia/surfaces/weekday-sat-pink.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-sat-pink.webp` · SHA-256 `6700c9ed9ee2b327d303e2d6ce342b9fe44d10a80ef35ac4c259c0f3440bac01`
+- `assets/nuvia/surfaces/weekday-sun-ivory.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-sun-ivory.webp` · SHA-256 `9584ddce0f5544ec2064b814eda1ffff1a68b2f40f49d48fe4eb41b2f43f5c75`
+- `assets/nuvia/surfaces/weekday-thu-lavender.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-thu-lavender.webp` · SHA-256 `4438d4fa76b8a78cdc60c6fa012d1338ad76603a6fedb906882ac0f8534f7c57`
+- `assets/nuvia/surfaces/weekday-tue-apricot.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-tue-apricot.webp` · SHA-256 `ece4b6c5ffaed46b5f1be05c0a3c32223faaa3f226f6371fee948a45c9999069`
+- `assets/nuvia/surfaces/weekday-wed-sage.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-wed-sage.webp` · SHA-256 `5f13fa5b3df1eefba6843d764f343587fc4127b07284828a6f85c86e7558f260`
+
+</details>
