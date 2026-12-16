@@ -733,3 +733,16 @@ C의 플래너 작업 저장소를 대조했다. 로컬 브랜치·태그의 끝
 Windows의 회사 자료 폴더 `OneDrive/필굿`에서 수정 후 30일 이상 지났고, 공급자 동기화가 완료됐으며, 미동기화 수정이 없고 오프라인 상시 보관으로 고정되지 않은 파일 30개를 온라인 전용으로 전환했다. 각 파일의 OneDrive ID, 크기, 동기화 상태가 그대로이며 C에 내려받은 데이터가 0바이트임을 확인했다. 합계 364489183바이트의 로컬 데이터가 제거됐다.
 
 대표 이미지 1개는 온라인 전용 상태에서 읽어 원격 주문형 복원을 확인한 뒤 다시 온라인 전용으로 돌렸다. 원격 위치는 회사 자료를 보관하던 OneDrive의 동일한 폴더와 파일명이다. 개인 식별 가능 파일명이 담긴 세부 대장은 Windows 검수 기록에만 남겼다. [Microsoft OneDrive 주문형 파일 안내](https://learn.microsoft.com/en-us/onedrive/files-on-demand-windows)
+
+## 2026-12-17 플래너 지도 개발본 클라우드 복원
+
+| 항목 | 확인한 위치와 값 |
+| --- | --- |
+| 회사 비공개 GitHub 개발본 | [codex/cloud-check-planner-map-20261217](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/codex/cloud-check-planner-map-20261217) |
+| 로컬과 일치하는 소스 | `4d433a6de4830094398b2cb0b32fdb1f8587e3dc`, Git 트리 `db7fc5dcb63564f4ac832affec4a4fedbacc936f` |
+| 클라우드 실행 경로 | `FEELGOOD-Co-LTD/nuvia`의 위 버전 → npm 워크스페이스 `@nuvia/planner` 및 `@nuvia/shell` |
+| 실행·재접속 증거 | [독립 GitHub Actions 클라우드 실행](https://github.com/FEELGOOD-Co-LTD/nuvia/actions/runs/49828501669) |
+
+독립 클라우드에서 npm 패키지 206개를 15초에 설치했다. 플래너와 셸 빌드가 통과했고, 브라우저 1280px와 360px에서 접속과 새로고침에 성공했다. 계정 플래너의 HTML 및 지도 JS·CSS는 소스에 저장된 파일과 일치했다. 이 검증에는 운영 서비스나 계정, 운영 DB 접속을 포함하지 않았다. 기존 Codex Cloud `nuvia` 환경의 기본 시작 브랜치는 유지했다.
+
+Windows의 약 212MB `apps/shell/.next` 재생성 근거를 확인했다. C 사본 삭제 명령은 실행 정책에서 차단됐다. `node_modules`는 별도 NUVIA 작업 폴더와 연결돼 있어 해당 공용 설치 위치를 그대로 유지한다.
