@@ -160,3 +160,11 @@ C 드라이브에서 일반 파일 668개, 466,273,043바이트의 삭제를 확
 이전 릴리스의 공개 npm 레지스트리 다운로드 캐시 472개와 구버전 Node.js 24.22.3 컴파일 캐시 1,876개를 정리했다. npm 패키지는 공개 레지스트리에서 다시 받을 수 있으며 기존 릴리스 패키지와 로그를 보존했다. Node.js 컴파일 캐시는 런타임이 재생성하며 현재 24.24.0 캐시를 보존했다. [Node.js 공식 문서](https://nodejs.org/api/module.html#module-compile-cache)
 
 총 2,667개, 245,947,936바이트를 삭제했다. 현재 개발 저장소와 작업 중인 검수 사본은 보존했다.
+
+## 2026-12-16 백엔드 검수용 Gradle 사본 추가 정리
+
+실행 중인 Java·Gradle 작업이 없고 최근 쓰기가 없는 것을 확인했다. 사용자 공용 Gradle의 재생성 가능한 캐시 1,360개와 종료된 격리 검수의 Gradle 생성 캐시 및 컴파일 분석 파일 1,258개를 정리했다. 빌드 도구와 검수의 소스·로그·결과물은 보존했다. [Gradle 캐시 안내](https://docs.gradle.org/current/userguide/directory_layout.html)
+
+격리 검수용 Gradle 7.3 배포 ZIP은 공식 SHA-256과 대조했다. ZIP 내부 파일 234개와 남겨 둔 설치본의 SHA-256이 모두 일치해 내려받기용 ZIP 한 개를 정리했다. [Gradle 7.3 배포본](https://downloads.gradle.org/distributions/gradle-7.3-bin.zip) · [공식 체크섬](https://gradle.org/release-checksums/#7.3)
+
+격리 검수의 다운로드 캐시는 공용 `.gradle/caches/modules-2/files-2.1`에 같은 상대 경로와 SHA-256을 가진 파일 1,460개를 확인해 격리 사본만 정리했다. 필요한 경우 공용 캐시에서 같은 상대 경로로 복구할 수 있다. 일치하는 사본을 확인하지 못한 8개와 현재 개발본은 보존했다. 합계 4,079개, 1,236,094,678바이트를 삭제했다.
