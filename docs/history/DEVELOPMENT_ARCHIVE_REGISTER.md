@@ -640,3 +640,17 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 클라우드에서 `npm ci --no-audit --no-fund --workspace @nuvia/planner`로 개발 의존성을 설치했고 약 6초가 걸렸다. `npm run build --workspace @nuvia/planner`가 성공했다. `./node_modules/.bin/vite apps/planner --config apps/planner/vite.config.ts --host 127.0.0.1 --port 5173 --strictPort`로 실행했고, Chromium에서 HTTP 200과 중학생 예시 결과 표시를 두 번 확인했다. 운영 계정과 DB를 사용하는 검증은 범위에 포함되지 않았다. 점검 서버 세션은 이후 끊겼으므로 접속 시 서버 실행 상태를 확인한다.
 
 설정은 Codex Cloud 환경 목록에서 재선택 가능하다. C의 플래너 개발 작업본 브랜치는 `codex/planner-activity-timer-20261122`이며, 클라우드 데모에서 확인한 커밋과 다르다. 해당 작업본에는 미커밋 변경이 있어 C에서 보존했다. 실제 개발본을 전환하려면 이 변경의 반영 여부, 의존성, 독립 실행 및 새 접속을 검증하고 C의 중복 사본 정리 근거를 갱신한다.
+
+## 2026-12-16 NUVIA 플래너 현재 개발본 복원
+
+| 항목 | 복원 위치와 확인 결과 |
+| --- | --- |
+| 개발 브랜치 | [codex/planner-cloud-cutover-20261216](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/codex/planner-cloud-cutover-20261216) |
+| C 작업본과 대조한 소스 | [b075b445c611a94470e4b52e7b899257de040a31](https://github.com/FEELGOOD-Co-LTD/nuvia/commit/b075b445c611a94470e4b52e7b899257de040a31) |
+| 복원 경로 | Codex Cloud `nuvia` → `/workspace/nuvia` → `apps/planner` |
+| 실행 근거 | [클라우드 빌드와 Chromium 재접속 확인](https://github.com/FEELGOOD-Co-LTD/nuvia/actions/runs/49813767194) |
+| 재접속 확인 범위 | 서버를 다시 실행하고 독립 브라우저 컨텍스트 두 개에서 `/planner/` 접속·새로고침 및 표시 확인, 1280px와 360px에서 각각 HTTP 200 두 번 |
+
+기존 로컬 브랜치의 작업 시작점 `9fea4ca6e1fc20ee7b298105afecd1f73413f1a7` 위에 미커밋 변경 8개를 그대로 보존했다. 기존 개발 브랜치의 별도 최신 커밋에는 이 복구본을 합치지 않았다. 새 브랜치의 후속 커밋에는 검증용 GitHub Actions 설정만 포함된다. 검증은 운영 DB와 계정을 사용하는 QA 범위를 제외하고 실행했다. 제품 동작과 규칙을 바꾸는 작업은 수행하지 않았다.
+
+C의 `apps/planner/dist`와 `apps/planner/node_modules`는 클라우드 빌드·설치로 재생성이 확인됐다. 로컬 삭제 명령이 실행 정책에서 차단되어 두 폴더는 남아 있다. 전체 로컬 저장소의 별도 Git 참조와 다른 프로그램의 생성 자료는 개별 검증이 필요하다.
