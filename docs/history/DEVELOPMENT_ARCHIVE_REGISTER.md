@@ -1012,3 +1012,15 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 ## 2026-12-17 이전 말레이어 검수용 Temurin JDK 소스 압축본
 
 `output/report-malay-20261207/tools/jdk/jdk-17.0.21.1+2/lib/src.zip`은 [회사 비공개 Drive 원본](https://drive.google.com/file/d/1qBcg3kUabKqKiQzWF2SoXHcKIOVuSmSl/view?usp=drivesdk)에서 복원할 수 있다. 크기는 50,971,694바이트이며 SHA-256은 `30b17ab61c33f3d2792691591cd3b9fef91429b93e38cf31806b196223d52f81`다. 실행과 컴파일에 쓰는 JDK 파일은 기존 경로에 둔다.
+
+검수용 JDK의 `src.zip` C 사본을 삭제한 후 같은 경로의 `java --version`과 `javac --version`이 기존과 동일하게 실행되는 것을 확인했다.
+
+## 2026-12-17 12월 6일 홍보 이미지 이전본
+
+이전 홍보 이미지 60개의 복원 위치다. 각 ZIP을 열면 `RESTORE-MANIFEST.json`에 원래 상대 경로와 이미지별 SHA-256이 있다. 회사 비공개 Drive에서 내려받고 아래 ZIP의 해시를 확인한 후 이미지를 필요한 경로에 복원한다.
+
+| ZIP | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [feelgood-social-20261206-images-part-1.zip](https://drive.google.com/file/d/1cPVv2e3t4WoKHfa8TbpVLSxXadwT4asf/view?usp=drivesdk) | 51534520 | `4409e338c2feec02b5dd909b61529d1acfbe198f7b127b7a1fa34b0dc95aa0e5` |
+| [feelgood-social-20261206-images-part-2.zip](https://drive.google.com/file/d/1eMA1nP3RqSwDhNlkkwY_8Fpkz9_ANeee/view?usp=drivesdk) | 49429361 | `7fd1018235c8701a7bdd0c212e0de8db7d5bd6c4a7c20eabf4cae5066150381d` |
+| [feelgood-social-20261206-images-part-3.zip](https://drive.google.com/file/d/1132aYbygJm3mG-uwUfaJozaI72nsAiKm/view?usp=drivesdk) | 48079976 | `f38055ddeeee1b5ee6eb489546e78140e18e3fcd22a99e70d9c63880f546a161` |
