@@ -815,3 +815,9 @@ Claude Desktop 임시 `Claude.msix`도 공식 배포본과 일치한 사본만 �
 | [planner-activity-writing-fix-history.bundle](https://drive.google.com/file/d/1M-6b9uSIF513obnJEnoxc_fDs-g96iQ8/view) | 182029396 | `3a44de7fd482c891630a73cb047bf6ad79c9898bee419418584f91b565bfbffc` |
 
 복구하려면 해당 파일을 내려받아 해시를 대조한 뒤 별도의 폴더에 `git clone --mirror <bundle> <복구폴더>`를 실행한다. 현재 작업 중인 Git 저장소와 `node_modules` 등의 의존성은 이 복구본 정리 범위에 포함되지 않는다.
+
+두 복구본의 Drive 해시를 재확인하고, Syncthing의 이 PC에만 두 정확한 경로를 동기화 제외로 등록한 뒤 C 사본을 삭제했다. 삭제 후 로컬 동기화 인덱스에서 두 경로 모두 삭제 전파 표시가 없는 상태를 확인했다. 체크아웃과 활성 Git 객체는 유지했다.
+
+## 2026-12-17 K-PASS 이전 음성 도구 OneDrive 공간 정리
+
+이전 음성 도구 `KPASS_VoiceGenerator.exe`는 OneDrive 회사 자료 `필굿/필굿/바탕 화면/KPASS Voice Generator`에서 그대로 연다. 동기화가 끝났고 이전 30일간 수정되지 않은 파일임을 확인한 뒤 온라인 전용으로 전환했다. 파일 ID와 크기 173362731바이트가 같고 클라우드 동기화 상태가 유지됐으며 C에 기록된 파일 내용은 0바이트다. 이 PC에서 다시 사용할 때 OneDrive가 파일을 가져온다. [OneDrive 주문형 파일 안내](https://learn.microsoft.com/en-us/onedrive/files-on-demand-windows)
