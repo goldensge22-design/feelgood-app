@@ -880,3 +880,22 @@ Drive와 로컬의 SHA-256을 다시 대조한 뒤 C에 있던 전달용 PNG 36�
 ## 2026-12-17 이전 D-CAS 검수 의존성 OneDrive 공간 정리
 
 OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB` 안에서 `nuvia`, `nuvia-kids-review`, `student-lab`의 이전 `node_modules`·패키지 캐시 파일 2,378개를 온라인 전용으로 전환했다. OneDrive에서 수정이 모두 동기화됐고 최근 14일간 수정되지 않았으며 오프라인 고정이 없는 파일만 적용했다. 전환 뒤 각 파일의 OneDrive ID·원래 크기·동기화 상태가 같고 로컬 데이터 크기가 0바이트인 것을 확인했다. 같은 경로에서 다시 열면 OneDrive로부터 내려받는다. 제거한 로컬 파일 내용은 523064097바이트다. Git 객체, 인증·환경 설정, 결과 자료, 원본 소스는 대상에 포함하지 않았다. [OneDrive 주문형 파일 안내](https://learn.microsoft.com/en-us/onedrive/files-on-demand-windows)
+
+## 2026-12-17 D-CAS 이전 안내영상 출력본 보관
+
+회사 비공개 Drive의 `개발 종료본 보관 2026-12-14` → [D-CAS 이전 안내영상 출력본 2026-11-29](https://drive.google.com/drive/folders/1hkju7JlHfHN7yEYizDK0qsAbhTqfttCR)에 2026-11-29 청소년·성인 제작 출력본 8개를 보관했다. 회사 Drive에서 비공개 상태, 바이트 수, SHA-256과 위치를 재확인했다. 복원할 때는 해시를 확인한 뒤 `output/b2c-ai-necessity-review-20261128` 아래에 같은 이름으로 둔다. 제작 기록, 음원, 작업 중인 영상 및 운영 게시 상태는 보존한다.
+
+| 파일 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [DCAS_adult_Jessi_ElevenLabs_Studio.mp4](https://drive.google.com/file/d/15yiXTHIorIOoalTglBfDQs_aCKui86MW/view) | 62344244 | `0f913879fc6cbcd8143edb0c99787141455ff3b070fd6a1bdc98c8a7177e18a0` |
+| [DCAS_adult_Jessi_오른쪽확대_ElevenLabs_최종.mp4](https://drive.google.com/file/d/1Vt4zSRrWMkCOOOrD841vItZIPHGxOBFC/view) | 53855594 | `b1783d9c911b46df05e9b2a4c8a3ad9294ed9e55693b19a2f683cf11040997fc` |
+| [DCAS_adult_Jessi_키워드_ElevenLabs_완성본.mp4](https://drive.google.com/file/d/1pX478SXzmNpjKntLJUSOSx955bdKKFjU/view) | 51844096 | `378ab7729d5a97f7fc85538d80a0fba2621fb33e42084b8f0caa55819921ca29` |
+| [DCAS_teen_Jessi_ElevenLabs_Studio.mp4](https://drive.google.com/file/d/1tBT7XsYkh4v9WPrVd2LZMv9CM9i0DF65/view) | 49203671 | `8cdfc63a920894045b8f3e78a5f592524598b2050c5cf9bb9d32063139ffe2f0` |
+| [DCAS_teen_Jessi_오른쪽확대_ElevenLabs_최종.mp4](https://drive.google.com/file/d/1EVq0hjdJsMO5kvSXWTGATi_Gkk7DlEVq/view) | 44756961 | `fe367ea3aa3883222203c4132525ca6109cce04b69216460ec42952c45dd40b9` |
+| [DCAS_teen_Jessi_키워드_ElevenLabs_완성본.mp4](https://drive.google.com/file/d/1Izdimq1QFzyNmddw3esFd2LtKIsKqhLu/view) | 41897056 | `94d695801ce71af9ddc0c0ec0463c38193953907b107bb7221555c41cf8f96b6` |
+| [DCAS_adult_Jessi_카드연결_완성본.mp4](https://drive.google.com/file/d/1SOzj8-uWB-OcCxP5domwlUQ9-Xgo9Zyx/view) | 31753925 | `575951d761c22f8cc01b968549a87d4bb51cb003dfa16d2d16258a4e0831a685` |
+| [DCAS_teen_Jessi_카드연결_완성본.mp4](https://drive.google.com/file/d/1bmbKNV2OlGHqX6yYyxRInxQ5TQg5U_aH/view) | 27336832 | `ee922dad47dce69f9142aa17d6f280be5d8f9c4016373b8d096dfe17d9648cb8` |
+
+## 2026-12-17 이전 D-CAS 직무 목록 OneDrive 공간 정리
+
+OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에서 20일 이상 수정되지 않은 지식, 기술, 역량 분류 목록 9개를 온라인 전용으로 전환했다. 기존 OneDrive 파일 ID, 크기, 동기화 상태를 확인했고 C에 저장된 내용 131296760바이트가 제거됐다. 기존 OneDrive 경로에서 다시 열어 복원한다. 별도 검수 사례, 학습자 투영 자료 및 Git 파일은 이번 범위에서 보존했다.
