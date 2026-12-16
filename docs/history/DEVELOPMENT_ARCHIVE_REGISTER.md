@@ -176,3 +176,234 @@ C 드라이브에서 일반 파일 668개, 466,273,043바이트의 삭제를 확
 이전 결과지 언어 검수용 백엔드의 원격 브랜치 `codex/report-malay-20261207`에서 커밋 `ffe2da4dc60c6acb10f7b093eaba20452707d382`를 확인했다. 격리 Gradle 의존성 사본 중 1,460개는 공용 `.gradle/caches/modules-2/files-2.1`의 상대 경로와 SHA-256이 일치했다. 해당 중복 사본과 재생성 가능한 컴파일 캐시 8개를 삭제했다. 검수 PDF·렌더·테스트 결과, 그리고 일치 사본을 확인하지 못한 의존성 5개를 보존했다.
 
 이전 격리 검수에서 공개 npm 레지스트리만 사용한 다운로드 캐시 1,712개를 추가로 정리했다. npm 설치 패키지와 검수 로그를 보존했다. 전체 삭제는 5,665개, 1,139,819,085바이트다.
+
+## 2026-12-16 GitHub 보관 자료와 이전 영상 제작 도구 중복 정리
+
+예전 홍보·회의 자료의 C 사본 177개를 GitHub 원격 커밋의 같은 내용과 대조해 정리했다. 아래 목록은 C 사본 이름과 복구 경로를 보여준다. 경로가 같은 항목은 한 번만 표시했다. 작업 중인 홈 데모와 결과지 검수 기록은 보존했다. Google Drive에서 동일한 보관본을 확인하지 못한 이전 영상 3편 ZIP은 보존했다.
+
+이전 영상 제작용 Python 패키지에서 PyPI 배포 파일과 SHA-256이 일치한 대용량 파일 12개를 정리했다. 같은 배포 파일의 동일 버전을 해당 검수용 설치 경로에 다시 설치하면 복구할 수 있다. 제작 영상, 원본, 패키지 기록은 보존했다.
+
+공유 폴더에 있던 삭제 경로 185개는 다른 기기로 삭제가 전달되지 않도록 Windows PC의 Syncthing에서 개별 파일 경로만 동기화 제외에 추가했다. 기존 제외 항목을 보존하고 폴더 동기화를 재개했다. 동일 경로로 복원한 파일을 다른 기기와 다시 동기화할 때는 해당 경로의 제외 항목을 해제한다. [Syncthing 로컬 동기화 제외](https://docs.syncthing.net/users/ignoring.html)
+
+삭제가 확인된 파일은 189개, 805,717,963바이트다.
+
+<details>
+<summary>GitHub 원격 경로</summary>
+
+#### codex/um-gecc-meeting-20261203
+
+커밋 `3bd83d85bdf52c8deadfbc271028005ea2c55147`의 파일을 사용한다.
+
+- `Downloads/UM_GECC_20261203/UM_GECC_English.pdf` → `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Campus_Final.pdf`
+- `Downloads/UM_GECC_20261203/UM_GECC_English.pptx` → `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Campus_Final.pptx`
+- `Downloads/UM_GECC_20261203/UM_GECC_Korean.pptx` → `output/um-gecc-meeting-20261203/download-files/UM_GECC_Korean_Visual_Final.pptx`
+- `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Campus_Final.pptx`
+- `output/um-gecc-meeting-20261203/download-files/UM_GECC_Korean_Visual_Final.pptx`
+- `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Visual_Final.pptx`
+- `output/um-gecc-meeting-20261203/.reframe-build/UM_GECC_en_fonts.pptx` → `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Meeting_Ready2.pptx`
+- `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Meeting_Ready2.pptx`
+- `output/um-gecc-meeting-20261203/.reframe-build/UM_GECC_ko_fonts.pptx` → `output/um-gecc-meeting-20261203/download-files/UM_GECC_Korean_Meeting_Ready2.pptx`
+- `output/um-gecc-meeting-20261203/download-files/UM_GECC_Korean_Meeting_Ready2.pptx`
+- `output/um-gecc-meeting-20261203/assets/um-official-logo-reference.pdf`
+- `output/um-gecc-meeting-20261203/assets/brain-puzzle-cover.png`
+- `output/social-benchmark-20261201/digital-production-v2/career-en-02.png` → `output/um-gecc-meeting-20261203/assets/social-career-en-02.png`
+- `output/social-english-ui-fix-20261203/career-en-02.png` → `output/um-gecc-meeting-20261203/assets/social-career-en-02.png`
+- `output/um-gecc-meeting-20261203/assets/social-career-en-02.png`
+- `output/um-gecc-meeting-20261203/download-files/UM_GECC_English_Campus_Final.pdf`
+
+#### main
+
+커밋 `8a07c32094c16cb878571da014139894e95b6cc7`의 파일을 사용한다.
+
+- `Downloads/FeelGood_한국어_사용설명_제작자료/결과지_기업LAB_플래너_한국어_시연자료.mp4` → `proposal/videos/FeelGood_NUVIA_Adult_Walkthrough_KO_v4.mp4`
+- `output/um-gecc-meeting-20261203/assets/hanseo-career-camp-blurred.png` → `proposal/images/hanseo-career-camp-blurred.png`
+
+#### codex/ad-format-fix-20261204
+
+커밋 `9adf6cba2c12731efc72f4c23c3c5a50ce6a54b5`의 파일을 사용한다.
+
+- `output/ad-format-fix-20261204/parent-en-ad-1080x1920.png`
+- `output/ad-format-fix-20261204/parent-ko-ad-1080x1920.png`
+
+#### codex/social-publish-20261205
+
+커밋 `043a0fbcb1334fb675bad3ed55587738baf8ddf9`의 파일을 사용한다.
+
+- `output/social-publish-20261204/20261204-a-play-choice-en-03-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-ko-02-v2.png`
+- `output/social-publish-20261204/a-play-choice-ko-02.png` → `output/social-publish-20261204/20261204-a-play-choice-ko-02-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-en-06-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-ko-06-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-ko-03-v3.png`
+- `output/social-publish-20261204/20261204-a-play-choice-en-02-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-05-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-en-05-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-03-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-01.png`
+- `output/social-publish-20261204/b-decision-ko-01.png` → `output/social-publish-20261204/20261204-b-decision-ko-01.png`
+- `output/social-publish-20261204/20261204-a-play-choice-en-05-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-06-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-en-01-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-en-02-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-02-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-ko-05-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-02-v3.png`
+- `output/social-publish-20261204/20261204-a-play-choice-ko-04-v2.png`
+- `output/social-publish-20261204/20261204-a-play-choice-ko-01.png`
+- `output/social-publish-20261204/a-play-choice-ko-01.png` → `output/social-publish-20261204/20261204-a-play-choice-ko-01.png`
+- `output/social-publish-20261204/20261204-a-play-choice-en-04-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-en-03-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-en-06-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-en-01-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-ko-04-v2.png`
+- `output/social-publish-20261204/20261204-b-decision-en-04-v2.png`
+- `output/social-publish-20261204/20261204-b-blog-cover-1280x720.png`
+- `output/social-publish-20261204/20261204-a-blog-body-1280x720-v2.png`
+- `output/social-publish-20261204/20261204-a-blog-cover-1280x720.png`
+- `output/social-publish-20261204/20261204-b-blog-body-1280x720-v2.png`
+
+#### codex/social-english-ui-20261203
+
+커밋 `0594d06e9550014f0080a673d39a2e4128884adb`의 파일을 사용한다.
+
+- `output/social-english-ui-fix-20261203/parent-en-04-export.png` → `docs/marketing/assets/20261203-english-ui/parent-en-04-export.png`
+- `output/social-english-ui-fix-20261203/parent-en-05.png` → `docs/marketing/assets/20261203-english-ui/parent-en-05.png`
+- `output/social-english-ui-fix-20261203/career-en-03.png` → `docs/marketing/assets/20261203-english-ui/career-en-03.png`
+- `output/um-gecc-meeting-20261203/assets/social-career-en-03.png` → `docs/marketing/assets/20261203-english-ui/career-en-03.png`
+- `output/social-english-ui-fix-20261203/career-en-04.png` → `docs/marketing/assets/20261203-english-ui/career-en-04.png`
+- `output/um-gecc-meeting-20261203/assets/social-career-en-04.png` → `docs/marketing/assets/20261203-english-ui/career-en-04.png`
+
+#### codex/social-content-20261130
+
+커밋 `f3eb91e5adc19a38bc540e0ad20921dc666c3574`의 파일을 사용한다.
+
+- `output/social-design-preview-20261201/publish-cards/instagram-2/card-02.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-2/card-06.png`
+- `output/social-simple-20261201/approved-cards/parent-en/card-02.png`
+- `output/social-simple-20261201/approved-cards/parent-en/card-06.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-2/card-03.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-2/card-05.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-2/card-04.png`
+- `output/social-simple-20261201/approved-cards/parent-en/card-03.png`
+- `output/social-public-refinement-20261130/BLOG_CONTACT_SHEET.png`
+- `output/social-simple-20261201/approved-cards/parent-en/card-04.png`
+- `output/social-simple-20261201/approved-cards/parent-en/card-05.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-2/card-01.png`
+- `output/social-live-revision-20261130/photos/application-desk-complete.png`
+- `output/social-simple-20261201/approved-cards/essay-en/card-01.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-1/card-01.png`
+- `output/social-simple-20261201/approved-cards/parent-en/card-01.png`
+- `output/social-design-preview-20261201/images/blog-2-body.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-1/card-05.png`
+- `output/social-design-preview-20261201/images/instagram-2.png`
+- `output/social-simple-20261201/reference-preserved/parent-en-board.png`
+- `output/social-simple-20261201/approved-cards/essay-en/card-05.png`
+- `output/social-design-preview-20261201/images/blog-2-cover.png`
+- `output/b2c-marketing-20261130/early-talent-ai/hero.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-1/card-03.png`
+- `output/social-live-revision-20261130/photos/parent-journal-complete.png`
+- `output/social-simple-20261201/approved-cards/essay-en/card-03.png`
+- `output/social-benchmark-20261201/public-sample/parent-ko-en-preview.png`
+- `output/b2c-marketing-20261130/early-talent-ai/card-full-05.png`
+- `output/social-design-preview-20261201/images/blog-1-body.png`
+- `output/social-simple-20261201/reference-preserved/essay-en-board.png`
+- `output/social-public-refinement-20261130/instagram/my-path-ko/card-06.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-en/card-06.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-ko/card-06.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-ko/card-06.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-en/card-06.png`
+- `output/social-design-preview-20261201/images/instagram-1.png`
+- `output/b2c-marketing-20261130/early-talent-ai/card-full-02.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-en/card-01.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-ko/card-01.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-1/card-06.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/hero.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/hero.png` → `output/b2c-marketing-20261130/ai-cover-letter/hero.png`
+- `output/b2c-marketing-20261130/international-strengths-en/hero.png` → `output/b2c-marketing-20261130/ai-cover-letter/hero.png`
+- `output/social-simple-20261201/approved-cards/essay-en/card-06.png`
+- `output/social-design-preview-20261201/images/blog-1-cover.png`
+- `output/social-live-revision-20261130/photos/parent-activity-complete.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-1/card-04.png`
+- `output/social-design-preview-20261201/publish-cards/instagram-1/card-02.png`
+- `output/social-public-refinement-20261130/early-talent-ai-ko-contact.png`
+- `output/social-simple-20261201/approved-cards/essay-en/card-04.png`
+- `output/b2c-marketing-20261130/international-strengths-en/card-full-02.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/card-full-02.png`
+- `output/social-simple-20261201/approved-cards/essay-en/card-02.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/card-full-02.png`
+- `output/social-live-revision-20261130/photos/application-discussion-complete.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-en/card-02.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-ko/card-02.png`
+- `output/social-public-refinement-20261130/assets/early-talent-ai/cover.png`
+- `output/b2c-marketing-20261130/early-talent-ai/card-full-04.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-en/card-04.png`
+- `output/b2c-marketing-20261130/early-talent-ai/card-full-01.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-ko/card-04.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-en/card-03.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-en/card-02.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-ko/card-03.png`
+- `output/b2c-marketing-20261130/international-strengths-en/card-full-05.png`
+- `output/social-public-refinement-20261130/institution-cover-letter-en-contact.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-ko/card-03.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-en/card-05.png`
+- `output/social-public-refinement-20261130/instagram/my-path-ko/card-02.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-ko/card-02.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/card-full-05.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-ko/card-05.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/card-full-05.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-en/card-03.png`
+- `output/b2c-marketing-20261130/early-talent-ai/blog-cover.png`
+- `output/social-public-refinement-20261130/ai-cover-letter-ko-contact.png`
+- `output/b2c-marketing-20261130/my-path-blog/blog-cover.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-en/card-01.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-ko/card-01.png`
+- `output/b2c-marketing-20261130/international-strengths-en/card-full-04.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/card-full-04.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/card-full-04.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-en/card-03.png`
+- `output/social-public-refinement-20261130/instagram/my-path-ko/card-03.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-ko/card-03.png`
+- `output/b2c-marketing-20261130/early-talent-ai/card-full-03.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-ko/card-04.png`
+- `output/social-public-refinement-20261130/instagram/my-path-ko/card-04.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-en/card-04.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/card-full-01.png`
+- `output/b2c-marketing-20261130/international-strengths-en/card-full-01.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/card-full-01.png`
+- `output/b2c-marketing-20261130/early-talent-ai/card-full-06.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/blog-cover.png`
+- `output/b2c-marketing-20261130/international-strengths-en/blog-cover.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/blog-cover.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-en/card-05.png`
+- `output/social-public-refinement-20261130/assets/institution-cover-letter/cover.png`
+- `output/social-public-refinement-20261130/instagram/my-path-ko/card-05.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-ko/card-05.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-ko/card-06.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-en/card-06.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-en/card-01.png`
+- `output/social-public-refinement-20261130/instagram/institution-cover-letter-ko/card-01.png`
+- `output/social-public-refinement-20261130/instagram/my-path-ko/card-01.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-en/card-02.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-ko/card-02.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-en/card-05.png`
+- `output/social-public-refinement-20261130/instagram/early-talent-ai-ko/card-05.png`
+- `output/b2c-marketing-20261130/international-strengths-en/contact-sheet-full.png`
+- `output/b2c-marketing-20261130/international-strengths-en/card-full-06.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/card-full-06.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/card-full-06.png`
+- `output/b2c-marketing-20261130/international-strengths-en/card-full-03.png`
+- `output/b2c-marketing-20261130/institution-cover-letter/card-full-03.png`
+- `output/b2c-marketing-20261130/ai-cover-letter/card-full-03.png`
+- `output/social-live-revision-20261130/my-path-blog/blog-cover.png`
+- `output/social-public-refinement-20261130/instagram/ai-cover-letter-en/card-04.png`
+
+</details>
+
+### 이전 영상 제작 도구 복구용 배포 파일
+
+- [matplotlib 3.11.2](https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl) · `matplotlib-3.11.2-cp312-cp312-win_amd64.whl` · SHA-256 `c5c1c68ee401fc98271263410f0e5ce88285abacf7627132914e8adf3d70ff43`
+- [mediapipe 1.2.3](https://files.pythonhosted.org/packages/a8/b8/e1b66b6adc856a2af7b995d69ddebee73a0368b95f1f2361aed2cd6f9748/mediapipe-1.2.3-py3-none-win_amd64.whl) · `mediapipe-1.2.3-py3-none-win_amd64.whl` · SHA-256 `2e2ebc8ae2c11ae032753bc3cafad5142ef0b755448509122bc6c1442bd19676`
+- [numpy 2.5.5](https://files.pythonhosted.org/packages/d1/71/b1ce51834c21020d189332979d38ba7350eb6cd7ca8c8ec424a663b0ca6f/numpy-2.5.5-cp312-cp312-win_amd64.whl) · `numpy-2.5.5-cp312-cp312-win_amd64.whl` · SHA-256 `919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30`
+- [opencv-contrib-python 5.1.0.95](https://files.pythonhosted.org/packages/08/25/44cfef9bed5a9ff04ef607c8958cd0849dcbfe14731705dc6846806e1e69/opencv_contrib_python-5.1.0.95-cp37-abi3-win_amd64.whl) · `opencv_contrib_python-5.1.0.95-cp37-abi3-win_amd64.whl` · SHA-256 `327eb8c6399eb4bf71868c8fc0431c3b984bb444962d5ed958656d8c7b4bdbf6`
+- [pillow 13.0.0](https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl) · `pillow-13.0.0-cp312-cp312-win_amd64.whl` · SHA-256 `ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b`
+- [imageio-ffmpeg 0.8.2](https://files.pythonhosted.org/packages/d9/07/73b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd/imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl) · `imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl` · SHA-256 `c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7`
