@@ -955,3 +955,9 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 ## 2026-12-17 NUVIA 이전 Git 이력 보관
 
 [`nuvia-git-history.bundle`](https://drive.google.com/file/d/1yB2jK6RQovDHOHKVUWq6WICR7Ruu66xR/view?usp=drivesdk)을 회사 비공개 Drive에서 확인했다. 크기 56,531,338바이트, SHA-256 `fce2b7cbf6631cc5917b6a432966b4e01972b47d237492aa8dfaff12b4f6b4b3`다. 원본 번들 검증에서 의존 번들을 요구하지 않는 완전한 이력을 확인했으며 Drive가 계산한 SHA-256이 일치했다. 복원할 때 이 파일을 내려받아 해시를 확인한 후 Git bundle에서 브랜치를 읽는다.
+
+회사 Drive에 복원이 확인된 NUVIA 이력 번들의 C 사본이 삭제됐고, 로컬 동기화 인덱스에서 원격 삭제가 전파되지 않았음을 확인했다.
+
+## 2026-12-17 K-PASS 이전 검수 빌드 자산 복원
+
+이전 검수용 `build/` 폴더의 이미지·영상·PDF 166개(165,392,952바이트)는 [K-PASS Web의 원격 기준 커밋](https://github.com/FEELGOOD-Co-LTD/K-PASS_Web/commit/ee5181a76845ae0fa937f38586b683c911179e7a)의 `public/` 또는 `src/`에 있는 원본과 동일한 Git blob이다. 원격 `main`이 해당 커밋임을 조회해 확인했다. 기존 빌드 환경에서 해당 커밋을 빌드하면 배포 경로의 자산을 복원할 수 있다. 로컬 검증 대장에는 파일별 원본 대응 경로와 blob을 기록했다.
