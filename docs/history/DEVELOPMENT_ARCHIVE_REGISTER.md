@@ -615,3 +615,13 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 | `config.json` | 224 | `90fb54962455a4e0a0bc7235c0f063d7e46d9c1a1ae003af8059809abd6aeece` |
 | `shared_vocabulary.json` | 5477099 | `c327551ce3ca6efc7b437e11a267f79979893332dda8a1d146e2c950815193f8` |
 | `spiece.model` | 4427844 | `ef11ac9a22c7503492f56d48dce53be20e339b63605983e9f27d2cd0e0f3922c` |
+
+## 2026-12-16 FeelGood Git 이력 복구본 보관
+
+회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14` → `FeelGood Git 이력 복구본 2026-12-07`에 비공개로 보관했다. [복구본 다운로드](https://drive.google.com/file/d/1CHCIYJfy62ESFSXXO0_FaQPQS65MOth6/view)
+
+| 파일 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| `feelgood-git-history.bundle` | 2009241499 | `a275ed8523d8707a07da6c0329d2152aec24347683c74fca805236e1ad6d886f` |
+
+`git bundle verify`에 통과했고 이력 복원에 필요한 기존 저장소가 필요 없는 독립형 백업이다. 참조 150개를 포함하며, 그중 서로 다른 끝 커밋 5개는 확인한 GitHub 원격 브랜치에서 도달할 수 없었다. 복구할 때는 Drive 파일의 SHA-256을 대조한 뒤 별도 디렉터리에 `git clone --mirror <bundle> <복구폴더>`를 실행하고 `git show-ref`로 참조를 확인한다.
