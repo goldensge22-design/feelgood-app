@@ -578,3 +578,9 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 - 소스는 `FEELGOOD-Co-LTD/nuvia`의 `main`, 확인 커밋은 `c654012c59d2eedef96f11a740289ef7322d1f2a`다. 클라우드 작업 공간은 `/workspace/nuvia`, 대상은 `apps/planner`다.
 - Debian 13 x86_64, Node.js 24.22.3, npm 11.19.1을 실측했다. 설치 스크립트에는 `/workspace/.nuvia-planner-npm-cache` 캐시와 플래너 전용 설치·빌드·HTTP 확인을 기록했다. 구체적인 서버 실행과 재시작 절차는 환경의 시작 스킬에서 확인한다.
 - npm 설치 117개, TypeScript 검사와 Vite 빌드, `/planner/` HTTP 200, 브라우저의 중학생 예시 화면과 재접속 2회를 확인했다. 새 작업 선택은 확인했으며 새 작업에서의 설치 재실행은 별도 검증 범위다. 운영 환경과 로컬 미반영 작업은 유지했다.
+
+## 2026-12-16 NUVIA 클라우드 전환 후 C 정리
+
+- 회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14`에 `D-CAS_기업용_영어_완성본.mp4`를 개별 보관했다. 이전 전달본의 크기는 57942869바이트이고 SHA-256은 `80489c2e34d373f2d4f763c1a5ed53cc91c67da665b093f010bbe3d74199b377`이다. Drive에서 크기·해시와 비공개 상태를 확인했다.
+- 이전 K-PASS 운영 소스 검수 사본, 홈페이지 검수 사본, Replit 일회 검수 사본의 재설치 가능한 의존성 세 벌을 정리했다. 각 작업의 소스와 잠금 파일은 보존했다. K-PASS 운영 소스의 원격 기준은 [검수 기준 커밋](https://github.com/FEELGOOD-Co-LTD/K-PASS_Web/tree/ee5181a76845ae0fa937f38586b683c911179e7a)이다.
+- NUVIA 활성 개발본의 미반영 변경과 검수 증거를 보존했다. 이전 번역 검수 모델은 확인된 원격 사본과 보관 여유가 확보된 후에 정리한다.
