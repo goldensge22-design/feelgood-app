@@ -571,3 +571,10 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 ## 2026-12-16 D-CAS 기업용 한국어 영상 개별 보관
 
 회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14`에 `D-CAS_기업용_한국어_완성본.mp4`를 개별 보관했다. 이전 전달본이며, 파일 크기는 65835456바이트, SHA-256은 `3cc987d8bc41faa4555338750764cb3aea8dbd7ad3bb2843aaa72c08b255d964`이다. 원본과 Drive의 크기·SHA-256, 접근 제한을 대조했다. 회사 Drive에서 파일명으로 찾아 연다.
+
+## 2026-12-16 NUVIA PLANNER 클라우드 개발 환경
+
+- 위치는 Codex Cloud에서 비공개로 게시한 `nuvia` 환경이다. 새 Cloud 작업의 위치 선택 메뉴에 `nuvia`가 표시되고 선택되는 것을 확인했다.
+- 소스는 `FEELGOOD-Co-LTD/nuvia`의 `main`, 확인 커밋은 `c654012c59d2eedef96f11a740289ef7322d1f2a`다. 클라우드 작업 공간은 `/workspace/nuvia`, 대상은 `apps/planner`다.
+- Debian 13 x86_64, Node.js 24.22.3, npm 11.19.1을 실측했다. 설치 스크립트에는 `/workspace/.nuvia-planner-npm-cache` 캐시와 플래너 전용 설치·빌드·HTTP 확인을 기록했다. 구체적인 서버 실행과 재시작 절차는 환경의 시작 스킬에서 확인한다.
+- npm 설치 117개, TypeScript 검사와 Vite 빌드, `/planner/` HTTP 200, 브라우저의 중학생 예시 화면과 재접속 2회를 확인했다. 새 작업 선택은 확인했으며 새 작업에서의 설치 재실행은 별도 검증 범위다. 운영 환경과 로컬 미반영 작업은 유지했다.
