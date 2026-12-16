@@ -1039,3 +1039,7 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 | [feelgood-social-20261207-images-part-4.zip](https://drive.google.com/file/d/14WqfOkY9YmZd6LUElqoN1K5I9L7uhdyA/view?usp=drivesdk) | 42265885 | `8a3481b2406837b0c32f56a9ecddbba750ac8ec92fbc54b7e89ba5b095205d6c` |
 | [feelgood-social-20261207-images-part-5.zip](https://drive.google.com/file/d/1cmvva5F8OTLBGX6qxWZR8b4WfYaQCcwR/view?usp=drivesdk) | 42964311 | `a2a4faa79187f3d2e7f816bb261675735509ea244c0f74639aa851d83420e4bd` |
 | [feelgood-social-20261207-images-part-6.zip](https://drive.google.com/file/d/15Tf-5g_iNcPyqn6hC3FBMVMbzZ0cuuvq/view?usp=drivesdk) | 15471821 | `b5fcfa35e38f64ec534ea30ec3df512e9227d4e50ad59c070407c6927836f2a1` |
+
+12월 7일 홍보 이미지 96개(231,632,720바이트)의 C 사본을 삭제했다. 기존 OneDrive의 오래된 자료 10개(58,903,333바이트)도 파일 식별자와 동기화 상태를 유지한 채 온라인 전용으로 전환됐다.
+
+사용자가 이전 플래너 검수 폴더의 C 사본을 정리했다. 해당 폴더의 동기화 제외, 원래 경로와 휴지통에 사본이 없다는 점을 확인했다. 확인한 대표 동기화 파일은 원격 인덱스에 남아 있었다. 두 복원 파일은 회사 비공개 Drive에 보존돼 있다.
