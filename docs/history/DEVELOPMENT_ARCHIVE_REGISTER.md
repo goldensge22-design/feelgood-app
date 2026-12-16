@@ -975,3 +975,7 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 `planner-activity-writing-fix/nuvia-top5`의 기준 커밋은 `9fea4ca6e1fc20ee7b298105afecd1f73413f1a7`다. [회사 비공개 Drive의 전체 Git 이력 번들](https://drive.google.com/file/d/1M-6b9uSIF513obnJEnoxc_fDs-g96iQ8/view?usp=drivesdk)이 로컬에서 재생성한 Git 이력과 바이트 단위로 일치했다. 미커밋 파일 8개와 검수·빌드 파일을 포함한 411개는 [별도 복원 ZIP](https://drive.google.com/file/d/1JEhd-hRL3sPhTfbr6JuBgszENBQI2blA/view?usp=drivesdk)으로 보관했다. ZIP 크기는 14,440,158바이트, SHA-256은 `f0d23ecafb9db2bf937226b1c82800b544864cf542cb3666adfc631320590026`다. ZIP의 각 항목을 열어 원본 해시와 대조했고 Drive 해시도 일치했다.
 
 복원할 때는 Git 번들을 검증한 후 기준 커밋의 작업 폴더를 만든다. ZIP의 `WORKING-COPY-MANIFEST.json`에서 파일별 해시를 대조하고 `checkout/`의 내용을 같은 상대 경로로 그 작업 폴더에 덮어쓴다. 당시 변경은 스테이지에 올리지 않은 상태로 보존했다.
+
+이전 플래너 활동 검수 작업 폴더는 클라우드 보관을 검증했다. 로컬 삭제 명령이 자동 실행 정책에서 차단되어 C의 작업 폴더와 복원 ZIP 사본은 남아 있다.
+
+같은 D-CAS OneDrive 보관 위치에서 이전 검수 파일 3개(10,780,049바이트)의 로컬 데이터가 제거된 것을 추가 확인했다. 현재 정리의 C 목표는 전체 용량의 50% 이상 여유이며, 아직 미달이다.
