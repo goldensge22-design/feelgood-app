@@ -540,3 +540,13 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 공유 폴더에 있던 생성 사본과 캐시만 Windows PC의 Syncthing 로컬 동기화 제외에 추가한 뒤 정리했다. 기존 제외 규칙을 유지하고 두 폴더의 동기화를 재개했다. 운영 서버와 원격 Git 원본을 변경하지 않았다. 이전 영상 3편 ZIP에서는 중고등·성인 영상 2개의 GitHub 이전 커밋 보관을 확인했으며, 초등 영상의 동일한 보관본을 확인하지 못해 ZIP을 보존했다.
 
 합계 24,845개, 801,076,423바이트를 삭제했다.
+
+## 2026-12-16 원격 보관을 확인한 NUVIA 검수·릴리스 작업본 정리
+
+말레이어 설치 검수에 쓰인 로컬 작업본은 수정·미추적·무시 파일이 없는 상태였고, HEAD가 원격 검수 브랜치와 일치했다. [검수 커밋](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/0dddaaa600f4a483236b8094b38d1267c8a0bb4b)으로 복구할 수 있다. C의 `nuvia-malay-private-qa-20261209/nuvia` 체크아웃을 Git의 작업본 제거 명령으로 정리했다.
+
+청소년 직업 카탈로그 릴리스 작업본은 [릴리스 커밋](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/2c52da6c83f19748742554cec9301ab323294eff)이 원격 릴리스 브랜치에 있고 원격 main에도 포함됨을 확인했다. C의 `nuvia-youth-catalogue-release-20261210/nuvia`와 그 안의 설치·빌드 사본을 정리했다. Windows 경로 길이 제한으로 Git 명령 후 남은 파일은 원격 커밋의 경로와 검증된 설치·빌드 경로를 다시 대조해 마저 정리했다. 운영 검수 로그와 재검수 스크립트는 체크아웃 상위 폴더에 보존했다. 재실행 시 같은 커밋과 `lab-career/pnpm-lock.yaml`로 의존성을 복원할 수 있다.
+
+카탈로그의 별도 로컬 pnpm 저장소에서 참조되지 않는 패키지 캐시 31,007개를 정리했다. 사용 중인 캐시는 남겼다. [pnpm 캐시 정리](https://pnpm.io/cli/store#prune)
+
+두 체크아웃 경로만 Windows 로컬 Syncthing 제외에 추가해 다른 기기 사본을 보호했고 동기화를 재개했다. 원격 브랜치, 현재 개발본, 미반영 수정과 검수 자료는 보존했다. 로컬 체크아웃을 다시 만들 경우 다른 기기와 공유할 시점에 해당 경로의 로컬 제외를 해제한다.
