@@ -667,3 +667,9 @@ C의 플래너 작업 저장소를 대조했다. 로컬 브랜치·태그의 끝
 | 기업 키워드·스토리 작성 흐름 이전본 | [codex/planner-history-recovery-company-flow-20261216](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/codex/planner-history-recovery-company-flow-20261216) | `e6b7cb18586ec10da5366fd69b70eaeb6f0d64f8` |
 
 위 참조는 복구용이며 현재 개발 브랜치에 병합하지 않았다.
+
+## 2026-12-16 플래너 비공개 Codex Cloud 실제 전환 검증
+
+기존 비공개 `nuvia` 환경의 `/workspace/nuvia`에서 `codex/planner-cloud-cutover-20261216`을 체크아웃했다. 실제 HEAD `928ce94e6f30e0e91690f56d6fa0f0f657643ec9`가 GitHub 원격과 일치했고, 로컬 C 변경 8개를 보존한 스냅샷 `b075b445c611a94470e4b52e7b899257de040a31`을 포함했다. npm 의존성 117개 설치, TypeScript와 Vite 빌드, 1280px 접속·새로고침, 서버 재시작 뒤 360px 새 브라우저 접속·새로고침에서 모두 HTTP 200과 화면 표시를 확인했다.
+
+기존 환경의 Git 설정은 `main`만 추적하고 있어 최초 자동 브랜치 전환이 실패했다. 시작 스크립트가 지정한 플래너 브랜치의 추적 항목을 추가하도록 보완했고, 별도 Bash 재실행에서 종료 코드 0을 확인했다. 검증은 운영 계정과 데이터를 사용하지 않는 데모에 한정했다.
