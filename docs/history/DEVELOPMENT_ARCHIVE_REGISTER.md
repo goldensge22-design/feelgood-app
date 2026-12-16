@@ -967,3 +967,11 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 ## 2026-12-17 이전 NUVIA 월간 성장 검수 작업 폴더 복원
 
 `nuvia-monthly-growth-qa/nuvia`의 기준 커밋은 `e3c7d4609035445fdf32b2fe66dbc6d38730cb8d`다. 로컬 Git 이력으로 번들을 다시 생성한 바이트 스트림의 크기와 SHA-256이 [회사 비공개 Drive의 전체 이력 번들](https://drive.google.com/file/d/1OdW4LXPtgpokbBDUcdB4dtj8U_-uhCtH/view)과 정확히 일치했다. 작업 트리 상태는 Git이 무시하는 `apps/shell/.next/`만 남아 있었다. 복원하려면 번들을 별도 폴더에 `git clone --mirror <bundle> <bare-repo>`로 열고, 그 저장소에서 `git worktree add --detach <복구폴더> e3c7d4609035445fdf32b2fe66dbc6d38730cb8d`로 작업 폴더를 연다. Next.js 빌드 파일은 필요할 때 다시 생성한다.
+
+완전한 백업과 현재 로컬 이력을 대조한 후, 이전 NUVIA 월간 성장 검수 폴더의 파일 4,145개(논리 크기 860,330,194바이트)를 C에서 제거했다. 대표 경로의 원격 삭제 표시가 없음을 확인했다.
+
+## 2026-12-17 이전 플래너 활동 검수 작업 폴더 복원
+
+`planner-activity-writing-fix/nuvia-top5`의 기준 커밋은 `9fea4ca6e1fc20ee7b298105afecd1f73413f1a7`다. [회사 비공개 Drive의 전체 Git 이력 번들](https://drive.google.com/file/d/1M-6b9uSIF513obnJEnoxc_fDs-g96iQ8/view?usp=drivesdk)이 로컬에서 재생성한 Git 이력과 바이트 단위로 일치했다. 미커밋 파일 8개와 검수·빌드 파일을 포함한 411개는 [별도 복원 ZIP](https://drive.google.com/file/d/1JEhd-hRL3sPhTfbr6JuBgszENBQI2blA/view?usp=drivesdk)으로 보관했다. ZIP 크기는 14,440,158바이트, SHA-256은 `f0d23ecafb9db2bf937226b1c82800b544864cf542cb3666adfc631320590026`다. ZIP의 각 항목을 열어 원본 해시와 대조했고 Drive 해시도 일치했다.
+
+복원할 때는 Git 번들을 검증한 후 기준 커밋의 작업 폴더를 만든다. ZIP의 `WORKING-COPY-MANIFEST.json`에서 파일별 해시를 대조하고 `checkout/`의 내용을 같은 상대 경로로 그 작업 폴더에 덮어쓴다. 당시 변경은 스테이지에 올리지 않은 상태로 보존했다.
