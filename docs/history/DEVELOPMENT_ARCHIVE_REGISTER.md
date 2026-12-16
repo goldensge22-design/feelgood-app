@@ -961,3 +961,9 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 ## 2026-12-17 K-PASS 이전 검수 빌드 자산 복원
 
 이전 검수용 `build/` 폴더의 이미지·영상·PDF 166개(165,392,952바이트)는 [K-PASS Web의 원격 기준 커밋](https://github.com/FEELGOOD-Co-LTD/K-PASS_Web/commit/ee5181a76845ae0fa937f38586b683c911179e7a)의 `public/` 또는 `src/`에 있는 원본과 동일한 Git blob이다. 원격 `main`이 해당 커밋임을 조회해 확인했다. 기존 빌드 환경에서 해당 커밋을 빌드하면 배포 경로의 자산을 복원할 수 있다. 로컬 검증 대장에는 파일별 원본 대응 경로와 blob을 기록했다.
+
+K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 제거했다. 현재 작업 및 GitHub 원본은 보존했다.
+
+## 2026-12-17 이전 NUVIA 월간 성장 검수 작업 폴더 복원
+
+`nuvia-monthly-growth-qa/nuvia`의 기준 커밋은 `e3c7d4609035445fdf32b2fe66dbc6d38730cb8d`다. 로컬 Git 이력으로 번들을 다시 생성한 바이트 스트림의 크기와 SHA-256이 [회사 비공개 Drive의 전체 이력 번들](https://drive.google.com/file/d/1OdW4LXPtgpokbBDUcdB4dtj8U_-uhCtH/view)과 정확히 일치했다. 작업 트리 상태는 Git이 무시하는 `apps/shell/.next/`만 남아 있었다. 복원하려면 번들을 별도 폴더에 `git clone --mirror <bundle> <bare-repo>`로 열고, 그 저장소에서 `git worktree add --detach <복구폴더> e3c7d4609035445fdf32b2fe66dbc6d38730cb8d`로 작업 폴더를 연다. Next.js 빌드 파일은 필요할 때 다시 생성한다.
