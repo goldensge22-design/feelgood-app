@@ -556,3 +556,14 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 - 사용하지 않는 NUVIA 플래너·다국어 QA 복제본에서 Next.js 캐시와 재설치 가능한 의존성, 교체된 의존성 사본 총 8개 경로를 정리했다. C 드라이브 여유 공간은 1,291,227,136바이트 증가했고, 종료 시 여유는 6,973,394,944바이트였다.
 - 원격 소스 복원 기준은 [NUVIA 알림](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/a92a1a24072ef03daa93de1c958230df901c64c0), [다국어 QA](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/474158fac17dad18cd5228c00630cc779f3790a8), [플래너 운영 보완](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/69559f2734f5d8ce63d2116c0e9e46814761d209)이다. 로컬 QA 전용 설치는 해당 작업 폴더에 남긴 잠금 파일로 복원한다.
 - 현재 소스와 미반영 파일, 검수 기록, 복원 위치가 확인되지 않은 번역 모델을 보존했다. 이번 정리는 새 완성본 업로드를 포함하지 않았다.
+
+## 2026-12-16 K-PASS·D-CAS 영상 전달 ZIP 보관
+
+회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14`에 기존 영상 전달 ZIP을 두 조각으로 보관했다. 내부에는 K-PASS 초등 검토본, D-CAS 중고등 완료본, D-CAS 성인 완료본이 들어 있다. 이전 전달본의 기록이며 최신 영상 기준은 프로그램별 기록에서 확인한다.
+
+| Drive 파일명 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| `K-PASS_D-CAS_초등_중고등_성인_영상_3편.zip.part01` | 83886080 | `d266eaafbf5904849876475bf5c31c7e6e82c4ee23069e5959cf927cd48000f5` |
+| `K-PASS_D-CAS_초등_중고등_성인_영상_3편.zip.part02` | 74078789 | `d08250a337a136f2ca0bd3c192ea2dc6327f108bea0ffd49d74ecb76c179d8d6` |
+
+두 파일을 내려받아 위 순서대로 연결하고 `K-PASS_D-CAS_초등_중고등_성인_영상_3편.zip`으로 저장한다. 복원 ZIP은 157964869바이트이며 SHA-256은 `ffe950c9bd2e4cfa375c9d5a5970648ed08ba5835d51bdee9ffd87dff88f9053`이다. 위 분할 ZIP 복원 절차에서 파일명과 조각 수를 이 항목에 맞춰 적용한다. 두 조각의 Drive 크기와 SHA-256 및 비공개 상태를 확인했다.
