@@ -1053,3 +1053,9 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 | [feelgood-20261207-campaign-rendered-qa-part-1.zip](https://drive.google.com/file/d/1n14OjZ2t4b8Fp5L0aSASlh-ewFlJgqJR/view?usp=drivesdk) | 51249808 | `4cd0764ebab4c75596fbc6416e1c2f333d9942feaf98bda3923d3a93802d1503` |
 | [feelgood-20261207-campaign-rendered-qa-part-2.zip](https://drive.google.com/file/d/19UZmGN6wd0vc86ByE47oZ6_vVJ0KQHQV/view?usp=drivesdk) | 51160627 | `3722d3136f0c2ac359cd309fd05c5fcd5b1f277619ef2494dfd143e9b16aeb53` |
 | [feelgood-20261207-campaign-rendered-qa-part-3.zip](https://drive.google.com/file/d/18vCfKuM1O-fAzTmlXKEMaaRJTR5RkzQL/view?usp=drivesdk) | 48792282 | `b738772fb627cf66a60fe004cc9a89d2eebfa8b00f21b76dfa71039f49fd3432` |
+
+12월 7일 홍보 검수 이미지 38개(151,194,690바이트)의 C 사본을 제거했다.
+
+## 2026-12-17 이전 국내 강점 광고 카드 렌더링 보관
+
+`output/domestic-strength-ad-20261209/carousel`의 이전 PNG 렌더링 21개는 [회사 비공개 Drive의 복원 ZIP](https://drive.google.com/file/d/1UOYjYipD6ANKG9vvx4w3WBlPl_xtxgpH/view?usp=drivesdk)에 보관했다. ZIP 바이트는 67,210,282, SHA-256은 `5f51264cad2ae2c7424e33a9c57c573f676df965077249426a72151c999fb0cd`다. `RESTORE-MANIFEST.json`에서 원래 파일 경로와 파일별 해시를 확인한다. 승인된 후속 `carousel-v4-five` 경로는 유지한다.
