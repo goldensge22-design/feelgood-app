@@ -901,3 +901,16 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB` 안에서 `nuvia`, `n
 OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에서 20일 이상 수정되지 않은 지식, 기술, 역량 분류 목록 9개를 온라인 전용으로 전환했다. 기존 OneDrive 파일 ID, 크기, 동기화 상태를 확인했고 C에 저장된 내용 131296760바이트가 제거됐다. 기존 OneDrive 경로에서 다시 열어 복원한다. 별도 검수 사례, 학습자 투영 자료 및 Git 파일은 이번 범위에서 보존했다.
 
 위 11월 29일 영상 출력본 8개는 원격 보존 확인 후 C 사본을 삭제했다. 해당 경로만 Syncthing에서 로컬 제외했고, 로컬 인덱스에 삭제 표시가 없음을 확인했다. 이번 영상 정리량은 362992379바이트다.
+
+## 2026-12-17 홈페이지 샘플 영상 복원
+
+`output/homepage-sample-site-20261211/dist/assets/media/`의 중복 확인 대상이다. 이름이 같은 아래 파일을 해당 폴더로 복원할 수 있다. [GitHub main의 검증된 원본 경로](https://github.com/goldensge22-design/feelgood-app/tree/8a07c32094c16cb878571da014139894e95b6cc7/proposal/videos)에서 파일별 blob과 크기를 조회해 대조했다.
+
+| 파일 | 크기(바이트) | SHA-256 |
+| --- | ---: | --- |
+| `dcas-result-guide-adult-ko.mp4` | 59344470 | `aa5def7827dab8b562f571e7abbdd81e4a8afcd99b6f8c89b4cb159923a4ea3d` |
+| `dcas-result-guide-youth-ko.mp4` | 46758812 | `c69478d0daf1f5c7a04523838bb3afc5c9eb51f9e9404d898e69e1e61c6f6f1e` |
+| `kpass-result-guide-elementary-ko.mp4` | 47029840 | `d7ed5bb8f6c0be52f2a2f5c67a5f9837943f6359c02c309d48a9cae0803150a3` |
+| `feelgood-promo-ko-v27.mp4` | 28897550 | `94aba499d5c6ad6e85825b0660616d8e1a9cd595aced41c1adad1c778f91b266` |
+| `FeelGood_NUVIA_Adult_Walkthrough_KO_v4.mp4` | 1796154 | `72d5699d2fcdd4edb76365d70ccd8cec59d2159c89e7caa3c80fb9ccc104a285` |
+| `FeelGood_NUVIA_Youth_Walkthrough_KO_v4.mp4` | 1343821 | `7c8b687d900a9b537882819879df7a90668b7b5cf69341701f5d7901786e7462` |
