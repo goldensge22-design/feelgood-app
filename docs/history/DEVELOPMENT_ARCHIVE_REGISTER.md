@@ -1059,3 +1059,11 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 ## 2026-12-17 이전 국내 강점 광고 카드 렌더링 보관
 
 `output/domestic-strength-ad-20261209/carousel`의 이전 PNG 렌더링 21개는 [회사 비공개 Drive의 복원 ZIP](https://drive.google.com/file/d/1UOYjYipD6ANKG9vvx4w3WBlPl_xtxgpH/view?usp=drivesdk)에 보관했다. ZIP 바이트는 67,210,282, SHA-256은 `5f51264cad2ae2c7424e33a9c57c573f676df965077249426a72151c999fb0cd`다. `RESTORE-MANIFEST.json`에서 원래 파일 경로와 파일별 해시를 확인한다. 승인된 후속 `carousel-v4-five` 경로는 유지한다.
+
+이전 국내 광고 카드 렌더링 21개(67,206,761바이트)를 C에서 제거했다.
+
+## 2026-12-17 새 Codex Cloud 세션과 다른 프로젝트 점검
+
+[새 비공개 Codex Cloud 검증 기록](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)에서 `nuvia` 환경이 목표 커밋 `928ce94e6f30e0e91690f56d6fa0f0f657643ec9`와 기존 빌드 산출물을 열었다. 새 세션의 Planner 서버는 자동으로 떠 있지 않았고 `/planner/` 연결은 실패했다. 게시된 설치 스크립트는 점검용 Vite 프로세스를 종료하도록 설정돼 있다. 현재 환경에서 지원 미리 보기 런처와 SSH 포트 22가 확인됐으며, 본인 전용 HTTP 미리 보기 포트는 아직 없다.
+
+K-PASS Web은 C 작업본이 깨끗하며 원격 `main`의 `ee5181a76845ae0fa937f38586b683c911179e7a`와 일치한다. 현재 Codex의 연결된 GitHub 저장소 선택에서 K-PASS Web이 표시되지 않아 Cloud 개발 전환은 확인하지 못했다. NUVIA 지도는 [기존 격리 GitHub Actions 실행](https://github.com/FEELGOOD-Co-LTD/nuvia/actions/runs/49828501669)에서 빌드와 두 번 시작·새 브라우저 재접속이 성공했다. GitHub Actions 결과와 개인용 Codex Cloud의 지속 접속은 별도 검증 범위다.
