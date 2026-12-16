@@ -686,3 +686,44 @@ C의 플래너 작업 저장소를 대조했다. 로컬 브랜치·태그의 끝
 | `mysql-8.4.13.1-winx64/bin/mysqld.pdb` | 604532736 | `602aa7ac6ba6b63f53ed5fd587cd5cf966a9f560e107daaa57a81f1840ed9cb1` |
 
 네이티브 디버깅에 이 심볼이 필요하면 ZIP에서 해당 파일을 동일한 MySQL 버전의 `bin`에 풀고 SHA-256을 대조한다. MySQL 실행 파일과 검수 DB·로그는 기존 위치에 보관한다.
+
+### C에서 정리한 MySQL 디버그 심볼
+
+공급업체 ZIP의 복원 근거와 SHA-256을 대조한 디버그 심볼 34개, 합계 726794240바이트를 C의 이전 플래너 검수용 MySQL 폴더에서 삭제했다. 전체 C 여유 공간은 70% 목표에 미달한다. 격리 API 검수 JAR은 앞서 삭제한 컴파일 파일의 복원 원본으로 유지한다.
+
+| ZIP 내부 상대 경로 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| `bin/abseil_dll-debug.pdb` | 9392128 | `7cdad7d0f3f21080a8dd45afcfcea37d81ec03bbaffee79af41332747ac8b66a` |
+| `bin/jemalloc.pdb` | 2535424 | `824006ec5d2f8e036e95b440e6f52fda2431c29329ace9c2cb0a11d142e3b7c3` |
+| `bin/libcrypto-3-x64.pdb` | 20049920 | `e5fdfa00bbfeedbcbb7b77e0412a08ef459e1e4321b449fd8046711a4469e35e` |
+| `bin/libssl-3-x64.pdb` | 5033984 | `d1c0a7afd995da901696f693b9b4e43c53286463473afa6dad4dea8583cff816` |
+| `bin/mysqld.pdb` | 604532736 | `602aa7ac6ba6b63f53ed5fd587cd5cf966a9f560e107daaa57a81f1840ed9cb1` |
+| `lib/plugin/debug/adt_null.pdb` | 954368 | `2ad45f4cc5461667621cc596586e2cf3553d64df3165725bcb9c836e563f4f9d` |
+| `lib/plugin/debug/component_audit_api_message_emit.pdb` | 749568 | `0c978a8645c770781786978efc08bd05fb0139fc5f20edbeac7f0213292d3f73` |
+| `lib/plugin/debug/component_keyring_file.pdb` | 3682304 | `141e4ae26fd0e837625e3843acd71f8224d26cee1b0f1d196259f934737b36f7` |
+| `lib/plugin/debug/component_log_filter_dragnet.pdb` | 1069056 | `ed994225811183f058f3151db9d218775f5d7939bc1cd5ae6f541291babecfd9` |
+| `lib/plugin/debug/component_log_sink_json.pdb` | 823296 | `99dd965d364138e9eb1ac0e5aa37d29ba182a33a24c00ea2de293d05055199e1` |
+| `lib/plugin/debug/component_log_sink_syseventlog.pdb` | 1011712 | `8c50a64641a36efee08b96e69014cdacdd9b8e2b8f09f42cddd769c37f147145` |
+| `lib/plugin/debug/component_mysqlbackup.pdb` | 1142784 | `eeac4eaf34d514f6149ecb7af6c63a555ac181f5802421375920b51decd37d02` |
+| `lib/plugin/debug/component_query_attributes.pdb` | 397312 | `1f084dd9aff90f68040b386534a41fe1f7c276f77e2ee33682ed1b87272c7cf8` |
+| `lib/plugin/debug/component_reference_cache.pdb` | 2043904 | `c841d4e24a531a7e66abb31ae254f23b28fb768c53f5303264031500384080fe` |
+| `lib/plugin/debug/component_validate_password.pdb` | 1363968 | `057d753abe8e9ad9f68d88b23107f055a00f0e617be0de23bf3929f3b1eaadd4` |
+| `lib/plugin/debug/connection_control.pdb` | 3960832 | `2555ba333a06d75946b7a0e545ef11826bf92309b122209b8339a24f2f0c40fc` |
+| `lib/plugin/debug/ddl_rewriter.pdb` | 1495040 | `517c333540a00da1d39922d6ba33720d70ba6a774d4cf7b0ac3422bcaf9209c0` |
+| `lib/plugin/debug/group_replication.pdb` | 24989696 | `62298d2cb407a4eff1695d4bf9d42af8803a227c1f24f507c63b003ccd94a50b` |
+| `lib/plugin/debug/ha_example.pdb` | 2961408 | `1a93d28e9d66c921fe73807c25624ec3d18a9537e3f7845f7c7a0adf3e2de2ae` |
+| `lib/plugin/debug/ha_mock.pdb` | 4542464 | `af479696f557b8bbd7eec938b3d56cb03f7ca0601b3270927cba494a7a1e7ae7` |
+| `lib/plugin/debug/keyring_udf.pdb` | 2797568 | `63f6b7bc9cdc4d77633de4b9aadeeda33e8516fce516ba885829a5136dceef03` |
+| `lib/plugin/debug/libpluginmecab.pdb` | 1052672 | `2da67af496785f230230e492b92cf02e50e847784068e3a16880bc916820199f` |
+| `lib/plugin/debug/locking_service.pdb` | 847872 | `4c2d06d2b3219915926a2227da18d898ea8f09f4782fef2b50942e8ef707a8cc` |
+| `lib/plugin/debug/mypluglib.pdb` | 888832 | `aea4db28d69e6bb69fe2aba1f8f299bb19dee931fbf16bb1a004ca29f9c19a3a` |
+| `lib/plugin/debug/mysql_clone.pdb` | 2158592 | `73d0376e60d5924ac74b4961c2b867bec8e5321c83db8c8f8725608e55b552d1` |
+| `lib/plugin/debug/mysql_no_login.pdb` | 880640 | `c569796d27a2f781529f262c20b1baf7efb7031c206b32797a1d5a307365745a` |
+| `lib/plugin/debug/rewrite_example.pdb` | 905216 | `bf4fbf26556030be46c1d11983f8ddce2942078f2592d0e1f528f5df7f3da65d` |
+| `lib/plugin/debug/rewriter.pdb` | 1609728 | `3048b9991d69ec83867bdbfa6ba06eba0805cadbb024330ae15b82dce27caa14` |
+| `lib/plugin/debug/semisync_master.pdb` | 4452352 | `36ba47d3243fd4588b5f8ec28d6824bd2b40368eb3b16a473b05ee2e46bc3d47` |
+| `lib/plugin/debug/semisync_replica.pdb` | 4141056 | `828faa2b96feabbdfb3ebc645ab9dde1c68d1b9768e49182a4de25b1f92c5564` |
+| `lib/plugin/debug/semisync_slave.pdb` | 4149248 | `8fe6d5e91832caf42e34f84aff327c41ea8cb0c5391624f953a8e139c3e6a73c` |
+| `lib/plugin/debug/semisync_source.pdb` | 4460544 | `53efb86bebde4d534f54d71cf2cd30edc0d4b7078a3145872f0ef512d4647204` |
+| `lib/plugin/debug/validate_password.pdb` | 1265664 | `7c44d1fae99d57ef5b659873b16dd2a2f45b9c6cce8df82650e2e541652bc63b` |
+| `lib/plugin/debug/version_token.pdb` | 4452352 | `d678fd7ea6f14928f37c320cbf868f5f8d0e04a60e6a3afb819617b05e07f5fc` |
