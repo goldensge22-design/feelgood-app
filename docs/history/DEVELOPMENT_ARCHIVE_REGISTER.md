@@ -758,3 +758,9 @@ Windows의 약 212MB `apps/shell/.next` 재생성 근거를 확인했다. C 사�
 이 파일은 외부 설정을 참조하는 이전 검수 빌드다. 복구 시 JAR의 SHA-256을 대조하고 해당 검수의 기존 환경 설정을 사용한다. 같은 C 폴더에 있는 나머지 JAR은 서로 다른 빌드로, 내장 설정을 확인해야 하므로 보존한다. 운영 배포는 수행하지 않았다.
 
 Drive 검증과 복구 기록 저장 뒤 C의 `organ-approval-20261209/backend/build/libs/api-sample-private-runtime.jar`만 정리했다. Syncthing에서 이 파일 하나를 로컬 동기화 제외에 추가해 기존 다른 경로 규칙을 보존했고, 삭제 표시가 없음을 로컬 인덱스에서 확인했다. 나머지 대용량 JAR 5개는 C에 남겼다. 삭제 전후 C 여유 공간 증가량은 424894464바이트였다.
+
+## 2026-12-17 Claude Desktop 임시 설치 파일 복원
+
+Windows 임시 폴더 `ClaudeModernInstaller`의 `Claude.msix`는 Claude Desktop 19.28495.1.0 x64용 설치 패키지다. [공식 Windows 설치 패키지 안내](https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows)
+
+[공식 MSIX 배포 주소](https://claude.ai/api/desktop/win32/x64/msix/latest/redirect)에서 패키지 전체를 스트리밍해 C에 두 번째 파일을 쓰지 않고 원본과 SHA-256을 대조했다. 확인 시점에 배포된 패키지는 327588767바이트이며 `3c8053d0e383c0fe8453bab974ccada51574d22151bd7ef4ae696c8c12835e50`으로 일치했다. 설치 패키지의 앱 실행 파일과 리소스는 별도 경로에서 실행 중인 설치본의 대응 파일과도 각각 일치했다. 공식 주소는 최신 버전을 제공하므로 나중에 정확히 같은 버전이 필요하면 설치 전에 패키지 버전과 SHA-256을 다시 확인한다.
