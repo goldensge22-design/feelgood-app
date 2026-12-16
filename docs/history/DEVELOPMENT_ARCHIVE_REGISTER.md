@@ -584,3 +584,12 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 - 회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14`에 `D-CAS_기업용_영어_완성본.mp4`를 개별 보관했다. 이전 전달본의 크기는 57942869바이트이고 SHA-256은 `80489c2e34d373f2d4f763c1a5ed53cc91c67da665b093f010bbe3d74199b377`이다. Drive에서 크기·해시와 비공개 상태를 확인했다.
 - 이전 K-PASS 운영 소스 검수 사본, 홈페이지 검수 사본, Replit 일회 검수 사본의 재설치 가능한 의존성 세 벌을 정리했다. 각 작업의 소스와 잠금 파일은 보존했다. K-PASS 운영 소스의 원격 기준은 [검수 기준 커밋](https://github.com/FEELGOOD-Co-LTD/K-PASS_Web/tree/ee5181a76845ae0fa937f38586b683c911179e7a)이다.
 - NUVIA 활성 개발본의 미반영 변경과 검수 증거를 보존했다. 이전 번역 검수 모델은 확인된 원격 사본과 보관 여유가 확보된 후에 정리한다.
+
+## 2026-12-16 400GB 증설 후 홈페이지 홍보 영상 보존
+
+회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14`에 2026-12-11 홈페이지 홍보 콘텐츠의 PC·모바일 고화질 전달본을 보관했다. 두 파일의 크기와 SHA-256 및 비공개 상태를 확인했다. 기존 게시용 웹 인코딩과 검수 기록은 해당 작업에 보존한다.
+
+| Drive 파일명 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| `feelgood-six-month-desktop.mp4` | 92950900 | `e5d5a2a6eebfa0257df42a0b57deb279d5ce0bf66f322affeaef19eae18a0073` |
+| `feelgood-six-month-mobile.mp4` | 97997211 | `40b067ace81fae6b87cafcb9068410f3e9c0ea4f049ce41a2282366ae645d17d` |
