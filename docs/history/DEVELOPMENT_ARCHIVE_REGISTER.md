@@ -926,3 +926,9 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 ## 2026-12-17 D-CAS OneDrive 온라인 전용 전환
 
 회사 작업용 OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB`에서 이전 검수 환경의 패키지 의존 파일 4,500개(143,875,553바이트)와 이전 Git 이력 보관본 및 빌드 도구 파일 5개(72,069,617바이트)의 로컬 데이터가 제거됐다. 각 파일은 기존 경로에서 OneDrive로 열 수 있으며 동일한 파일·동기화 루트 식별자와 서버 동기화 상태를 확인했다.
+
+같은 D-CAS 보관 위치의 패키지 파일 3,371개(38,736,121바이트)도 온라인 전용으로 전환된 것을 추가 확인했다.
+
+## 2026-12-17 MySQL 검수 환경의 정적 개발 라이브러리
+
+이전 임시 검수 환경에 남은 SDK의 `lib/mysqlclient.lib`, `lib/mysqlservices.lib`, `lib/libmysql.lib`는 [MySQL 8.4.13.1 Windows 공식 ZIP](https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.1-winx64.zip)에서 원래 이름과 경로로 복원할 수 있다. 공식 서버의 ZIP 항목을 읽어 각 파일의 SHA-256과 크기를 C 사본과 대조했다. 세 파일의 합계는 79,341,966바이트다.
