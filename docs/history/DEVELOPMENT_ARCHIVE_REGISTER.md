@@ -727,3 +727,9 @@ C의 플래너 작업 저장소를 대조했다. 로컬 브랜치·태그의 끝
 | `lib/plugin/debug/semisync_source.pdb` | 4460544 | `53efb86bebde4d534f54d71cf2cd30edc0d4b7078a3145872f0ef512d4647204` |
 | `lib/plugin/debug/validate_password.pdb` | 1265664 | `7c44d1fae99d57ef5b659873b16dd2a2f45b9c6cce8df82650e2e541652bc63b` |
 | `lib/plugin/debug/version_token.pdb` | 4452352 | `d678fd7ea6f14928f37c320cbf868f5f8d0e04a60e6a3afb819617b05e07f5fc` |
+
+## 2026-12-16 OneDrive 동기화 완료 파일 일괄 공간 정리
+
+Windows의 회사 자료 폴더 `OneDrive/필굿`에서 수정 후 30일 이상 지났고, 공급자 동기화가 완료됐으며, 미동기화 수정이 없고 오프라인 상시 보관으로 고정되지 않은 파일 30개를 온라인 전용으로 전환했다. 각 파일의 OneDrive ID, 크기, 동기화 상태가 그대로이며 C에 내려받은 데이터가 0바이트임을 확인했다. 합계 364489183바이트의 로컬 데이터가 제거됐다.
+
+대표 이미지 1개는 온라인 전용 상태에서 읽어 원격 주문형 복원을 확인한 뒤 다시 온라인 전용으로 돌렸다. 원격 위치는 회사 자료를 보관하던 OneDrive의 동일한 폴더와 파일명이다. 개인 식별 가능 파일명이 담긴 세부 대장은 Windows 검수 기록에만 남겼다. [Microsoft OneDrive 주문형 파일 안내](https://learn.microsoft.com/en-us/onedrive/files-on-demand-windows)
