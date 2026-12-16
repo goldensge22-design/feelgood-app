@@ -1077,3 +1077,14 @@ K-PASS Web은 C 작업본이 깨끗하며 원격 `main`의 `ee5181a76845ae0fa937
 | [lib/mecab/dic/ipadic_utf-8/sys.dic](https://drive.google.com/file/d/1YTRPAQCa00F9Ru_Nk_xU-IT8AWgkb0b5/view?usp=drivesdk) | 49199027 | `aeff6b7473d14fdba40f2505921c31c7ea52db661dfdbfed9ff930cca2fa799a` |
 | [lib/mecab/dic/ipadic_euc-jp/sys.dic](https://drive.google.com/file/d/1Q_NWn5y4twCBYCj7imx8naRPz07oo07B/view?usp=drivesdk) | 37779919 | `4c0af8c82992fc5c47d925bb65d24b83e3ff1769d77d0d0c903b2de85fd662b9` |
 | [lib/mecab/dic/ipadic_sjis/sys.dic](https://drive.google.com/file/d/1stg9jqxP274NW_4SaPCwXukf5y4016Ki/view?usp=drivesdk) | 37635899 | `306079c3fd16f6a49c73e72089f3bdf8b9a000b255be72c089921823de00f520` |
+
+MeCab 사전 3개(124,614,845바이트)는 C 사본 삭제를 확인했다. 기존 `mysqld --version`이 동일하게 응답했고 검수 DB 폴더도 보존됐다.
+
+## 2026-12-17 이전 홍보·수능 콘텐츠 렌더링 보관
+
+아래 두 보관본은 회사 비공개 Drive에서 복원할 수 있다. 각 ZIP의 `RESTORE-MANIFEST.json`에 원래 경로와 이미지별 SHA-256을 기록했다. 검수 문서와 프로그램 소스는 유지한다.
+
+| ZIP | 파일 수 | 바이트 | SHA-256 |
+| --- | ---: | ---: | --- |
+| [feelgood-social-benchmark-20261201-production-v1-images.zip](https://drive.google.com/file/d/1iiJ8jJRAISkn7bOWFL4J6en6SdpSnBPk/view?usp=drivesdk) | 28 | 56200311 | `c4d9edeae98d9ee5e7ba75384ea6cd78046d497f1ef416fb034afc79d46c70bb` |
+| [feelgood-suneung-ai-records-20261210-rendered-media.zip](https://drive.google.com/file/d/162SCTogs2RQhLmSHj07H8ESvK-4OdZIg/view?usp=drivesdk) | 22 | 51124716 | `6291426750ae3b146ac8a73c6ec15cec75825e8f34024b726eebc5c71ad9ea73` |
