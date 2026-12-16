@@ -916,3 +916,7 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 | `FeelGood_NUVIA_Youth_Walkthrough_KO_v4.mp4` | 1343821 | `7c8b687d900a9b537882819879df7a90668b7b5cf69341701f5d7901786e7462` |
 
 복원 경로 대조 후 홈페이지 샘플의 C 중복 영상 6개를 제거했다. 합계 185,170,647바이트이며 별도 홈페이지 작업 폴더의 동일 빌드는 보존했다. 로컬 동기화 제외와 삭제 전파가 없는 상태를 확인했다. 별도로 오래된 D-CAS 의존 파일의 OneDrive 온라인 전용 전환 요청 4,500건은 수락됐으나 기록 시점에 내려받은 로컬 데이터가 남아 있어 확보량에 포함하지 않았다. C 전체 70% 여유 목표는 미달이다.
+
+## 2026-12-17 NUVIA 플래너 검수용 빌드 자산 복원
+
+검수용 생성 폴더 네 곳에서 정적 이미지 및 오디오 사본 280개(327,167,344바이트)를 확인했다. 원본은 [비공개 NUVIA의 확인된 커밋](https://github.com/FEELGOOD-Co-LTD/nuvia/commit/4d433a6de4830094398b2cb0b32fdb1f8587e3dc) 안의 `apps/shell/public/planner-account/assets/nuvia/`에 있다. 이 경로에서 하위 상대 경로를 그대로 유지해 복원할 수 있다. GitHub에서 기준 커밋을 조회했고 각 사본의 파일 내용이 원본의 Git blob과 일치하는 것을 확인했다.
