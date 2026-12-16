@@ -804,3 +804,14 @@ C에서 위 18개 검수 출력 폴더의 사본 450개를 삭제했다. 후속 
 후속 3개 폴더에서도 원격과 일치한 사본 75개를 삭제했다. 합계 21개 검수 출력 폴더의 이미지 사본 525개, 1648090248바이트를 C에서 정리했다. 각 파일은 삭제 직전에 Git blob을 다시 계산해 대조했고, 검수 소스·스크립트·로그와 다른 생성물은 유지했다.
 
 Claude Desktop 임시 `Claude.msix`도 공식 배포본과 일치한 사본만 삭제했다. 설치된 Claude 프로세스가 계속 실행되는 것을 확인했다. 이번 두 범위에서 제거한 파일은 총 526개, 1975679015바이트다.
+
+## 2026-12-17 NUVIA·플래너 보조 Git 복구본 보관
+
+회사 비공개 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14` → [NUVIA 플래너 보조 Git 이력 복구본 2026-12-07](https://drive.google.com/drive/folders/1SG30nKf4Hy7nAGzCfmgTMYb33_O1mrAZ)에 두 파일을 보관했다. Drive의 비공개 상태, 크기와 SHA-256이 원본과 일치했고, 원본에서 `git bundle verify`로 독립형 복구본임을 확인했다.
+
+| 파일 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [nuvia-monthly-growth-qa-history.bundle](https://drive.google.com/file/d/1OdW4LXPtgpokbBDUcdB4dtj8U_-uhCtH/view) | 228153992 | `05f00ff20f1761e232b3869616701cabc642c46c415780ac9aee5b0a9cf003a5` |
+| [planner-activity-writing-fix-history.bundle](https://drive.google.com/file/d/1M-6b9uSIF513obnJEnoxc_fDs-g96iQ8/view) | 182029396 | `3a44de7fd482c891630a73cb047bf6ad79c9898bee419418584f91b565bfbffc` |
+
+복구하려면 해당 파일을 내려받아 해시를 대조한 뒤 별도의 폴더에 `git clone --mirror <bundle> <복구폴더>`를 실행한다. 현재 작업 중인 Git 저장소와 `node_modules` 등의 의존성은 이 복구본 정리 범위에 포함되지 않는다.
