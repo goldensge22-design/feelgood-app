@@ -168,3 +168,11 @@ C 드라이브에서 일반 파일 668개, 466,273,043바이트의 삭제를 확
 격리 검수용 Gradle 7.3 배포 ZIP은 공식 SHA-256과 대조했다. ZIP 내부 파일 234개와 남겨 둔 설치본의 SHA-256이 모두 일치해 내려받기용 ZIP 한 개를 정리했다. [Gradle 7.3 배포본](https://downloads.gradle.org/distributions/gradle-7.3-bin.zip) · [공식 체크섬](https://gradle.org/release-checksums/#7.3)
 
 격리 검수의 다운로드 캐시는 공용 `.gradle/caches/modules-2/files-2.1`에 같은 상대 경로와 SHA-256을 가진 파일 1,460개를 확인해 격리 사본만 정리했다. 필요한 경우 공용 캐시에서 같은 상대 경로로 복구할 수 있다. 일치하는 사본을 확인하지 못한 8개와 현재 개발본은 보존했다. 합계 4,079개, 1,236,094,678바이트를 삭제했다.
+
+## 2026-12-16 이전 검수용 런타임과 결과지 빌드 캐시 정리
+
+종료된 격리 검수에 설치했던 Microsoft OpenJDK 17.0.21.1 Windows x64, Node.js 18.20.8 Windows x64, Python 3.12.10 Windows x64 임베디드 사본을 공식 배포 ZIP과 대조했다. ZIP의 게시 체크섬을 확인하고 로컬 파일 2,485개 모두의 상대 경로 및 SHA-256이 일치함을 확인한 뒤 검수용 설치 사본만 정리했다. 설치가 다시 필요하면 각각의 공식 배포본을 해당 검수 환경에 풀어 복구할 수 있다. [Microsoft OpenJDK ZIP](https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-1-windows-x64.zip) · [Node.js ZIP](https://nodejs.org/dist/v18.20.8/node-v18.20.8-win-x64.zip) · [Python ZIP](https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip)
+
+이전 결과지 언어 검수용 백엔드의 원격 브랜치 `codex/report-malay-20261207`에서 커밋 `ffe2da4dc60c6acb10f7b093eaba20452707d382`를 확인했다. 격리 Gradle 의존성 사본 중 1,460개는 공용 `.gradle/caches/modules-2/files-2.1`의 상대 경로와 SHA-256이 일치했다. 해당 중복 사본과 재생성 가능한 컴파일 캐시 8개를 삭제했다. 검수 PDF·렌더·테스트 결과, 그리고 일치 사본을 확인하지 못한 의존성 5개를 보존했다.
+
+이전 격리 검수에서 공개 npm 레지스트리만 사용한 다운로드 캐시 1,712개를 추가로 정리했다. npm 설치 패키지와 검수 로그를 보존했다. 전체 삭제는 5,665개, 1,139,819,085바이트다.
