@@ -821,3 +821,9 @@ Claude Desktop 임시 `Claude.msix`도 공식 배포본과 일치한 사본만 �
 ## 2026-12-17 K-PASS 이전 음성 도구 OneDrive 공간 정리
 
 이전 음성 도구 `KPASS_VoiceGenerator.exe`는 OneDrive 회사 자료 `필굿/필굿/바탕 화면/KPASS Voice Generator`에서 그대로 연다. 동기화가 끝났고 이전 30일간 수정되지 않은 파일임을 확인한 뒤 온라인 전용으로 전환했다. 파일 ID와 크기 173362731바이트가 같고 클라우드 동기화 상태가 유지됐으며 C에 기록된 파일 내용은 0바이트다. 이 PC에서 다시 사용할 때 OneDrive가 파일을 가져온다. [OneDrive 주문형 파일 안내](https://learn.microsoft.com/en-us/onedrive/files-on-demand-windows)
+
+## 2026-12-17 플래너 이전 검수 소스 사본의 정적 자산 복원
+
+Windows 임시 폴더 `Temp/nuvia-planner-journey-fix-20261215` 아래의 이전 검수 사본 12곳에서도, [계정용 플래너 기준 자산](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/4d433a6de4830094398b2cb0b32fdb1f8587e3dc/apps/shell/public/planner-account)의 같은 Git blob 25개를 확인했다. 대상은 합계 300개, 941765856바이트인 `public/assets/nuvia` 아래의 파일이다.
+
+대상 검수 사본은 `activity-goal-release-source`, `activity-partial-save-source`, `compact-dialogs-source`, `daily-reading-note-source`, `followup-integration`, `mission-detail-source`, `monthly-report-baseline-bc72ad1c`, `reading-curation-source`, `reading-museum-operating-source`, `recommendations-source`, `source`, `timing-controls-source`다. 복원할 경우 앞선 플래너 임시 검수 이미지 표의 상대 경로를 각 폴더의 `public` 아래에 둔다. 소스 변경, 검수 스크립트, 화면 캡처와 로그는 보존한다.
