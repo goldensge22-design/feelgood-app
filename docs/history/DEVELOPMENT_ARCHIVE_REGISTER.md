@@ -530,3 +530,13 @@ C 드라이브에서 일반 파일 668개, 466,273,043바이트의 삭제를 확
 - `assets/nuvia/surfaces/weekday-wed-sage.webp` → `apps/shell/public/planner-account/assets/nuvia/surfaces/weekday-wed-sage.webp` · SHA-256 `5f13fa5b3df1eefba6843d764f343587fc4127b07284828a6f85c86e7558f260`
 
 </details>
+
+## 2026-12-16 이전 백엔드 컴파일 사본과 중복 미리보기 정리
+
+이전 소속관리자 백엔드 검수 사본 7곳과 별도 격리 API 검수 사본 1곳에서, 보존한 `build/libs/api-sample.jar`의 `BOOT-INF/classes/` 항목과 SHA-256이 일치하는 컴파일 클래스와 처리된 리소스 24,716개를 정리했다. 이전 컴파일 캐시 32개는 필요할 때 Gradle이 다시 생성한다. 소스, QA 기록, 개별 실행 JAR과 롤백용 패키지를 보존했다. 동일한 파일이 필요하면 각 복제본의 보존 JAR에서 대응 항목을 복원하거나 기존 소스로 빌드한다. [Gradle 프로젝트 생성 파일](https://docs.gradle.org/current/userguide/directory_layout.html#2_project_root_directory)
+
+NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-partial-operating-baseline`과 개별 SHA-256으로 대조했다. 내용이 전부 일치해 전자의 파일 사본만 삭제했다. 후자의 파일을 그대로 복사해 이전 경로를 복구할 수 있다.
+
+공유 폴더에 있던 생성 사본과 캐시만 Windows PC의 Syncthing 로컬 동기화 제외에 추가한 뒤 정리했다. 기존 제외 규칙을 유지하고 두 폴더의 동기화를 재개했다. 운영 서버와 원격 Git 원본을 변경하지 않았다. 이전 영상 3편 ZIP에서는 중고등·성인 영상 2개의 GitHub 이전 커밋 보관을 확인했으며, 초등 영상의 동일한 보관본을 확인하지 못해 ZIP을 보존했다.
+
+합계 24,845개, 801,076,423바이트를 삭제했다.
