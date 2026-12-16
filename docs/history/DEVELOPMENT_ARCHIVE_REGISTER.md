@@ -1006,3 +1006,9 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 | [output/social-benchmark-20261201/production-v1/PRODUCTION_PACKAGE_V2.zip](https://drive.google.com/file/d/14lt3JMz61NhXViKakRKsRhaGfszYFFqJ/view?usp=drivesdk) | 53727483 | `215b0bbabdc8a8c6919850f6cfc608ac84e6782c182c614ec7cd195a4d3a7fec` |
 | [Downloads/ElevenLabs_Build_the_private_Korean_D-CAS_adult_16_9_full_gui_D-CAS_Adult_Working_Revision_(exact_Jessi_narrati (2).mp4](https://drive.google.com/file/d/1FFylLijesCsEKTkTKfO9BnvLvl_6T221/view?usp=drivesdk) | 39018019 | `6099e689e0555056a5098c3e92dcc14e414cd00f88879c71030dcf65ea776a3d` |
 | [Downloads/NUVIA_YOUTH_MALAY_PRODUCTION_CANDIDATE_474158F.zip](https://drive.google.com/file/d/1gIV54x4FrH5miMJYiTeOUQwU8iEH4_cj/view?usp=drivesdk) | 25703241 | `02643583021db4c15031e2c41c226343bcb2768be09e0f5d06438bef71b72661` |
+
+위 목록의 C 사본 8개(402,019,570바이트)의 삭제를 확인했다.
+
+## 2026-12-17 이전 말레이어 검수용 Temurin JDK 소스 압축본
+
+`output/report-malay-20261207/tools/jdk/jdk-17.0.21.1+2/lib/src.zip`은 [회사 비공개 Drive 원본](https://drive.google.com/file/d/1qBcg3kUabKqKiQzWF2SoXHcKIOVuSmSl/view?usp=drivesdk)에서 복원할 수 있다. 크기는 50,971,694바이트이며 SHA-256은 `30b17ab61c33f3d2792691591cd3b9fef91429b93e38cf31806b196223d52f81`다. 실행과 컴파일에 쓰는 JDK 파일은 기존 경로에 둔다.
