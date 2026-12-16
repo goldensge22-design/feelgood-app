@@ -756,3 +756,5 @@ Windows의 약 212MB `apps/shell/.next` 재생성 근거를 확인했다. C 사�
 | `api-sample-private-runtime.jar` | 425030874 | `0b7b313095fdba2e7043adc6ec299459f97c7d383dac69bd6f5902f2235e803b` |
 
 이 파일은 외부 설정을 참조하는 이전 검수 빌드다. 복구 시 JAR의 SHA-256을 대조하고 해당 검수의 기존 환경 설정을 사용한다. 같은 C 폴더에 있는 나머지 JAR은 서로 다른 빌드로, 내장 설정을 확인해야 하므로 보존한다. 운영 배포는 수행하지 않았다.
+
+Drive 검증과 복구 기록 저장 뒤 C의 `organ-approval-20261209/backend/build/libs/api-sample-private-runtime.jar`만 정리했다. Syncthing에서 이 파일 하나를 로컬 동기화 제외에 추가해 기존 다른 경로 규칙을 보존했고, 삭제 표시가 없음을 로컬 인덱스에서 확인했다. 나머지 대용량 JAR 5개는 C에 남겼다. 삭제 전후 C 여유 공간 증가량은 424894464바이트였다.
