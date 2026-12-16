@@ -827,3 +827,5 @@ Claude Desktop 임시 `Claude.msix`도 공식 배포본과 일치한 사본만 �
 Windows 임시 폴더 `Temp/nuvia-planner-journey-fix-20261215` 아래의 이전 검수 사본 12곳에서도, [계정용 플래너 기준 자산](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/4d433a6de4830094398b2cb0b32fdb1f8587e3dc/apps/shell/public/planner-account)의 같은 Git blob 25개를 확인했다. 대상은 합계 300개, 941765856바이트인 `public/assets/nuvia` 아래의 파일이다.
 
 대상 검수 사본은 `activity-goal-release-source`, `activity-partial-save-source`, `compact-dialogs-source`, `daily-reading-note-source`, `followup-integration`, `mission-detail-source`, `monthly-report-baseline-bc72ad1c`, `reading-curation-source`, `reading-museum-operating-source`, `recommendations-source`, `source`, `timing-controls-source`다. 복원할 경우 앞선 플래너 임시 검수 이미지 표의 상대 경로를 각 폴더의 `public` 아래에 둔다. 소스 변경, 검수 스크립트, 화면 캡처와 로그는 보존한다.
+
+삭제 직전 300개 파일 모두의 Git blob을 다시 계산해 원격 대응 자산과 일치하는 것을 확인했다. C 사본 300개를 정리한 직후 여유 공간이 940941312바이트 늘었다. 동일한 임시 영역에 있던 MySQL 검수 DB는 복원 근거를 확인하지 못해 이 정리 범위에서 제외했다.
