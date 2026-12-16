@@ -914,3 +914,5 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 | `feelgood-promo-ko-v27.mp4` | 28897550 | `94aba499d5c6ad6e85825b0660616d8e1a9cd595aced41c1adad1c778f91b266` |
 | `FeelGood_NUVIA_Adult_Walkthrough_KO_v4.mp4` | 1796154 | `72d5699d2fcdd4edb76365d70ccd8cec59d2159c89e7caa3c80fb9ccc104a285` |
 | `FeelGood_NUVIA_Youth_Walkthrough_KO_v4.mp4` | 1343821 | `7c8b687d900a9b537882819879df7a90668b7b5cf69341701f5d7901786e7462` |
+
+복원 경로 대조 후 홈페이지 샘플의 C 중복 영상 6개를 제거했다. 합계 185,170,647바이트이며 별도 홈페이지 작업 폴더의 동일 빌드는 보존했다. 로컬 동기화 제외와 삭제 전파가 없는 상태를 확인했다. 별도로 오래된 D-CAS 의존 파일의 OneDrive 온라인 전용 전환 요청 4,500건은 수락됐으나 기록 시점에 내려받은 로컬 데이터가 남아 있어 확보량에 포함하지 않았다. C 전체 70% 여유 목표는 미달이다.
