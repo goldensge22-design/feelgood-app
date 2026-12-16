@@ -979,3 +979,15 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 이전 플래너 활동 검수 작업 폴더는 클라우드 보관을 검증했다. 로컬 삭제 명령이 자동 실행 정책에서 차단되어 C의 작업 폴더와 복원 ZIP 사본은 남아 있다.
 
 같은 D-CAS OneDrive 보관 위치에서 이전 검수 파일 3개(10,780,049바이트)의 로컬 데이터가 제거된 것을 추가 확인했다. 현재 정리의 C 목표는 전체 용량의 50% 이상 여유이며, 아직 미달이다.
+
+## 2026-12-17 NUVIA History 이전 전달 ZIP
+
+2026년 10월의 기획·검토 전달 ZIP은 회사 비공개 Drive에서 복원한다. 파일 경로, 크기와 SHA-256을 아래에 기록했다.
+
+| 이전 경로 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [docs/history/NUVIA_HISTORY_CLAUDE_PLANNING_HANDOFF_2026-10-04.zip](https://drive.google.com/file/d/1q0W839xCaTzK4dqt06J5L9nLH3FjuPhW/view?usp=drivesdk) | 16846 | `96d6da9ae0abcb03dbada4baef7c7d5b168287d9e470abcac59e337be18d8d40` |
+| [docs/history/deliverables/NUVIA_HISTORY_1MONTH_INTEGRATED_2026-10-04.zip](https://drive.google.com/file/d/1dwVic1jqfeEmkK55OsNq5DOvk1M8Q_JW/view?usp=drivesdk) | 1684273 | `aab5a9a406a1d41cda8fb9900fffca1e2c17c2496c65ce1c7349863b4cce4a84` |
+| [docs/history/deliverables/NUVIA_HISTORY_IMAGE_CONCEPTS_2026-10-04.zip](https://drive.google.com/file/d/1ZROH3d7mYh3VTr0brSIQ5TX4NLKyM1pT/view?usp=drivesdk) | 10614409 | `e07efa29951c5b3a0838eca9d9705fe5f36a5383a8e2f91a64418b3afb5499b3` |
+| [docs/history/deliverables/NUVIA_HISTORY_UIUX_CONCEPTS_2026-10-04.zip](https://drive.google.com/file/d/10lF9C2qXsxH-RUQitVvTWpZTTsJPAzgQ/view?usp=drivesdk) | 5426686 | `6db26981748704307680bac572a76315d37725ff48fae8aa0c85179ee6d9ae38` |
+| [docs/history/deliverables/NUVIA_HISTORY_UPPER_ELEMENTARY_UIUX_2026-10-05.zip](https://drive.google.com/file/d/1MreYoua6HBuq4l-afqAC0IhXLhrvgRGb/view?usp=drivesdk) | 7174992 | `5228dec7fc565b82c4404c0d9577dd747c0da8a36b39244d67c6ffdf32b3c4ad` |
