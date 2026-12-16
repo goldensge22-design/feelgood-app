@@ -567,3 +567,7 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 | `K-PASS_D-CAS_초등_중고등_성인_영상_3편.zip.part02` | 74078789 | `d08250a337a136f2ca0bd3c192ea2dc6327f108bea0ffd49d74ecb76c179d8d6` |
 
 두 파일을 내려받아 위 순서대로 연결하고 `K-PASS_D-CAS_초등_중고등_성인_영상_3편.zip`으로 저장한다. 복원 ZIP은 157964869바이트이며 SHA-256은 `ffe950c9bd2e4cfa375c9d5a5970648ed08ba5835d51bdee9ffd87dff88f9053`이다. 위 분할 ZIP 복원 절차에서 파일명과 조각 수를 이 항목에 맞춰 적용한다. 두 조각의 Drive 크기와 SHA-256 및 비공개 상태를 확인했다.
+
+## 2026-12-16 D-CAS 기업용 한국어 영상 개별 보관
+
+회사 Google Drive의 `999. archive(필굿)` → `개발 종료본 보관 2026-12-14`에 `D-CAS_기업용_한국어_완성본.mp4`를 개별 보관했다. 이전 전달본이며, 파일 크기는 65835456바이트, SHA-256은 `3cc987d8bc41faa4555338750764cb3aea8dbd7ad3bb2843aaa72c08b255d964`이다. 원본과 Drive의 크기·SHA-256, 접근 제한을 대조했다. 회사 Drive에서 파일명으로 찾아 연다.
