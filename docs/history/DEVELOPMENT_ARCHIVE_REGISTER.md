@@ -934,3 +934,18 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 이전 임시 검수 환경에 남은 SDK의 `lib/mysqlclient.lib`, `lib/mysqlservices.lib`, `lib/libmysql.lib`는 [MySQL 8.4.13.1 Windows 공식 ZIP](https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.1-winx64.zip)에서 원래 이름과 경로로 복원할 수 있다. 공식 서버의 ZIP 항목을 읽어 각 파일의 SHA-256과 크기를 C 사본과 대조했다. 세 파일의 합계는 79,341,966바이트다.
 
 복원 검증 후 임시 SDK의 정적 라이브러리 세 파일을 C에서 제거했다. MySQL 서버 실행 파일과 검수 데이터가 기존 경로에 남아 있음을 확인했다. 재생성 가능한 3일 이상 지난 Node 컴파일 캐시 1,923개(19,792,204바이트)도 제거했다.
+
+## 2026-12-17 K-PASS·D-CAS 결과안내 영상 보관
+
+다운로드 폴더에 남은 이전 전달·검토 영상 8개를 [회사 비공개 Google Drive의 개발 종료본 보관 폴더](https://drive.google.com/drive/folders/1mmUQqBKh6iLvGXFJFOQw8q1qaVaS9LIP)에 저장했다. 복원 시 영상을 내려받아 표의 SHA-256을 확인한다.
+
+| 이름 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [01_K-PASS_초등_최신검토본.mp4](https://drive.google.com/file/d/1DYR6ug5ze7YhtaIs6LINa50pLnmbx_nd/view?usp=drivesdk) | 44635589 | `d1ef454e1af3b3663fccb87e66c7f59f4b5aa688f520ab6c83c8144ae4484594` |
+| [02_D-CAS_중고등_완료본_승인도입반영.mp4](https://drive.google.com/file/d/1t6e9M2h1jYGkMnVgkv8coOSxWoQmaGyZ/view?usp=drivesdk) | 48860388 | `d36dfc92f92c9278f2d3c274fbb0a1548aea796c6047807c008e27575d606fce` |
+| [02_D-CAS_중고등_한국어_완성본_최종승인.mp4](https://drive.google.com/file/d/1ocdmK10X4pcsyy_d0GjLJy4VlGQhjNpz/view?usp=drivesdk) | 47378681 | `b2ecf21307400ea7c013538350d649f356b8c2cc554bdeb31512ed04ba3a15a3` |
+| [DCAS_성인_한국어_결과안내.mp4](https://drive.google.com/file/d/1GC0TVgkzn9N2U0_DTkOoMkswqEGbLfSp/view?usp=drivesdk) | 39015172 | `d7bd57316f9afce28e67f14ca6ec37b304b4745da6bb3d80eccb3c2b122a5586` |
+| [DCAS_성인_한국어_ElevenLabs_재편집.mp4](https://drive.google.com/file/d/13kQy2CukDPbYGrthgeWx3eqbztJE2E6C/view?usp=drivesdk) | 41341796 | `8c04089061f2767ace1f4a182d3f5213b43eff27fc905e264ff3392d1b1cebaa` |
+| [DCAS_청소년_한국어_결과안내.mp4](https://drive.google.com/file/d/1u6o-6nPgKd2Lri230S3jSLWtj_IaOfaJ/view?usp=drivesdk) | 34002739 | `e552174d4765dd26df3443f7e80cbd5a59bce8e549c2fec3f42716b4697a9f38` |
+| [DCAS_청소년_한국어_소개립싱크_수정.mp4](https://drive.google.com/file/d/1fq05RGyG8ww_shhC35WkkFz9VfZD8wMz/view?usp=drivesdk) | 33996519 | `7f8b27761953e23aa771fada76f18cdbb7edb7a89def68e49b47d02e71fef629` |
+| [DCAS_청소년_한국어_ElevenLabs_재편집.mp4](https://drive.google.com/file/d/1unCQuKGDRzOr2rEBWwpPq7b5xn4B_rFP/view?usp=drivesdk) | 36640288 | `a56afc42d9603658aed62648c838c40d5165cfc0059d168cb2cfcef58eb19dff` |
