@@ -920,3 +920,9 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 ## 2026-12-17 NUVIA 플래너 검수용 빌드 자산 복원
 
 검수용 생성 폴더 네 곳에서 정적 이미지 및 오디오 사본 280개(327,167,344바이트)를 확인했다. 원본은 [비공개 NUVIA의 확인된 커밋](https://github.com/FEELGOOD-Co-LTD/nuvia/commit/4d433a6de4830094398b2cb0b32fdb1f8587e3dc) 안의 `apps/shell/public/planner-account/assets/nuvia/`에 있다. 이 경로에서 하위 상대 경로를 그대로 유지해 복원할 수 있다. GitHub에서 기준 커밋을 조회했고 각 사본의 파일 내용이 원본의 Git blob과 일치하는 것을 확인했다.
+
+해당 C 임시 사본 280개(327,167,344바이트)의 삭제를 확인했다. 소스 및 현재 개발 작업 폴더는 보존했다.
+
+## 2026-12-17 D-CAS OneDrive 온라인 전용 전환
+
+회사 작업용 OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB`에서 이전 검수 환경의 패키지 의존 파일 4,500개(143,875,553바이트)와 이전 Git 이력 보관본 및 빌드 도구 파일 5개(72,069,617바이트)의 로컬 데이터가 제거됐다. 각 파일은 기존 경로에서 OneDrive로 열 수 있으며 동일한 파일·동기화 루트 식별자와 서버 동기화 상태를 확인했다.
