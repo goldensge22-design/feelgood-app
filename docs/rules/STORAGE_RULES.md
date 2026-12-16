@@ -42,5 +42,5 @@
 
 - 다른 작업자가 재현할 수 있도록 기록은 검색 가능한 프로그램 이름과 작업 상태를 포함한다. 이어서 작업할 변경은 체크포인트마다 해당 작업 브랜치에 저장하고 원격 반영을 확인한다. 민감한 내용은 승인된 보호 저장소에 보존한다. 기록에는 토큰·비밀번호·학생 식별자·인증이 포함된 링크를 넣지 않는다.
 - 완료본과 현재 작업의 상태는 [GitHub 완료본 보관 대장](https://github.com/goldensge22-design/feelgood-app/blob/codex/development-archive-register-20261214/docs/history/DEVELOPMENT_ARCHIVE_REGISTER.md) 또는 해당 프로젝트의 명시된 원격 인계 문서에 기록한다. C 사본을 삭제하기 전에 원격 위치에서 기준 커밋 또는 파일 버전을 열고 기록의 복원 경로가 일치하는지 확인한다.
-- 첫 클라우드 실행 대상은 [NUVIA PLANNER의 `apps/planner`](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/main/apps/planner)다. 시험 기준은 `main`의 `618ff6163360adc64b00f13cb3a52b4e0a14c21d`이며, 비공개 실행 환경과 재접속은 검증 대기다. 실제 작업 공간은 실행과 재접속을 확인한 뒤 등록한다.
+- 첫 클라우드 실행 대상은 [NUVIA PLANNER의 `apps/planner`](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/main/apps/planner)다. 검증된 비공개 작업 환경, 기준 커밋, 실행 및 재접속 근거는 [개발 보관 대장의 NUVIA PLANNER 항목](https://github.com/goldensge22-design/feelgood-app/blob/codex/development-archive-register-20261214/docs/history/DEVELOPMENT_ARCHIVE_REGISTER.md#2026-12-16-nuvia-planner-클라우드-개발-환경)에서 확인한다.
 
