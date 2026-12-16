@@ -874,3 +874,9 @@ Windows 임시 폴더 `Temp/nuvia-planner-journey-fix-20261215` 아래의 이전
 | `exports-v2/W50-SUN-P_ig_en_05.png` | 2945561 | `990c3f2f241f3826598e78f38790b2a788d664ad2b251d977b328f5b628696ff` |
 | `exports-v2/W50-SUN-P_ig_ko_03.png` | 3344779 | `898b1a7b9844c11281d0c44d12784f738c25f6f3120fc681ede7592afc65923d` |
 | `exports-v2/W50-SUN-P_ig_ko_06.png` | 3303369 | `e728a5c7c113d32095ade750b7dfc59998e3b317ae60cb369f6c730aa80ea973` |
+
+Drive와 로컬의 SHA-256을 다시 대조한 뒤 C에 있던 전달용 PNG 36개를 정리했다. 해당 경로만 로컬 동기화에서 제외할 때 기존 규칙을 유지했고, Syncthing 로컬 인덱스에 36개 경로의 삭제 표시가 없음을 확인했다. 실제 게시 및 발송 상태는 이번 정리에서 바꾸지 않았다.
+
+## 2026-12-17 이전 D-CAS 검수 의존성 OneDrive 공간 정리
+
+OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB` 안에서 `nuvia`, `nuvia-kids-review`, `student-lab`의 이전 `node_modules`·패키지 캐시 파일 2,378개를 온라인 전용으로 전환했다. OneDrive에서 수정이 모두 동기화됐고 최근 14일간 수정되지 않았으며 오프라인 고정이 없는 파일만 적용했다. 전환 뒤 각 파일의 OneDrive ID·원래 크기·동기화 상태가 같고 로컬 데이터 크기가 0바이트인 것을 확인했다. 같은 경로에서 다시 열면 OneDrive로부터 내려받는다. 제거한 로컬 파일 내용은 523064097바이트다. Git 객체, 인증·환경 설정, 결과 자료, 원본 소스는 대상에 포함하지 않았다. [OneDrive 주문형 파일 안내](https://learn.microsoft.com/en-us/onedrive/files-on-demand-windows)
