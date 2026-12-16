@@ -550,3 +550,9 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 카탈로그의 별도 로컬 pnpm 저장소에서 참조되지 않는 패키지 캐시 31,007개를 정리했다. 사용 중인 캐시는 남겼다. [pnpm 캐시 정리](https://pnpm.io/cli/store#prune)
 
 두 체크아웃 경로만 Windows 로컬 Syncthing 제외에 추가해 다른 기기 사본을 보호했고 동기화를 재개했다. 원격 브랜치, 현재 개발본, 미반영 수정과 검수 자료는 보존했다. 로컬 체크아웃을 다시 만들 경우 다른 기기와 공유할 시점에 해당 경로의 로컬 제외를 해제한다.
+
+## 2026-12-16 추가 C 드라이브 정리
+
+- 사용하지 않는 NUVIA 플래너·다국어 QA 복제본에서 Next.js 캐시와 재설치 가능한 의존성, 교체된 의존성 사본 총 8개 경로를 정리했다. C 드라이브 여유 공간은 1,291,227,136바이트 증가했고, 종료 시 여유는 6,973,394,944바이트였다.
+- 원격 소스 복원 기준은 [NUVIA 알림](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/a92a1a24072ef03daa93de1c958230df901c64c0), [다국어 QA](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/474158fac17dad18cd5228c00630cc779f3790a8), [플래너 운영 보완](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/69559f2734f5d8ce63d2116c0e9e46814761d209)이다. 로컬 QA 전용 설치는 해당 작업 폴더에 남긴 잠금 파일로 복원한다.
+- 현재 소스와 미반영 파일, 검수 기록, 복원 위치가 확인되지 않은 번역 모델을 보존했다. 이번 정리는 새 완성본 업로드를 포함하지 않았다.
