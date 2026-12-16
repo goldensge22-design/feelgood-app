@@ -1077,5 +1077,15 @@ window.LANG["az"] = {
   "pl20_biz": "Şirkətlər · Uyğun iş planlaması ilə səmərəli vərdişlər",
   "pl20_biz_p": "Prioritetləri seçib kiçik addımlarla işləyin. Diqqəti, fasilədən sonra qayıdışı və son tarixdən əvvəl yoxlamanı məşq edib uyğun iş üsulunu tapın.",
   "pl20_example": "“Tapşırığı daim təxirə salıram.” → “Bir sualdan başlayaq?” → “Kiçik addımlar asan oldu.” → “Gələn dəfə özüm böləcəyəm.”",
-  "pl20_goal": "AI dəstəyi ilə başlayın, tədricən gündəlik həyatınızı özünüz idarə edin."
+  "pl20_goal": "AI dəstəyi ilə başlayın, tədricən gündəlik həyatınızı özünüz idarə edin.",
+  "pl26_title": "Şagirdlərin ev tapşırıqlarını və fəaliyyətlərini onların idrak xüsusiyyətlərinə uyğun planlaşdırın.",
+  "pl26_intro": "“Əvvəl ev tapşırığı.” Bu gün də eyni sözləri təkrarlayırsınız? Bu günün işlərini uşağınıza uyğun üsulla birlikdə planlaşdırın və onun müstəqil başlama təcrübəsi qazanmasına kömək edin.",
+  "pl26_steps": "Fəaliyyəti və vaxtı seçmək → İcra etmək → Oxuduqları barədə bir sətir yazmaq → Muzeyə və aylıq qeydlərə nəzər salmaq",
+  "pl26_guardian_title": "Uzaqda olsanız da, lazım olan anda dəstək olun.",
+  "pl26_guardian_body": "Uşağınızın paylaşdığı cədvəl və fəaliyyət qeydləri barədə bildirişlər alın və lazım olduqda ona səmimi dəstək göstərin.",
+  "pl26_screen_day": "Özümün seçdiyim bugünkü plan",
+  "pl26_screen_reading": "Oxuduqdan sonra bir sətir fikrim",
+  "pl26_screen_museum": "Gündəlik səylərimi saxlayan muzeyim",
+  "pl26_screen_month": "Bir aylıq fəaliyyətə nəzər salmaq",
+  "pl26_sample": "Proqram ekranları · uydurma fəaliyyət nümunələri"
 };

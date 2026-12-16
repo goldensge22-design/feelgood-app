@@ -1077,5 +1077,15 @@ window.LANG["fr"] = {
   "pl20_biz": "Entreprises · Une organisation adaptée pour des habitudes plus efficaces",
   "pl20_biz_p": "Fixez les priorités et avancez par petites étapes. Exercez concentration, reprise après interruption et vérification avant l’échéance pour trouver votre méthode.",
   "pl20_example": "«Je repousse mes devoirs» → «Commençons par une question» → «Les petites étapes m’ont aidé» → «La prochaine fois, je les découperai moi-même»",
-  "pl20_goal": "Commencez avec le soutien de l’IA et progressez vers un quotidien autonome."
+  "pl20_goal": "Commencez avec le soutien de l’IA et progressez vers un quotidien autonome.",
+  "pl26_title": "Organisez les devoirs et les activités selon les caractéristiques cognitives de chaque élève.",
+  "pl26_intro": "« Les devoirs d’abord. » Répétez-vous encore la même chose aujourd’hui ? Choisissez ensemble les tâches du jour d’une façon adaptée à votre enfant, pour l’aider à apprendre à commencer de lui-même.",
+  "pl26_steps": "Choisir une activité et un horaire → Agir → Noter une pensée sur sa lecture → Revenir sur le musée et les bilans mensuels",
+  "pl26_guardian_title": "Encouragez votre enfant au bon moment, même à distance.",
+  "pl26_guardian_body": "Recevez des notifications sur les horaires et les activités que votre enfant partage, et apportez-lui un soutien chaleureux au besoin.",
+  "pl26_screen_day": "Le programme du jour que je choisis",
+  "pl26_screen_reading": "Une pensée après ma lecture",
+  "pl26_screen_museum": "Mon musée des efforts quotidiens",
+  "pl26_screen_month": "Revenir sur un mois de pratique",
+  "pl26_sample": "Écrans du programme · exemples d’activités fictives"
 };

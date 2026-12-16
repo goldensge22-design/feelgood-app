@@ -1077,5 +1077,15 @@ window.LANG["it"] = {
   "pl20_biz": "Aziende · Un’organizzazione personale per abitudini più efficaci",
   "pl20_biz_p": "Stabilisci priorità e procedi a piccoli passi. Allena concentrazione, ripresa dopo interruzioni e controllo prima della scadenza per trovare il tuo metodo.",
   "pl20_example": "«Rimando sempre i compiti» → «Iniziamo da una domanda?» → «A piccoli passi è più facile» → «La prossima volta li dividerò da solo»",
-  "pl20_goal": "Inizia con il supporto dell’IA e impara a guidare la tua vita quotidiana."
+  "pl20_goal": "Inizia con il supporto dell’IA e impara a guidare la tua vita quotidiana.",
+  "pl26_title": "Organizzate compiti e attività secondo le caratteristiche cognitive di ogni studente.",
+  "pl26_intro": "«Prima i compiti». Ripetete le stesse parole anche oggi? Scegliete insieme le cose da fare oggi con un metodo adatto a vostro figlio, aiutandolo a fare esperienza nel cominciare da solo.",
+  "pl26_steps": "Scegliere attività e orario → Agire → Scrivere un pensiero sulla lettura → Rivedere il museo e i resoconti mensili",
+  "pl26_guardian_title": "Incoraggiate vostro figlio al momento giusto, anche da lontano.",
+  "pl26_guardian_body": "Ricevete notifiche sugli orari e sui resoconti delle attività che vostro figlio condivide e offritegli un sostegno affettuoso quando serve.",
+  "pl26_screen_day": "Il programma di oggi scelto da me",
+  "pl26_screen_reading": "Un mio pensiero dopo la lettura",
+  "pl26_screen_museum": "Il mio museo degli impegni quotidiani",
+  "pl26_screen_month": "Ripercorrere un mese di attività",
+  "pl26_sample": "Schermate del programma · esempi di attività immaginarie"
 };

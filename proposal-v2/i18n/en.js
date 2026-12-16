@@ -1077,5 +1077,15 @@ window.LANG.en = {
   "pl20_biz": "Companies · Personal work routines for more effective habits",
   "pl20_biz_p": "Set priorities and work in small steps. Practise focusing, returning after interruptions and checking before deadlines to find ways of working that use strengths and address difficulties.",
   "pl20_example": "“I keep putting homework off.” → “Shall we start with one question?” → “Smaller steps made it easier.” → “Next time, I'll break it down myself.”",
-  "pl20_goal": "Begin with AI support and work towards directing your own daily life."
+  "pl20_goal": "Begin with AI support and work towards directing your own daily life.",
+  "pl26_title": "Manage students’ homework and activities around their cognitive traits.",
+  "pl26_intro": "“Homework first.” Repeating the same words again today? Plan today’s tasks together in a way that suits your child, and help them build experience in starting on their own.",
+  "pl26_steps": "Choose an activity and time → Take action → Write a line about your reading → Reflect through the museum and monthly records",
+  "pl26_guardian_title": "Offer encouragement when it matters, even from afar.",
+  "pl26_guardian_body": "Receive notifications about the schedules and activity records your child shares, and offer warm encouragement when needed.",
+  "pl26_screen_day": "Today’s plan, chosen by me",
+  "pl26_screen_reading": "One line of my thoughts after reading",
+  "pl26_screen_museum": "My museum of everyday efforts",
+  "pl26_screen_month": "Reflecting on a month of action",
+  "pl26_sample": "Program screens · fictional activity examples"
 };

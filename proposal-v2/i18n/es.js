@@ -1077,5 +1077,15 @@ window.LANG["es"] = {
   "pl20_biz": "Empresas · Rutinas de trabajo propias para hábitos más eficaces",
   "pl20_biz_p": "Prioriza y trabaja en pequeños pasos. Practica la concentración, la vuelta tras interrupciones y la revisión antes del plazo para encontrar tu forma de trabajar.",
   "pl20_example": "«Siempre pospongo los deberes» → «¿Empezamos por una pregunta?» → «En pasos pequeños fue más fácil» → «La próxima vez los dividiré yo»",
-  "pl20_goal": "Empieza con apoyo de la IA y avanza hacia dirigir tu propia vida cotidiana."
+  "pl20_goal": "Empieza con apoyo de la IA y avanza hacia dirigir tu propia vida cotidiana.",
+  "pl26_title": "Organice las tareas y actividades según las características cognitivas de cada estudiante.",
+  "pl26_intro": "«Primero, los deberes». ¿Hoy vuelve a repetir lo mismo? Planifiquen juntos las tareas de hoy de una forma que se adapte a su hijo y ayúdele a ganar experiencia al empezar por sí mismo.",
+  "pl26_steps": "Elegir actividad y horario → Actuar → Escribir una línea sobre la lectura → Revisar el museo y los registros mensuales",
+  "pl26_guardian_title": "Ofrezca ánimo en el momento adecuado, incluso a distancia.",
+  "pl26_guardian_body": "Reciba notificaciones de los horarios y registros de actividades que su hijo comparte y bríndele apoyo cuando lo necesite.",
+  "pl26_screen_day": "El plan de hoy, elegido por mí",
+  "pl26_screen_reading": "Una línea de mis ideas tras leer",
+  "pl26_screen_museum": "Mi museo de esfuerzos cotidianos",
+  "pl26_screen_month": "Revisar un mes de práctica",
+  "pl26_sample": "Pantallas del programa · ejemplos de actividades ficticias"
 };

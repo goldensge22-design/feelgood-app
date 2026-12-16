@@ -1077,5 +1077,15 @@ window.LANG["vi"] = {
   "pl20_biz": "Doanh nghiệp · Quản lý công việc phù hợp để tạo thói quen hiệu quả",
   "pl20_biz_p": "Ưu tiên và thực hiện từng bước. Luyện tập trung, quay lại sau gián đoạn và kiểm tra trước hạn để tìm cách làm việc phù hợp.",
   "pl20_example": "“Em cứ hoãn bài tập.” → “Bắt đầu một câu nhé?” → “Chia nhỏ dễ hơn.” → “Lần sau em tự chia.”",
-  "pl20_goal": "Bắt đầu với AI hỗ trợ, dần tự mình dẫn dắt cuộc sống hằng ngày."
+  "pl20_goal": "Bắt đầu với AI hỗ trợ, dần tự mình dẫn dắt cuộc sống hằng ngày.",
+  "pl26_title": "Quản lý bài tập và hoạt động theo đặc điểm nhận thức của từng học sinh.",
+  "pl26_intro": "“Làm bài tập trước nhé.” Hôm nay bạn lại lặp lại câu nói ấy? Hãy cùng con chọn việc cần làm hôm nay theo cách phù hợp, giúp con tích lũy trải nghiệm tự bắt đầu.",
+  "pl26_steps": "Chọn hoạt động và thời gian → Thực hiện → Viết một dòng sau khi đọc → Nhìn lại qua bảo tàng và ghi chép hằng tháng",
+  "pl26_guardian_title": "Dù ở xa, vẫn động viên đúng lúc.",
+  "pl26_guardian_body": "Nhận thông báo về lịch và ghi chép hoạt động mà con chia sẻ, rồi gửi lời động viên ấm áp khi cần.",
+  "pl26_screen_day": "Kế hoạch hôm nay do tôi chọn",
+  "pl26_screen_reading": "Một dòng suy nghĩ sau khi đọc",
+  "pl26_screen_museum": "Bảo tàng lưu giữ nỗ lực của tôi",
+  "pl26_screen_month": "Nhìn lại một tháng thực hiện",
+  "pl26_sample": "Màn hình chương trình · Ví dụ hoạt động giả định"
 };
