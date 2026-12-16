@@ -764,3 +764,37 @@ Drive 검증과 복구 기록 저장 뒤 C의 `organ-approval-20261209/backend/b
 Windows 임시 폴더 `ClaudeModernInstaller`의 `Claude.msix`는 Claude Desktop 19.28495.1.0 x64용 설치 패키지다. [공식 Windows 설치 패키지 안내](https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows)
 
 [공식 MSIX 배포 주소](https://claude.ai/api/desktop/win32/x64/msix/latest/redirect)에서 패키지 전체를 스트리밍해 C에 두 번째 파일을 쓰지 않고 원본과 SHA-256을 대조했다. 확인 시점에 배포된 패키지는 327588767바이트이며 `3c8053d0e383c0fe8453bab974ccada51574d22151bd7ef4ae696c8c12835e50`으로 일치했다. 설치 패키지의 앱 실행 파일과 리소스는 별도 경로에서 실행 중인 설치본의 대응 파일과도 각각 일치했다. 공식 주소는 최신 버전을 제공하므로 나중에 정확히 같은 버전이 필요하면 설치 전에 패키지 버전과 SHA-256을 다시 확인한다.
+
+## 2026-12-17 플래너 임시 검수 이미지 사본 복원
+
+[회사 비공개 NUVIA의 검증한 플래너 계정용 자산](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/4d433a6de4830094398b2cb0b32fdb1f8587e3dc/apps/shell/public/planner-account)을 기준으로 Windows의 `Temp/nuvia-planner-journey-fix-20261215` 하위 검수 출력에 있는 이미지 사본을 대조했다. 원격 활성 검증 브랜치에서 이 커밋의 도달 가능성을 확인했다. 총 25개 상대 경로를 18개 검수 출력 폴더에서 확인했으며, 모든 사본이 동일한 Git blob으로 복원 가능하다.
+
+복원할 때는 아래 상대 경로를 원격 커밋의 `apps/shell/public/planner-account` 아래에서 가져와 대상 검수 폴더의 같은 상대 경로에 둔다. 대상 폴더는 `academy-resume-final`, `activity-goal-final-build`, `activity-notes-final`, `activity-partial-operating-baseline`, `activity-partial-save-recovery-build`, `compact-dialogs-final`, `daily-reading-note-final`, `map-time-final`, `map-time-finish-final`, `museum-polish-final`, `museum-wall-final`, `prepared-homework-final`, `reading-curation-final`, `reading-museum-operating-build`, `report-bridge-final`, `report-bridge-reading-final`, `simple-activity-popup-final`, `today-suggestions-final`다.
+
+| 검수 출력 내 상대 경로 | 바이트 | Git blob |
+| --- | ---: | --- |
+| `assets/nuvia/activities/english-speech.webp` | 1656968 | `a58a90c75694b70848a1b28bfafc18aa737b0956` |
+| `assets/nuvia/activities/piano-practice.webp` | 1895552 | `4b350182b4e0e7504b3ba75050c88fc62b326753` |
+| `assets/nuvia/galleries/achievement-nano-primary.webp` | 4110982 | `d1287e2554ad80429a49b4f3b8d5e858ef181359` |
+| `assets/nuvia/galleries/growth-nano-primary.webp` | 3710188 | `27ac72fea9de6e260bafeb460dfe0de54592a6b2` |
+| `assets/nuvia/galleries/growth-nano-revised.webp` | 3837878 | `05c750fac50865c9e9cc6410ec80fbebca39fd92` |
+| `assets/nuvia/galleries/health-nano-primary.webp` | 3811188 | `8856fa254bc30878faafd4b387e16053a031c6dd` |
+| `assets/nuvia/galleries/health-nano-revised.webp` | 4043590 | `15fa9e3de11de774e18adc06920d4aacc52b96f1` |
+| `assets/nuvia/galleries/learning-nano-primary.webp` | 3042678 | `cb767615a2c004563eb0a7a5971d175461d74729` |
+| `assets/nuvia/galleries/learning-nano-revised.webp` | 3918064 | `ecbfafa57b3351c3dc43742c3f1373d6f01f5b4f` |
+| `assets/nuvia/galleries/lobby-nano-primary.webp` | 4656976 | `9cf7fd4c9c6fcde3a5886b44721ced3f9b4f8c53` |
+| `assets/nuvia/galleries/memories-nano-primary.webp` | 3523282 | `ede900fd8e653d9352a936391e0a98a8ccf2c008` |
+| `assets/nuvia/galleries/museum-nano-front-open.webp` | 2796938 | `8cb3ba569a7a4d2a8a6dbc9fc3f580be40826877` |
+| `assets/nuvia/galleries/museum-nano-front.webp` | 2365260 | `f6607d1ecc17ea8d6d8385db2de0bcaf6abd7dd7` |
+| `assets/nuvia/galleries/reading-nano-primary.webp` | 3700842 | `603b4ab1e12c7e66a039d47c7a1458785fa036de` |
+| `assets/nuvia/galleries/strategy-nano-primary.webp` | 3743766 | `e7fa8f75349249bc8aed128e8907c4ce54327270` |
+| `assets/nuvia/galleries/talent-nano-primary.webp` | 3466666 | `d196d9a080017269327a3d12b946826f350f0222` |
+| `assets/nuvia/galleries/talent-nano-revised.webp` | 3869018 | `dd33991d939bd06bf59b2774cad94060d8062329` |
+| `assets/nuvia/objects/start-key-nano-clean.webp` | 1374684 | `f3fd4b252d147ec0836e3016cc110bd2057e554f` |
+| `assets/nuvia/scenes/adult-a-focus-room-1530x2720.webp` | 2728444 | `e37f3f6e2396f838d513677f7f8d67bde7f4445b` |
+| `assets/nuvia/scenes/adult-my-day-room-1530x2720.webp` | 2802002 | `aa8a09efd8216058ccc602124c14273b66a141a2` |
+| `assets/nuvia/scenes/elementary-a-focus-room-1530x2720.webp` | 2699220 | `8a442ee787e8a43966bf71ec143942f776565bf7` |
+| `assets/nuvia/scenes/elementary-my-day-room-1530x2720.webp` | 2793690 | `5b4f00f5c85b017e4c22e9ee197cb9882671b8b1` |
+| `assets/nuvia/scenes/home-entry-2p5d.webp` | 2734828 | `faea72dbb2aeac9ae2db25e2229e10e1839c1a63` |
+| `assets/nuvia/scenes/teen-a-focus-room-1530x2720.webp` | 2585868 | `556e0066b3023bfc970784e0a54eb4f8a8015c82` |
+| `assets/nuvia/scenes/teen-my-day-room-1530x2720.webp` | 2611916 | `47d878b9511dc1e98ae9e0ee6d65bd205aa5ec01` |
