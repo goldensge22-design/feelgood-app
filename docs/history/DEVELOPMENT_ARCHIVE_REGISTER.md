@@ -991,3 +991,18 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 | [docs/history/deliverables/NUVIA_HISTORY_IMAGE_CONCEPTS_2026-10-04.zip](https://drive.google.com/file/d/1ZROH3d7mYh3VTr0brSIQ5TX4NLKyM1pT/view?usp=drivesdk) | 10614409 | `e07efa29951c5b3a0838eca9d9705fe5f36a5383a8e2f91a64418b3afb5499b3` |
 | [docs/history/deliverables/NUVIA_HISTORY_UIUX_CONCEPTS_2026-10-04.zip](https://drive.google.com/file/d/10lF9C2qXsxH-RUQitVvTWpZTTsJPAzgQ/view?usp=drivesdk) | 5426686 | `6db26981748704307680bac572a76315d37725ff48fae8aa0c85179ee6d9ae38` |
 | [docs/history/deliverables/NUVIA_HISTORY_UPPER_ELEMENTARY_UIUX_2026-10-05.zip](https://drive.google.com/file/d/1MreYoua6HBuq4l-afqAC0IhXLhrvgRGb/view?usp=drivesdk) | 7174992 | `5228dec7fc565b82c4404c0d9577dd747c0da8a36b39244d67c6ffdf32b3c4ad` |
+
+## 2026-12-17 이전 D-CAS 영상·홍보 패키지·NUVIA 검토 ZIP 보관
+
+이전 전달본을 회사 비공개 Drive에 저장하고 SHA-256과 파일 크기를 대조했다. 다음 위치에서 원본을 복원한다.
+
+| 이전 위치 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [output/b2c-ai-necessity-review-20261128/studio-card-match-reference/DCAS_성인_한국어_전체_검수본.mp4](https://drive.google.com/file/d/1xWbieEYUZgTxMLNJ4vJH0E8ruC78JCMC/view?usp=drivesdk) | 68590602 | `c9bb0df752c8c82c757fd838debda5671b5f105c4fd5a500c817e87cb1e8c25b` |
+| [output/b2c-ai-necessity-review-20261128/studio-card-match-reference/DCAS_청소년_한국어_전체_검수본.mp4](https://drive.google.com/file/d/1ktFcxpqgZmm33EaqOji_w7Y06LIxPycG/view?usp=drivesdk) | 60041911 | `8cc236670b6d03c42539bed57862405bbcb305c59ba53986dabc0f196b265e5d` |
+| [output/b2c-ai-necessity-review-20261128/DCAS_adult_누비아카드_ElevenLabs_한국어_완성본.mp4](https://drive.google.com/file/d/1amfY0e4dp-vbKj7ttbx0HYM5Se5T40k9/view?usp=drivesdk) | 54741837 | `b81905caa7c55e66fee9dab071ec1f0de18add0a39cf2453b64f762b7a456ed7` |
+| [output/b2c-ai-necessity-review-20261128/DCAS_teen_누비아카드_ElevenLabs_한국어_완성본.mp4](https://drive.google.com/file/d/1v5C5KR3CPewH-N9DwGmZRMrDRShiQtnz/view?usp=drivesdk) | 46468929 | `629cd1bb3f42a1db498f1ff091e0275c99096bd729e5c1f472260e7d27e8bcb3` |
+| [output/social-benchmark-20261201/production-v1/PRODUCTION_PACKAGE.zip](https://drive.google.com/file/d/1z549CHSi-EZx8Aq-1EGBMOTLA6F5-1z8/view?usp=drivesdk) | 53727548 | `86828a15b13ef8fb7d2bb5b098e919a33d46d1b70067869229c07c01b56faf2d` |
+| [output/social-benchmark-20261201/production-v1/PRODUCTION_PACKAGE_V2.zip](https://drive.google.com/file/d/14lt3JMz61NhXViKakRKsRhaGfszYFFqJ/view?usp=drivesdk) | 53727483 | `215b0bbabdc8a8c6919850f6cfc608ac84e6782c182c614ec7cd195a4d3a7fec` |
+| [Downloads/ElevenLabs_Build_the_private_Korean_D-CAS_adult_16_9_full_gui_D-CAS_Adult_Working_Revision_(exact_Jessi_narrati (2).mp4](https://drive.google.com/file/d/1FFylLijesCsEKTkTKfO9BnvLvl_6T221/view?usp=drivesdk) | 39018019 | `6099e689e0555056a5098c3e92dcc14e414cd00f88879c71030dcf65ea776a3d` |
+| [Downloads/NUVIA_YOUTH_MALAY_PRODUCTION_CANDIDATE_474158F.zip](https://drive.google.com/file/d/1gIV54x4FrH5miMJYiTeOUQwU8iEH4_cj/view?usp=drivesdk) | 25703241 | `02643583021db4c15031e2c41c226343bcb2768be09e0f5d06438bef71b72661` |
