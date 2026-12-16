@@ -829,3 +829,48 @@ Windows 임시 폴더 `Temp/nuvia-planner-journey-fix-20261215` 아래의 이전
 대상 검수 사본은 `activity-goal-release-source`, `activity-partial-save-source`, `compact-dialogs-source`, `daily-reading-note-source`, `followup-integration`, `mission-detail-source`, `monthly-report-baseline-bc72ad1c`, `reading-curation-source`, `reading-museum-operating-source`, `recommendations-source`, `source`, `timing-controls-source`다. 복원할 경우 앞선 플래너 임시 검수 이미지 표의 상대 경로를 각 폴더의 `public` 아래에 둔다. 소스 변경, 검수 스크립트, 화면 캡처와 로그는 보존한다.
 
 삭제 직전 300개 파일 모두의 Git blob을 다시 계산해 원격 대응 자산과 일치하는 것을 확인했다. C 사본 300개를 정리한 직후 여유 공간이 940941312바이트 늘었다. 동일한 임시 영역에 있던 MySQL 검수 DB는 복원 근거를 확인하지 못해 이 정리 범위에서 제외했다.
+
+## 2026-12-17 12월 13일 FeelGood 홍보 이미지 전달본 보관
+
+회사 비공개 Drive의 `개발 종료본 보관 2026-12-14` → [FeelGood 홍보 이미지 전달본 2026-12-13](https://drive.google.com/drive/folders/1gua-f-bQ1sjUD7XDq6h_obYiE12iUnG9)에 이전 전달 PNG 36개를 보관했다. 원본 28개와 수정본 8개는 파일명이 겹칠 수 있어 `exports`, `exports-v2` 하위 폴더를 그대로 유지했다. 36개 모두 원본과 SHA-256, 크기, 상위 폴더, 비공개 상태를 확인했다.
+
+복구 경로는 `output/social-nextday-20261213` 아래의 표에 있는 상대 경로다. 내려받은 뒤 SHA-256을 대조한다. 생성 원본, 디자인 검수 이미지 및 승인 기록은 기존 작업 자료로 보관한다.
+
+| 상대 경로 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| `exports/W50-SUN-N_blog_ko_01.png` | 2880952 | `cccb10e0ff5c25dcb078f315897959a31d6fd3859a52bf5e27404430e1a6cd94` |
+| `exports/W50-SUN-N_blog_ko_02.png` | 3277665 | `666fc5a1b1e31ba34dbdefead7a2e653b0c8ffd8bdbe53306b06d0513b3e485b` |
+| `exports/W50-SUN-N_ig_en_01.png` | 2499160 | `08726207b8dcd41690b0a8e2394574fa4a933f20264e8fb9ea473781d54ce41e` |
+| `exports/W50-SUN-N_ig_en_02.png` | 3342879 | `3ac3f0b661c693071da0717785c9bedac32820a25f26fadd890f4259f1958e42` |
+| `exports/W50-SUN-N_ig_en_03.png` | 2979201 | `6bd07d87eaa392ccdaec63e7d9bf7ebcd0563bf3a6ffcd23c0c637c338bc7e4a` |
+| `exports/W50-SUN-N_ig_en_04.png` | 3372944 | `e571a16ebb4cc94273e0b316dad3ec9b7958737487640e2b754fbead3805db48` |
+| `exports/W50-SUN-N_ig_en_05.png` | 3544606 | `195f22cc8138c091dc7166563103ede84e69d62c6f4de104f7b68826e51de570` |
+| `exports/W50-SUN-N_ig_en_06.png` | 3171546 | `636b19d6b33f35287e3628f5437faa6aa3bdfc2a81cffddc4a014ae9cf21547c` |
+| `exports/W50-SUN-N_ig_ko_01.png` | 2634698 | `4fecd9898dbcbc0c89d320db6b5fd84bbd75f86d287c7edb46ee29a4d1dd8f2a` |
+| `exports/W50-SUN-N_ig_ko_02.png` | 3193155 | `e6fa01b533d25d7f6f64f21bff7f1abb8edd9443435eafeec91fef83f4f44906` |
+| `exports/W50-SUN-N_ig_ko_03.png` | 2947202 | `1136338fc194af0fcc2af798f8c7e66f981bd7412a7a6f912771ba16ad4496d3` |
+| `exports/W50-SUN-N_ig_ko_04.png` | 3466145 | `c3b59f0261702aba881f47871d404091a4e030b45f6f3d399f6bf48286f96a67` |
+| `exports/W50-SUN-N_ig_ko_05.png` | 3609412 | `51338c560aecb762328ea210e3df6e9df8ad3e39c5071158d040e16d787696cc` |
+| `exports/W50-SUN-N_ig_ko_06.png` | 3228243 | `2ac34d747147f468bdd612363fac57f11808ce52a1d8b1e6db630fd9fe45154e` |
+| `exports/W50-SUN-P_blog_ko_01.png` | 3281259 | `fc7e54d96594a352df4fc58400d252dcd6e4e6cd695a6c7f0efa7517fa619159` |
+| `exports/W50-SUN-P_blog_ko_02.png` | 3634996 | `63f59a643929621fd2636d24b915dcba92c0a98ee3563fe90fb65b48f8dbad33` |
+| `exports/W50-SUN-P_ig_en_01.png` | 3203389 | `5f52ab0a9202ec944c0f355e39412fe3c8c4212a3a257a89b4fa667458117613` |
+| `exports/W50-SUN-P_ig_en_02.png` | 3702135 | `020d1c89c1c33622b659d527dbdbda9a17ce9a555338141294eff33e91178108` |
+| `exports/W50-SUN-P_ig_en_03.png` | 3149146 | `0059e1c9131d6be77b2b8f2c2cf0ce8faefca8d1c8cf16470a2c7cc4b0b0f390` |
+| `exports/W50-SUN-P_ig_en_04.png` | 3200514 | `29eca704ac38163b7b27a07aabb6455bb8f12bf2ad18ba2634f434d651e32b3a` |
+| `exports/W50-SUN-P_ig_en_05.png` | 3022536 | `868768e2044c09b768bade9e3b4a6102579f583cf86894818dc14b3c0f222ed9` |
+| `exports/W50-SUN-P_ig_en_06.png` | 3625023 | `371ccb48c5f86c80636c6794ebc5bf9a2aa10235201f7a7a0a8ea51957b905ad` |
+| `exports/W50-SUN-P_ig_ko_01.png` | 3440095 | `6331b5232c31befd6c0785796b1725404ff5165d3a7735ed64f4d53f7294beff` |
+| `exports/W50-SUN-P_ig_ko_02.png` | 3440640 | `ed5424bee1ff1e4cda54ac31950ca63120df6bd74499c9b3ffa81343cc770419` |
+| `exports/W50-SUN-P_ig_ko_03.png` | 3442738 | `4e0d9b2e2bb0b974c5458b12a16a9c2aeeff1d6d5a11b7c122c6f86b171d35c3` |
+| `exports/W50-SUN-P_ig_ko_04.png` | 3063066 | `291f2b46392d75f68e94b6bd5b01fa666832767432780d9686cba95a7ab677ed` |
+| `exports/W50-SUN-P_ig_ko_05.png` | 2730469 | `b621e94e0d012a9352d8955af8a5095206c75b5f4053180c74cb900e4ca18bb7` |
+| `exports/W50-SUN-P_ig_ko_06.png` | 3409359 | `6c79a273539536aaa856fb4257479d26072fcbc65720352614d4361ab809562d` |
+| `exports-v2/W50-SUN-N_ig_en_05.png` | 3482212 | `b820d7bf561b47072dc0bdfae36428c7a77cedfc585dede1ffde1fc9bb5409e0` |
+| `exports-v2/W50-SUN-N_ig_ko_04.png` | 3348945 | `69299c6c4f8e59b328a476b82cfbb16e1b1e52eab591a89ca43a8ac867ae28a2` |
+| `exports-v2/W50-SUN-N_ig_ko_06.png` | 3111160 | `e4268caff645b4518b06be446b5aa87a56c6123861fe60cf747db05b8c023afd` |
+| `exports-v2/W50-SUN-P_ig_en_01.png` | 3154342 | `df241144697b8a2f4f6ee1021b4f0f0d62dfc8da5ed937c410b2273cbf5e0f78` |
+| `exports-v2/W50-SUN-P_ig_en_04.png` | 3079517 | `a5f55e2b0bff2958a251d6a981e05bddba9bd794e1fe440d88bf9d950d04a07e` |
+| `exports-v2/W50-SUN-P_ig_en_05.png` | 2945561 | `990c3f2f241f3826598e78f38790b2a788d664ad2b251d977b328f5b628696ff` |
+| `exports-v2/W50-SUN-P_ig_ko_03.png` | 3344779 | `898b1a7b9844c11281d0c44d12784f738c25f6f3120fc681ede7592afc65923d` |
+| `exports-v2/W50-SUN-P_ig_ko_06.png` | 3303369 | `e728a5c7c113d32095ade750b7dfc59998e3b317ae60cb369f6c730aa80ea973` |
