@@ -656,3 +656,14 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 C의 `apps/planner/dist`와 `apps/planner/node_modules`는 클라우드 빌드·설치로 재생성이 확인됐다. 로컬 삭제 명령이 실행 정책에서 차단되어 두 폴더는 남아 있다. 전체 로컬 저장소의 별도 Git 참조와 다른 프로그램의 생성 자료는 개별 검증이 필요하다.
 
 비공개 Codex Cloud 환경의 설치 스크립트에 위 브랜치를 선택하고 스냅샷이 포함됐는지 검증하는 절차를 저장했다. 환경이 `나만`으로 게시됐고 새 Cloud 세션이 열리는 것을 확인했다. 새 세션 내부의 실제 체크아웃은 별도로 확인해야 한다. 환경의 초기 마운트는 이전 고정 SHA를 사용하며, 새 브랜치는 설치 절차에서 선택하도록 구성했다.
+
+## 2026-12-16 플래너 이전 작업 이력 보존
+
+C의 플래너 작업 저장소를 대조했다. 로컬 브랜치·태그의 끝 커밋 10개는 회사 비공개 GitHub에서 복원 가능하다. 현재 개발본의 기존 HEAD는 위 개발 브랜치의 조상 커밋으로 확인했다. 로컬 Git 이동 기록에만 남아 있던 커밋 두 개도 별도의 복구 브랜치로 보존하고 원격 커밋을 대조했다.
+
+| 구분 | GitHub 복구 브랜치 | 커밋 |
+| --- | --- | --- |
+| 초등 플래너 저장 후 탐색 검수 이전본 | [codex/planner-history-recovery-save-20261216](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/codex/planner-history-recovery-save-20261216) | `4483b0c26e62ade276ada7dede44b9a60b2169aa` |
+| 기업 키워드·스토리 작성 흐름 이전본 | [codex/planner-history-recovery-company-flow-20261216](https://github.com/FEELGOOD-Co-LTD/nuvia/tree/codex/planner-history-recovery-company-flow-20261216) | `e6b7cb18586ec10da5366fd69b70eaeb6f0d64f8` |
+
+위 참조는 복구용이며 현재 개발 브랜치에 병합하지 않았다.
