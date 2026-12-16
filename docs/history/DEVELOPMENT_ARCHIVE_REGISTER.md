@@ -800,3 +800,7 @@ Windows 임시 폴더 `ClaudeModernInstaller`의 `Claude.msix`는 Claude Desktop
 | `assets/nuvia/scenes/teen-my-day-room-1530x2720.webp` | 2611916 | `47d878b9511dc1e98ae9e0ee6d65bd205aa5ec01` |
 
 C에서 위 18개 검수 출력 폴더의 사본 450개를 삭제했다. 후속 대조에서 `baseline`, `guide-nav-preview`, `mission-dock-preview`의 동일한 25개 상대 경로도 같은 Git blob으로 복원 가능함을 확인했다. 원본으로 삼은 GitHub 자산과 검수 코드·로그는 같은 위치에 보존한다.
+
+후속 3개 폴더에서도 원격과 일치한 사본 75개를 삭제했다. 합계 21개 검수 출력 폴더의 이미지 사본 525개, 1648090248바이트를 C에서 정리했다. 각 파일은 삭제 직전에 Git blob을 다시 계산해 대조했고, 검수 소스·스크립트·로그와 다른 생성물은 유지했다.
+
+Claude Desktop 임시 `Claude.msix`도 공식 배포본과 일치한 사본만 삭제했다. 설치된 Claude 프로세스가 계속 실행되는 것을 확인했다. 이번 두 범위에서 제거한 파일은 총 526개, 1975679015바이트다.
