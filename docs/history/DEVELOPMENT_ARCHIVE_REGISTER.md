@@ -625,3 +625,18 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 | `feelgood-git-history.bundle` | 2009241499 | `a275ed8523d8707a07da6c0329d2152aec24347683c74fca805236e1ad6d886f` |
 
 `git bundle verify`에 통과했고 이력 복원에 필요한 기존 저장소가 필요 없는 독립형 백업이다. 참조 150개를 포함하며, 그중 서로 다른 끝 커밋 5개는 확인한 GitHub 원격 브랜치에서 도달할 수 없었다. 복구할 때는 Drive 파일의 SHA-256을 대조한 뒤 별도 디렉터리에 `git clone --mirror <bundle> <복구폴더>`를 실행하고 `git show-ref`로 참조를 확인한다.
+
+## 2026-12-16 NUVIA 플래너 클라우드 실행 경로
+
+| 항목 | 확인한 위치와 값 |
+| --- | --- |
+| 원격 소스 | [FEELGOOD-Co-LTD/nuvia](https://github.com/FEELGOOD-Co-LTD/nuvia) |
+| 개발 환경 | Codex Cloud의 `nuvia` 환경 → `/workspace/nuvia` |
+| 앱 위치 | `apps/planner` / npm 워크스페이스 `@nuvia/planner` |
+| 실행 기준 | `c654012c59d2eedef96f11a740289ef7322d1f2a` |
+| 환경 내부 주소 | `http://127.0.0.1:5173/planner/` |
+| 실행 증거 | Codex Cloud의 `nuvia 설정` 실행 기록 |
+
+클라우드에서 `npm ci --no-audit --no-fund --workspace @nuvia/planner`로 개발 의존성을 설치했고 약 6초가 걸렸다. `npm run build --workspace @nuvia/planner`가 성공했다. `./node_modules/.bin/vite apps/planner --config apps/planner/vite.config.ts --host 127.0.0.1 --port 5173 --strictPort`로 실행했고, Chromium에서 HTTP 200과 중학생 예시 결과 표시를 두 번 확인했다. 운영 계정과 DB를 사용하는 검증은 범위에 포함되지 않았다. 점검 서버 세션은 이후 끊겼으므로 접속 시 서버 실행 상태를 확인한다.
+
+설정은 Codex Cloud 환경 목록에서 재선택 가능하다. C의 플래너 개발 작업본 브랜치는 `codex/planner-activity-timer-20261122`이며, 클라우드 데모에서 확인한 커밋과 다르다. 해당 작업본에는 미커밋 변경이 있어 C에서 보존했다. 실제 개발본을 전환하려면 이 변경의 반영 여부, 의존성, 독립 실행 및 새 접속을 검증하고 C의 중복 사본 정리 근거를 갱신한다.
