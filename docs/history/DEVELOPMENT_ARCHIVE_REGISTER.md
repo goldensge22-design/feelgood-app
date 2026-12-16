@@ -1088,3 +1088,5 @@ MeCab 사전 3개(124,614,845바이트)는 C 사본 삭제를 확인했다. 기�
 | --- | ---: | ---: | --- |
 | [feelgood-social-benchmark-20261201-production-v1-images.zip](https://drive.google.com/file/d/1iiJ8jJRAISkn7bOWFL4J6en6SdpSnBPk/view?usp=drivesdk) | 28 | 56200311 | `c4d9edeae98d9ee5e7ba75384ea6cd78046d497f1ef416fb034afc79d46c70bb` |
 | [feelgood-suneung-ai-records-20261210-rendered-media.zip](https://drive.google.com/file/d/162SCTogs2RQhLmSHj07H8ESvK-4OdZIg/view?usp=drivesdk) | 22 | 51124716 | `6291426750ae3b146ac8a73c6ec15cec75825e8f34024b726eebc5c71ad9ea73` |
+
+홍보·수능 콘텐츠 이미지 50개(107,316,347바이트)의 C 사본이 삭제됐고, Syncthing 원격 삭제 표시가 없음을 확인했다.
