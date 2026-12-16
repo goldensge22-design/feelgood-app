@@ -949,3 +949,9 @@ OneDrive의 `문서/ChatGPT/D-CAS 기업 직무 탐색LAB/library/competency`에
 | [DCAS_청소년_한국어_결과안내.mp4](https://drive.google.com/file/d/1u6o-6nPgKd2Lri230S3jSLWtj_IaOfaJ/view?usp=drivesdk) | 34002739 | `e552174d4765dd26df3443f7e80cbd5a59bce8e549c2fec3f42716b4697a9f38` |
 | [DCAS_청소년_한국어_소개립싱크_수정.mp4](https://drive.google.com/file/d/1fq05RGyG8ww_shhC35WkkFz9VfZD8wMz/view?usp=drivesdk) | 33996519 | `7f8b27761953e23aa771fada76f18cdbb7edb7a89def68e49b47d02e71fef629` |
 | [DCAS_청소년_한국어_ElevenLabs_재편집.mp4](https://drive.google.com/file/d/1unCQuKGDRzOr2rEBWwpPq7b5xn4B_rFP/view?usp=drivesdk) | 36640288 | `a56afc42d9603658aed62648c838c40d5165cfc0059d168cb2cfcef58eb19dff` |
+
+기록한 영상 8개, 325,871,172바이트의 다운로드 사본을 C에서 삭제한 것을 확인했다.
+
+## 2026-12-17 NUVIA 이전 Git 이력 보관
+
+[`nuvia-git-history.bundle`](https://drive.google.com/file/d/1yB2jK6RQovDHOHKVUWq6WICR7Ruu66xR/view?usp=drivesdk)을 회사 비공개 Drive에서 확인했다. 크기 56,531,338바이트, SHA-256 `fce2b7cbf6631cc5917b6a432966b4e01972b47d237492aa8dfaff12b4f6b4b3`다. 원본 번들 검증에서 의존 번들을 요구하지 않는 완전한 이력을 확인했으며 Drive가 계산한 SHA-256이 일치했다. 복원할 때 이 파일을 내려받아 해시를 확인한 후 Git bundle에서 브랜치를 읽는다.
