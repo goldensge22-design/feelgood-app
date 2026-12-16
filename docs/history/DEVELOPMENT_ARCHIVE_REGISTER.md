@@ -1024,3 +1024,18 @@ K-PASS 검수 빌드의 중복 자산 166개, 165,392,952바이트를 C에서 �
 | [feelgood-social-20261206-images-part-1.zip](https://drive.google.com/file/d/1cPVv2e3t4WoKHfa8TbpVLSxXadwT4asf/view?usp=drivesdk) | 51534520 | `4409e338c2feec02b5dd909b61529d1acfbe198f7b127b7a1fa34b0dc95aa0e5` |
 | [feelgood-social-20261206-images-part-2.zip](https://drive.google.com/file/d/1eMA1nP3RqSwDhNlkkwY_8Fpkz9_ANeee/view?usp=drivesdk) | 49429361 | `7fd1018235c8701a7bdd0c212e0de8db7d5bd6c4a7c20eabf4cae5066150381d` |
 | [feelgood-social-20261206-images-part-3.zip](https://drive.google.com/file/d/1132aYbygJm3mG-uwUfaJozaI72nsAiKm/view?usp=drivesdk) | 48079976 | `f38055ddeeee1b5ee6eb489546e78140e18e3fcd22a99e70d9c63880f546a161` |
+
+12월 6일 홍보 이미지의 C 사본 60개(149,030,899바이트)를 제거했다.
+
+## 2026-12-17 12월 7일 홍보 이미지 이전본
+
+이전 홍보 이미지 96개를 회사 비공개 Drive의 ZIP에 보관했다. 복원 시 각 ZIP의 `RESTORE-MANIFEST.json`에서 원래 경로와 이미지별 해시를 확인한다.
+
+| ZIP | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [feelgood-social-20261207-images-part-1.zip](https://drive.google.com/file/d/1pOSUh8BCyeS8VpGZEc_g_vm_XbjvSyvm/view?usp=drivesdk) | 42745757 | `83dcd37a0a6d2ae1e9b231c3643a71ab24a02956d59c9d8423f8fa58e0a2aabf` |
+| [feelgood-social-20261207-images-part-2.zip](https://drive.google.com/file/d/1aA_OobuRWoCRxIEDhhLNVXgzT66TWiEw/view?usp=drivesdk) | 43587964 | `73004a2ab433c822832fa521e06db76d870e10e9d3793702d9b6cc47ae7b9283` |
+| [feelgood-social-20261207-images-part-3.zip](https://drive.google.com/file/d/1vqz_WafoVGh2RlVeH4qPEMnHLgcqsfSu/view?usp=drivesdk) | 44616143 | `fca0f0126edc847e5f6b1350ec1a4d598e9331a1823434de1ac83b097148b441` |
+| [feelgood-social-20261207-images-part-4.zip](https://drive.google.com/file/d/14WqfOkY9YmZd6LUElqoN1K5I9L7uhdyA/view?usp=drivesdk) | 42265885 | `8a3481b2406837b0c32f56a9ecddbba750ac8ec92fbc54b7e89ba5b095205d6c` |
+| [feelgood-social-20261207-images-part-5.zip](https://drive.google.com/file/d/1cmvva5F8OTLBGX6qxWZR8b4WfYaQCcwR/view?usp=drivesdk) | 42964311 | `a2a4faa79187f3d2e7f816bb261675735509ea244c0f74639aa851d83420e4bd` |
+| [feelgood-social-20261207-images-part-6.zip](https://drive.google.com/file/d/15Tf-5g_iNcPyqn6hC3FBMVMbzZ0cuuvq/view?usp=drivesdk) | 15471821 | `b5fcfa35e38f64ec534ea30ec3df512e9227d4e50ad59c070407c6927836f2a1` |
