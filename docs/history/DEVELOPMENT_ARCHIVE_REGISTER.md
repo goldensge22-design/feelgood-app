@@ -593,3 +593,12 @@ NUVIA 임시 `monthly-report-reconcile-build`의 파일 97개를 `activity-parti
 | --- | ---: | --- |
 | `feelgood-six-month-desktop.mp4` | 92950900 | `e5d5a2a6eebfa0257df42a0b57deb279d5ce0bf66f322affeaef19eae18a0073` |
 | `feelgood-six-month-mobile.mp4` | 97997211 | `40b067ace81fae6b87cafcb9068410f3e9c0ea4f049ce41a2282366ae645d17d` |
+
+## 2026-12-16 NUVIA 말레이어 검수 ONNX 캐시 복원
+
+이전 오프라인 번역 검수의 ONNX 캐시 두 개는 [공개 모델의 고정 버전](https://huggingface.co/Xenova/m2m100_418M/tree/9c374f0b7aca709787cea97b047bfbbd1559d177/onnx)과 파일 크기, 원격 SHA-256이 일치했다. 필요할 때 아래 파일을 같은 버전의 `onnx` 캐시 폴더에 다시 받는다. 이 항목은 별도 CTranslate2 모델의 보관 기록과 구분한다.
+
+| 파일 | 바이트 | SHA-256 |
+| --- | ---: | --- |
+| [encoder_model_quantized.onnx](https://huggingface.co/Xenova/m2m100_418M/resolve/9c374f0b7aca709787cea97b047bfbbd1559d177/onnx/encoder_model_quantized.onnx) | 287856370 | `13a94e354a9140764eb81102d77d3ec6952d796e6f113c651eeb3c3443da0386` |
+| [decoder_model_merged_quantized.onnx](https://huggingface.co/Xenova/m2m100_418M/resolve/9c374f0b7aca709787cea97b047bfbbd1559d177/onnx/decoder_model_merged_quantized.onnx) | 344128178 | `007654bcabb6cea6fd3bde34ce933137b431330b3755781145d7b6906270b45a` |
