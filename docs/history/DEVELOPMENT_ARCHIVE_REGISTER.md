@@ -1166,3 +1166,7 @@ FeelGood의 원격에서 직접 확인되지 않은 이력은 회사 비공개 D
 [비공개 Cloud 검증](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)에서 `/workspace/feelgood-cloud-cutover`를 만들고 GitHub 기준 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`에 회사 Drive의 변경 37개를 복원했다. Drive와 복원 패치의 SHA-256, 37개 파일의 객체 해시를 대조했다. 담임용·학교 전체·학과별 화면은 모의 데이터로 최초 및 서버 재시작 뒤 모두 HTTP 200이었다. 360px에서 목차가 본문을 가려 모바일 화면 검수를 통과하지 못했다. 원본 보존 검사에 사용하는 HTML 3개와 기타 미추적 자료의 복구 범위도 남아 있다.
 
 Cloud에서 개발 화면을 띄우려면 위 디렉터리에서 `python -m http.server 8767 --bind 127.0.0.1 --directory school-dashboard-demo`를 실행한다. Cloud 내부 검증 주소는 `http://127.0.0.1:8767/?data=sample&lang=ko`이다. 결과와 재실행 기록은 Cloud의 `/workspace/feelgood-validation`에 있다. C 주 저장소는 보존했다. 5개로 분할한 이력 백업의 C 내 임시 생성 사본 제거는 자동 실행 정책에 차단됐다.
+
+학교 대시보드의 미추적 파일 2개도 Cloud에 복원해 개별 해시를 대조했다. 성인 정책 검사(3개 화면, 15개 언어)와 결과 어댑터 검사를 통과했다. 360px 목차 겹침은 같은 조건에서 Git 베이스와 복원본 양쪽에 동일하게 재현됐다. 원본 대조용 HTML 3개는 여전히 미확보다. 누락 규칙 문서 15개는 [회사 비공개 Drive ZIP](https://drive.google.com/file/d/1RcX9xU9bpT7KHIyuMpFVuhdr5BGzOOUh/view?usp=drivesdk)으로 보존했다. SHA-256은 `4632ef8cad49568e185874bad785186350dc3447a30c45b8c34da2002f26cc7a`이다.
+
+이전 C 정리 과정에서 Common-P와 알림 작업본의 경로를 참조하던 로컬 의존성 링크 9개가 끊어져 복구했다. 남아 있는 동일 잠금 파일의 공용 의존성으로 다시 연결했고 C에 남은 8개 작업본에서 Next.js 14.2.35를 불러오는 것을 확인했다. 제품 소스와 공유 의존성의 실제 파일은 수정하지 않았다.
