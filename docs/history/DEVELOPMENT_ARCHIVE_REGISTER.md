@@ -1206,3 +1206,9 @@ bash /workspace/nuvia-recovery-validation/dev-three/run.sh practice
 ```
 
 동일 Cloud 환경의 `/workspace/nuvia-recovery-validation/RERUN.md`에 정확한 체크아웃과 접속 경로를 저장했다. 새 Cloud 환경 자동 시작과 다른 기기의 HTTP 미리 보기 또는 SSH 포워딩은 미검증이다. 이 세 작업본은 C의 공유 의존성 및 진행 중인 작업 경계를 확인하기 위해 로컬 사본을 보존했다.
+
+### 플래너 3개 C 중복 제거와 iMac 개발 전환 상태
+
+위 Cloud 실행 검증을 통과한 Practice, Operating Followup, Journey Fix의 C 작업 사본을 삭제했다. 원격 HEAD와 C HEAD 및 로컬 변경 없음이 다시 확인됐다. Windows에 남은 작업본이 사용하던 의존성 링크 6개는 기존과 동일한 실제 의존성 폴더와 같은 Git tree의 Contracts 소스로 옮겼다. 삭제 후 4개 작업본에서 Next.js 14.2.35 로딩을 확인했다. 제거한 C 파일의 합은 712,910,129바이트이며, 두 제거 작업 직전·직후를 합산한 C 여유 공간 증가는 741,605,376바이트다.
+
+사용자 결정대로 iMac을 기본 개발 컴퓨터로 사용한다. iMac 원격 연결과 Syncthing이 2026-12-17 점검에서 연결되지 않아 최신 C 전용 자료의 iMac 실물 복원은 미확인이다. 노트북의 동기화 저장소에도 여유 공간 1% 요건 오류가 남아 있다. iMac 복원 검증 전에는 C에서만 확보된 변경·데이터 사본을 유지한다.
