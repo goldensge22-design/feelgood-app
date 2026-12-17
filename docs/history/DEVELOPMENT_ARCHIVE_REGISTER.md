@@ -1172,3 +1172,9 @@ Cloud에서 개발 화면을 띄우려면 위 디렉터리에서 `python -m http
 이전 C 정리 과정에서 Common-P와 알림 작업본의 경로를 참조하던 로컬 의존성 링크 9개가 끊어져 복구했다. 남아 있는 동일 잠금 파일의 공용 의존성으로 다시 연결했고 C에 남은 8개 작업본에서 Next.js 14.2.35를 불러오는 것을 확인했다. 제품 소스와 공유 의존성의 실제 파일은 수정하지 않았다.
 
 규칙 문서 15개를 Cloud에 복원해 원본과 복원본의 파일별 해시를 대조했다. 앞서 복원한 39개 파일의 해시도 유지됐다. 상세 결과는 `/workspace/feelgood-validation/rules/`에 있다. 이번 검증으로 FeelGood 변경·추가 파일 54개를 확인했고, 전체 주 저장소와 C 전용 산출물은 계속 보존했다.
+
+## 2026-12-17 B2C 검토영상·제작자료 폴더 전체 복원
+
+`output/b2c-ai-necessity-review-20261128`의 5,977개 파일(1,135,359,307바이트)을 회사 비공개 Drive [폴더](https://drive.google.com/drive/folders/14LDEzS8A6V54mYh6kYjaOwfE2u81Nbmc)의 15개 ZIP에 저장했다. ZIP을 읽어 모든 파일의 SHA-256을 원본과 비교했고, 15개 업로드 뒤에도 Drive의 ZIP 크기·해시와 비공개 상태를 모두 확인했다.
+
+[복원 목록](https://drive.google.com/file/d/1jyKGe9moHYlajuo5TqJVyqotdaf6bEVV/view?usp=drivesdk)의 SHA-256은 `54b6f81ec1c40352bef0f730b9cce577486900d8c0f81f0fcfd5e2f7ae27ece1`이다. 15개 ZIP을 같은 빈 폴더에 풀고 각 ZIP의 `RESTORE-MANIFEST.json`으로 원래 상대 경로와 파일별 해시를 확인한다. 작업에 다시 연결할 때는 원래 경로 `output/b2c-ai-necessity-review-20261128` 아래로 복원한다. 현재 규칙과 제작 과정이 참조하는 15개(18,742,879바이트)는 C의 원래 경로에서도 보존한다.
