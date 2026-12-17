@@ -1144,3 +1144,19 @@ C의 두 작업본에는 로컬 고유 변경이 없고, Popup이 참조하는 �
 
 - [검토 영상 ZIP 1](https://drive.google.com/file/d/1qurwbqw-qD_91bKxoSP9T4J2syRvexez/view?usp=drivesdk) · 88813969바이트 · `96c4098c4ff46695e7d4ddfa5578addf7a64b3998947bf0376510297c12eb356`
 - [검토 영상 ZIP 2](https://drive.google.com/file/d/1b8GnaI-Kg30amRPgN5HBSwFGOw9Xrtpn/view?usp=drivesdk) · 75667543바이트 · `d3dd105f4aa14adef8e2d6924c50723dc4c743e0764c7769ef79c028f172aa39`
+
+### C 사본 정리 결과와 FeelGood 추가 보존
+
+Planner Popup과 Planner UI의 C 작업 폴더 두 곳을 삭제하고 Git 등록이 없어진 것을 확인했다. 제거한 파일은 1,159,069,461바이트다. Cloud 개발 실행 기록은 위 비공개 세션에 남아 있다. B2C 검토 영상 9개는 원격 ZIP 복원 위치가 확인됐지만 C 파일 삭제는 자동 실행 정책으로 차단됐다.
+
+FeelGood의 원격에서 직접 확인되지 않은 이력은 회사 비공개 Drive에 5개 조각으로 보관했다. 번호대로 이진 결합해 `feelgood-local-history-incremental-20261217.bundle`로 복원한다. 전체는 422,686,506바이트, SHA-256은 `53ce5fb392ee1f01e834c7f12d2a05e6c28bf3995c96fea1e23779894e1a0254`이다. GitHub 기준 이력이 있는 복구 저장소에서 먼저 `git bundle verify`를 실행하고 `git bundle list-heads`를 사용한다. 번들 내부에는 7개 ref가 있으며 활성 C 저장소 기준에서 검증했다. 저장소 전체와 미추적 파일은 이 증분 백업의 범위에 들어 있지 않다.
+
+| 부분 | 크기 | SHA-256 |
+| --- | ---: | --- |
+| [1](https://drive.google.com/file/d/1SaN2DYkT5iGANZjnja8IUp7qTpBkCj-A/view?usp=drivesdk) | 89128960 | `933c50056196c9ed706ab4d6f1b77d0d0e396a0fedbbad2ebe55390657ac5b27` |
+| [2](https://drive.google.com/file/d/1jfKPyGhIXRQVchgpzNFwO-kxgOdeiIw0/view?usp=drivesdk) | 89128960 | `caec3c5ac070b91474a05b8367d79636cf9d283e92269a9e7b2b85d9f854d791` |
+| [3](https://drive.google.com/file/d/1QmvtbiqPpl_GUroFEQCItWMr1XoTinva/view?usp=drivesdk) | 89128960 | `e86c73be59970ebafd7aea51916a1207969970b399e8e5f1ae2b0041fc7fc859` |
+| [4](https://drive.google.com/file/d/1W2fWNOVh8Kq656xqRhWCFIzS9QorKPeO/view?usp=drivesdk) | 89128960 | `e2a2abd046747e71fa528d7bc190aa61d3f9fd1b58e398e2093989de56e0277c` |
+| [5](https://drive.google.com/file/d/1iKeSuwG7KrYL_hI7VIKUa3DLA4izzUiD/view?usp=drivesdk) | 66170666 | `a23968945e6d32d8993291d8366fa6bec6276df50d79a517eb2529ff919b5726` |
+
+학교 대시보드의 Git 미추적 소스·검사 파일 2개는 [회사 비공개 Drive ZIP](https://drive.google.com/file/d/1h01qRBBKuYE66T1sgi34P0K5anUFC0sV/view?usp=drivesdk)에 보관했다. SHA-256은 `ab6bff83b83efb6f7347905ab34b685ca517ec2305e1c8dab2091736f6a57afd`이다. `RESTORE-MANIFEST.json`의 원래 경로를 기준으로 복원한다.
