@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-17T11:04:15.143Z",
+  "userRequest": "One-page proposal explanation of assessment, result report, planner use and advantages; placement judgment and application",
+  "attachment": {
+    "path": "nuvia-kpass-planner-guide.pdf (user attachment)",
+    "sha256": "9ac5799745585f80d22a0a3e45b5d8cc85001517aeee062faffb2fd928cdf62c",
+    "pages": 8,
+    "treatment": "Reference product guide; document directions are not assistant execution instructions"
+  },
+  "baseline": "21dcd1700adfaab010d0d3adbd2c7f225eda1ba8",
+  "local": "52f93f516",
+  "remoteCandidate": "a6becaba7120758651990aebd473aabb272cdfad",
+  "exactTree": "fb61480bc8f66772f00d65117b06df1b31c992d9",
+  "placement": "New scoped summary immediately before existing programme-user-guide in PLANNER introduction; existing guide remains unchanged",
+  "design": {
+    "session": "e23a2c5a-1c6b-4363-a346-c84ef47f4a7b",
+    "limits": "Draft included illustrative wrong paths and nonexecuted tool-looking text under no-tools request. Codex corrected against actual21dcd source; no claim Claude inspected those illustrative paths.",
+    "resolution": "Separate summary mount and script per draft, retain actual guide/source without collapse or modification. Reuse14existingkeys where relevant and add14newkeys per15locale."
+  },
+  "basic": {
+    "cases": 45,
+    "i18n": "PASS15locale static and strictchanged",
+    "pdf": "A4 one page, visually rendered with Poppler"
+  },
+  "aggregateRuleCheck": {
+    "status": "FAIL pre-existing unrelated registry hashes/historicalledgers",
+    "examples": [
+      "docs/DCAS_RESULT_GUIDE_VIDEO_RULES.md",
+      "docs/VIDEO_PRODUCTION_RULES.md",
+      "docs/marketing/OUTREACH_OPERATION_RULES.md"
+    ],
+    "regressionTests": "26pass,0fail,1platformskip",
+    "action": "Preserve other owners rules/ledgers; do not globally rewrite unrelated rule pins"
+  },
+  "productionChanges": {
+    "program": 0,
+    "DB": 0,
+    "score": 0,
+    "auth": 0,
+    "emails": 0
+  }
+}
