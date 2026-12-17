@@ -1180,3 +1180,17 @@ Cloud에서 개발 화면을 띄우려면 위 디렉터리에서 `python -m http
 [복원 목록](https://drive.google.com/file/d/1jyKGe9moHYlajuo5TqJVyqotdaf6bEVV/view?usp=drivesdk)의 SHA-256은 `54b6f81ec1c40352bef0f730b9cce577486900d8c0f81f0fcfd5e2f7ae27ece1`이다. 15개 ZIP을 같은 빈 폴더에 풀고 각 ZIP의 `RESTORE-MANIFEST.json`으로 원래 상대 경로와 파일별 해시를 확인한다. 작업에 다시 연결할 때는 원래 경로 `output/b2c-ai-necessity-review-20261128` 아래로 복원한다. 현재 규칙과 제작 과정이 참조하는 15개(18,742,879바이트)는 C의 원래 경로에서도 보존한다.
 
 C 사본 정리 명령은 자동 실행 정책에 차단됐다. 다시 확인한 C 파일은 5,976개로, 보존할 15개와 해시가 일치하는 정리 대상 5,961개(1,114,302,172바이트)다. 백업 당시 존재했던 파일 1개는 재검사 시 C에 없었고 백업에 포함되어 있다.
+
+## 2026-12-17 추가 NUVIA C 작업 사본 5개 정리
+
+이미 [비공개 Cloud 복원 시험](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)의 `/workspace/nuvia-recovery-validation/sources`에서 정확한 소스를 체크아웃한 아래 작업본의 C 사본을 삭제했다. 삭제 전 원격 GitHub HEAD, C HEAD, 로컬 변경 없음, 다른 작업본에서 들어오는 디렉터리 링크 없음, 사용 중인 프로세스 없음과 Syncthing 제외를 확인했다.
+
+| 작업본 | 복원 커밋 |
+| --- | --- |
+| `nuvia-achievement-chest-20261216` | `78ab96e8a33f2293c398b44444c77968f5ae5640` |
+| `nuvia-schedule-dismiss-fix-20261216` | `56b4e1e369c2d5d32d9d4e1bf694e40ccd2b3e39` |
+| `nuvia-verified-recommendations-20261216` | `89e86dbaae2630579390ac5f84ecb104b4252a47` |
+| `pass81-catalog` | `a5686c81446365905acf0a182e525b20eb1eea6a` |
+| `nuvia-reminder-device-dispatch-20261216` | `ffe18c1b5e5c510abbb89d841632f235c9bf72f6` |
+
+C 파일 23,074개(942,908,157바이트)를 제거했다. C 여유 공간은 정리 전후 211,525,632바이트에서 1,186,156,544바이트로 늘었다. 별도 경로의 Planner와 보호자 리포트 공유 의존성은 그대로 읽을 수 있다. 이 5개는 코드 재체크아웃을 확인했고 개별 앱의 새 세션 자동 기동은 검증 범위에 포함되지 않는다. 진행 중인 나머지 프로젝트의 개발 실행은 같은 Cloud 작업에 별도 확인 중이다.
