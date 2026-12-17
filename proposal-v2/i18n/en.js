@@ -1077,5 +1077,19 @@ window.LANG.en = {
   "pl20_biz": "Companies · Personal work routines for more effective habits",
   "pl20_biz_p": "Set priorities and work in small steps. Practise focusing, returning after interruptions and checking before deadlines to find ways of working that use strengths and address difficulties.",
   "pl20_example": "“I keep putting homework off.” → “Shall we start with one question?” → “Smaller steps made it easier.” → “Next time, I'll break it down myself.”",
-  "pl20_goal": "Begin with AI support and work towards directing your own daily life."
+  "pl20_goal": "Begin with AI support and work towards directing your own daily life.",
+  "pfs_kicker": "Turn assessment insights into daily action",
+  "pfs_s1": "Assess · discover your profile",
+  "pfs_b1": "Explore strengths and areas needing support in planning, attention and information processing.",
+  "pfs_s2": "Report · find approaches that fit",
+  "pfs_b2": "Use the results to choose how to apply strengths and what to practise.",
+  "pfs_s3": "Plan · choose today’s actions",
+  "pfs_b3": "Choose a time and order for homework or preparation, then break the first action into a small step.",
+  "pfs_s4": "Reflect · find your own approach",
+  "pfs_b4": "Review plans and completion records, then use helpful approaches in the next plan.",
+  "pfs_v1": "The same task, a start that fits you",
+  "pfs_v2": "From understanding results to daily practice",
+  "pfs_v3": "Small choices towards self-direction",
+  "pfs_example": "Elementary use example · fictional case",
+  "pfs_context": "People postpone tasks for many reasons. Consider assessment results alongside daily circumstances."
 };

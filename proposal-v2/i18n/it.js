@@ -1077,5 +1077,19 @@ window.LANG["it"] = {
   "pl20_biz": "Aziende · Un’organizzazione personale per abitudini più efficaci",
   "pl20_biz_p": "Stabilisci priorità e procedi a piccoli passi. Allena concentrazione, ripresa dopo interruzioni e controllo prima della scadenza per trovare il tuo metodo.",
   "pl20_example": "«Rimando sempre i compiti» → «Iniziamo da una domanda?» → «A piccoli passi è più facile» → «La prossima volta li dividerò da solo»",
-  "pl20_goal": "Inizia con il supporto dell’IA e impara a guidare la tua vita quotidiana."
+  "pl20_goal": "Inizia con il supporto dell’IA e impara a guidare la tua vita quotidiana.",
+  "pfs_kicker": "Dai risultati della valutazione all’azione quotidiana",
+  "pfs_s1": "Valutare · conoscere il proprio profilo",
+  "pfs_b1": "Esplora punti di forza e aree che richiedono sostegno nella pianificazione, nell’attenzione e nell’elaborazione delle informazioni.",
+  "pfs_s2": "Rapporto · trovare metodi adatti",
+  "pfs_b2": "Leggi i risultati e scegliete insieme come usare i punti di forza e cosa esercitare.",
+  "pfs_s3": "Pianificare · scegliere le azioni di oggi",
+  "pfs_b3": "Scegli tempi e ordine dei compiti o della preparazione e suddividi l’inizio in un piccolo passo.",
+  "pfs_s4": "Riflettere · trovare il proprio metodo",
+  "pfs_b4": "Rivedi i piani e le attività completate, poi riutilizza i metodi utili nel piano successivo.",
+  "pfs_v1": "Lo stesso compito, un inizio adatto a te",
+  "pfs_v2": "Dalla comprensione dei risultati alla pratica quotidiana",
+  "pfs_v3": "Piccole scelte verso l’autonomia",
+  "pfs_example": "Esempio per la scuola primaria · caso fittizio",
+  "pfs_context": "Rimandare ha molte cause. Considera i risultati insieme alle circostanze quotidiane."
 };

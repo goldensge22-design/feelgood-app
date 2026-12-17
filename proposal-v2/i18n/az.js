@@ -1077,5 +1077,19 @@ window.LANG["az"] = {
   "pl20_biz": "Şirkətlər · Uyğun iş planlaması ilə səmərəli vərdişlər",
   "pl20_biz_p": "Prioritetləri seçib kiçik addımlarla işləyin. Diqqəti, fasilədən sonra qayıdışı və son tarixdən əvvəl yoxlamanı məşq edib uyğun iş üsulunu tapın.",
   "pl20_example": "“Tapşırığı daim təxirə salıram.” → “Bir sualdan başlayaq?” → “Kiçik addımlar asan oldu.” → “Gələn dəfə özüm böləcəyəm.”",
-  "pl20_goal": "AI dəstəyi ilə başlayın, tədricən gündəlik həyatınızı özünüz idarə edin."
+  "pl20_goal": "AI dəstəyi ilə başlayın, tədricən gündəlik həyatınızı özünüz idarə edin.",
+  "pfs_kicker": "Qiymətləndirmə nəticələrindən gündəlik fəaliyyətə",
+  "pfs_s1": "Qiymətləndirmə · xüsusiyyətlərini tanı",
+  "pfs_b1": "Planlaşdırma, diqqət və məlumatın işlənməsində güclü tərəfləri və dəstək lazım olan sahələri öyrən.",
+  "pfs_s2": "Hesabat · uyğun üsulları tap",
+  "pfs_b2": "Nəticələri oxu, güclü tərəflərdən istifadə yollarını və məşq ediləcək sahələri birlikdə seç.",
+  "pfs_s3": "Plan · bu günün işlərini seç",
+  "pfs_b3": "Ev tapşırığı və hazırlıq üçün vaxt və ardıcıllıq seç, ilk hərəkəti kiçik addıma böl.",
+  "pfs_s4": "Düşün · öz üsulunu tap",
+  "pfs_b4": "Planları və tamamlanma qeydlərini nəzərdən keçir, faydalı üsulları növbəti planda istifadə et.",
+  "pfs_v1": "Eyni tapşırıq, sənə uyğun başlanğıc",
+  "pfs_v2": "Nəticələri anlamaqdan gündəlik məşqə",
+  "pfs_v3": "Kiçik seçimlərlə özünüidarəyə doğru",
+  "pfs_example": "İbtidai məktəb üçün istifadə nümunəsi · uydurma hal",
+  "pfs_context": "İşləri təxirə salmağın müxtəlif səbəbləri var. Nəticələrə gündəlik şəraitlə birlikdə bax."
 };

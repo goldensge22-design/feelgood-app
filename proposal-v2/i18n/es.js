@@ -1077,5 +1077,19 @@ window.LANG["es"] = {
   "pl20_biz": "Empresas · Rutinas de trabajo propias para hábitos más eficaces",
   "pl20_biz_p": "Prioriza y trabaja en pequeños pasos. Practica la concentración, la vuelta tras interrupciones y la revisión antes del plazo para encontrar tu forma de trabajar.",
   "pl20_example": "«Siempre pospongo los deberes» → «¿Empezamos por una pregunta?» → «En pasos pequeños fue más fácil» → «La próxima vez los dividiré yo»",
-  "pl20_goal": "Empieza con apoyo de la IA y avanza hacia dirigir tu propia vida cotidiana."
+  "pl20_goal": "Empieza con apoyo de la IA y avanza hacia dirigir tu propia vida cotidiana.",
+  "pfs_kicker": "Del resultado de la evaluación a la acción diaria",
+  "pfs_s1": "Evaluar · conocer su perfil",
+  "pfs_b1": "Explore fortalezas y áreas que necesitan apoyo en planificación, atención y procesamiento de información.",
+  "pfs_s2": "Informe · encontrar métodos adecuados",
+  "pfs_b2": "Lea los resultados y elijan juntos cómo aplicar las fortalezas y qué practicar.",
+  "pfs_s3": "Planificar · elegir las acciones de hoy",
+  "pfs_b3": "Elija el horario y el orden de las tareas o la preparación y divida el inicio en un paso pequeño.",
+  "pfs_s4": "Reflexionar · encontrar su método",
+  "pfs_b4": "Revise los planes y registros de finalización y aplique los métodos útiles al siguiente plan.",
+  "pfs_v1": "La misma tarea, un comienzo que se adapta a usted",
+  "pfs_v2": "De comprender los resultados a practicar cada día",
+  "pfs_v3": "Pequeñas decisiones hacia la autonomía",
+  "pfs_example": "Ejemplo de uso en primaria · caso ficticio",
+  "pfs_context": "Posponer tareas tiene diversas causas. Considere los resultados junto con las circunstancias cotidianas."
 };

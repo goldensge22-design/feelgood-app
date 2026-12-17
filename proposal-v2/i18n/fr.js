@@ -1077,5 +1077,19 @@ window.LANG["fr"] = {
   "pl20_biz": "Entreprises · Une organisation adaptée pour des habitudes plus efficaces",
   "pl20_biz_p": "Fixez les priorités et avancez par petites étapes. Exercez concentration, reprise après interruption et vérification avant l’échéance pour trouver votre méthode.",
   "pl20_example": "«Je repousse mes devoirs» → «Commençons par une question» → «Les petites étapes m’ont aidé» → «La prochaine fois, je les découperai moi-même»",
-  "pl20_goal": "Commencez avec le soutien de l’IA et progressez vers un quotidien autonome."
+  "pl20_goal": "Commencez avec le soutien de l’IA et progressez vers un quotidien autonome.",
+  "pfs_kicker": "Des résultats de l’évaluation à l’action quotidienne",
+  "pfs_s1": "Évaluer · découvrir son profil",
+  "pfs_b1": "Explorez les points forts et les besoins de soutien en planification, attention et traitement de l’information.",
+  "pfs_s2": "Rapport · trouver les méthodes adaptées",
+  "pfs_b2": "Lisez les résultats et choisissez ensemble comment utiliser les points forts et quoi travailler.",
+  "pfs_s3": "Planifier · choisir les actions du jour",
+  "pfs_b3": "Choisissez le moment et l’ordre des devoirs ou de la préparation, puis divisez le début en une petite étape.",
+  "pfs_s4": "Réfléchir · trouver sa méthode",
+  "pfs_b4": "Examinez les plans et les tâches terminées, puis réutilisez les méthodes utiles dans le prochain plan.",
+  "pfs_v1": "Une même tâche, un début adapté à soi",
+  "pfs_v2": "Comprendre ses résultats, puis pratiquer chaque jour",
+  "pfs_v3": "De petits choix vers l’autonomie",
+  "pfs_example": "Exemple pour l’école primaire · cas fictif",
+  "pfs_context": "Le report des tâches a plusieurs causes. Considérez les résultats avec les circonstances du quotidien."
 };

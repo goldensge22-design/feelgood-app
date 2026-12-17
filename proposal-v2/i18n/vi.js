@@ -1077,5 +1077,19 @@ window.LANG["vi"] = {
   "pl20_biz": "Doanh nghiệp · Quản lý công việc phù hợp để tạo thói quen hiệu quả",
   "pl20_biz_p": "Ưu tiên và thực hiện từng bước. Luyện tập trung, quay lại sau gián đoạn và kiểm tra trước hạn để tìm cách làm việc phù hợp.",
   "pl20_example": "“Em cứ hoãn bài tập.” → “Bắt đầu một câu nhé?” → “Chia nhỏ dễ hơn.” → “Lần sau em tự chia.”",
-  "pl20_goal": "Bắt đầu với AI hỗ trợ, dần tự mình dẫn dắt cuộc sống hằng ngày."
+  "pl20_goal": "Bắt đầu với AI hỗ trợ, dần tự mình dẫn dắt cuộc sống hằng ngày.",
+  "pfs_kicker": "Đưa kết quả đánh giá vào hành động hằng ngày",
+  "pfs_s1": "Đánh giá · hiểu đặc điểm của mình",
+  "pfs_b1": "Tìm hiểu điểm mạnh và phần cần hỗ trợ về lập kế hoạch, chú ý và xử lý thông tin.",
+  "pfs_s2": "Báo cáo · tìm cách phù hợp",
+  "pfs_b2": "Đọc kết quả, cùng chọn cách vận dụng điểm mạnh và nội dung cần luyện tập.",
+  "pfs_s3": "Lập kế hoạch · chọn việc hôm nay",
+  "pfs_b3": "Chọn thời gian, thứ tự làm bài hoặc chuẩn bị và chia hành động đầu tiên thành bước nhỏ.",
+  "pfs_s4": "Nhìn lại · tìm cách riêng",
+  "pfs_b4": "Xem kế hoạch và việc đã hoàn thành, áp dụng cách hữu ích cho kế hoạch tiếp theo.",
+  "pfs_v1": "Cùng một nhiệm vụ, khởi đầu phù hợp với mình",
+  "pfs_v2": "Từ hiểu kết quả đến luyện tập mỗi ngày",
+  "pfs_v3": "Tích lũy lựa chọn nhỏ để tự chủ hơn",
+  "pfs_example": "Ví dụ sử dụng ở tiểu học · tình huống giả định",
+  "pfs_context": "Trì hoãn có nhiều nguyên nhân. Cần xem xét kết quả đánh giá cùng hoàn cảnh hằng ngày."
 };
