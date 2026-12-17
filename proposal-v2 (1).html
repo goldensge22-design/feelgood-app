@@ -44,7 +44,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;height:62px;
 .ntabs{display:grid;gap:7px;list-style:none;}
 .ntabs li a{display:grid;grid-template-columns:28px minmax(0,1fr);align-items:center;gap:8px;
   min-height:44px;padding:9px 10px;border-left:4px solid transparent;border-radius:10px;
-  color:var(--textm);font-size:.8rem;font-weight:700;line-height:1.35;text-decoration:none;
+  color:var(--textm);font-size:.8rem;font-weight:700;line-height:1.35;text-decoration:none;word-break:keep-all;overflow-wrap:anywhere;
   transition:background .22s,color .22s,border-color .22s,transform .22s;}
 .ntabs li a .toc-no{color:var(--textl);font-family:'Montserrat',sans-serif;font-size:.67rem;font-weight:900;}
 .ntabs li a:hover{background:rgba(74,126,200,.08);color:var(--navy);transform:translateX(2px);}
@@ -1535,6 +1535,29 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
     .assessment-story-visual img{min-height:220px;}
     .history-demo-btn{width:100%;}
   }
+  /* Sample report -> planner trial (20261217) */
+  .planner-sample-entry{margin:22px 0 30px;padding:22px 24px;border:2px solid #ed951c;border-radius:20px;background:#fff8ec;color:var(--navy);text-align:start;min-width:0;overflow-wrap:anywhere;word-break:keep-all;}
+  .planner-sample-entry.is-compact{margin:16px 0 0;padding:14px 14px 16px;border-width:1px;border-radius:14px;}
+  .planner-sample-tag{display:inline-block;margin-bottom:8px;padding:3px 10px;border-radius:999px;background:#ed951c;color:#fff;font-size:.74rem;font-weight:900;letter-spacing:.04em;}
+  .planner-sample-h{margin:0 0 12px;font-size:1.25rem;line-height:1.4;color:var(--navy);}
+  .planner-sample-same{margin:0 0 8px !important;color:#8a5a12 !important;font-size:.84rem !important;font-weight:800;line-height:1.5;}
+  .planner-sample-steps{margin:0 0 12px;padding-inline-start:1.4em;color:#34425a;font-size:.95rem;line-height:1.6;}
+  .planner-sample-entry.is-compact .planner-sample-steps{font-size:.86rem;}
+  .planner-sample-steps li + li{margin-top:4px;}
+  .planner-sample-cred{display:flex;flex-wrap:wrap;gap:8px 12px;margin:0 0 10px;}
+  .planner-sample-cred > div{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;padding:6px 12px;border:1px solid #f0c98a;border-radius:10px;background:#fff;}
+  .planner-sample-cred dt{font-size:.82rem;font-weight:800;color:#617089;}
+  .planner-sample-cred dd{margin:0;}
+  .planner-sample-cred code{font-family:Consolas,"Courier New",monospace;font-size:1rem;font-weight:900;color:var(--navy);user-select:all;-webkit-user-select:all;direction:ltr;unicode-bidi:isolate;}
+  .planner-sample-lang{margin:0 0 12px !important;color:#4d5b72 !important;font-size:.86rem !important;line-height:1.55;}
+  .planner-sample-link{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:46px;margin:0 !important;padding:11px 20px;border-radius:12px;color:#fff;background:#ed951c;font-size:.92rem;font-weight:900;line-height:1.35;text-align:center;text-decoration:none;box-shadow:0 8px 18px rgba(205,121,14,.24);overflow-wrap:anywhere;}
+  .planner-sample-link:hover{background:#d9820f;}
+  .planner-sample-link:focus-visible{outline:3px solid var(--navy);outline-offset:3px;}
+  .planner-sample-note{margin:10px 0 0;color:#66748b;font-size:.8rem;line-height:1.5;}
+  @media(max-width:520px){
+    .planner-sample-entry{padding:16px 14px;}
+    .planner-sample-link{width:100%;}
+  }
 </style>
 <link rel="stylesheet" href="proposal/planner-flow-20261217/summary.css">
 </head>
@@ -1565,7 +1588,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <li data-s="school"><a href="#school" onclick="show('school');return false;"><span class="toc-no">02</span><span data-i18n="nav_school">🏫 학교 제안</span></a></li>
       <li data-s="biz"><a href="#company" onclick="show('biz');return false;"><span class="toc-no">03</span><span data-i18n="nav_biz">🏢 기업</span></a></li>
       <li data-s="mil"><a href="#military" onclick="show('mil');return false;"><span class="toc-no">04</span><span data-i18n="nav_mil">🎖 군경찰</span></a></li>
-      <li data-s="brainmap"><a href="#training" onclick="show('brainmap');return false;"><span class="toc-no">05</span><span data-i18n="nav_growth_career">🌱 성장·진로 프로그램</span></a></li>
+      <li data-s="brainmap"><a href="#training" onclick="show('brainmap');return false;"><span class="toc-no">05</span><span data-i18n="nav_growth_career">🌱 누비아 · 플래너</span></a></li>
     </ol>
   </aside>
   <main class="proposal-main" id="proposalMain">
@@ -1602,7 +1625,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
         <a class="btn-gold ko-only" id="hbtn-biz" href="#company" onclick="show('biz');return false;" data-i18n="hero_btn_biz">🏢 기업 제안</a>
         <a class="btn-gold ko-only" id="hbtn-mil" href="#military" onclick="show('mil');return false;" data-i18n="hero_btn_mil">🎖 군경찰 제안</a>
         <a class="btn-ghost" id="hbtn-test" href="#assessment" onclick="show('test');return false;" data-i18n="hero_btn_test">🧬 검사 소개</a>
-        <a class="btn-ghost" id="hbtn-brainmap" href="#training" onclick="show('brainmap');return false;" data-i18n="nav_growth_career">🌱 성장·진로 프로그램</a>
+        <a class="btn-ghost" id="hbtn-brainmap" href="#training" onclick="show('brainmap');return false;" data-i18n="nav_growth_career">🌱 누비아 · 플래너</a>
       </div>
       <div class="hstats">
         <div><div class="snum">40</div><div class="slbl" data-i18n="stat1">년간 축적 데이터</div></div>
@@ -1727,6 +1750,20 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
           <div class="univ-planner-item"><i>2</i><b data-i18n="nv_cl_flow_s4_p">상황·행동·조정·결과의 사실 근거 정리</b></div>
           <div class="univ-planner-item"><i>3</i><b data-i18n="biz2_flow4_p">사실 근거를 학생의 언어로 정리</b></div>
         </div>
+<div class="planner-sample-entry is-compact" data-planner-sample-entry="university">
+  <p class="planner-sample-same" data-i18n="planner_sample_card">NUVIA · PLANNER 소개와 같은 공개 샘플입니다.</p>
+  <ol class="planner-sample-steps">
+    <li data-i18n="planner_sample_step1">로그인 화면에서 아래 소속코드와 이름을 입력합니다.</li>
+    <li data-i18n="planner_sample_step2">‘검사 결과’를 눌러 샘플 결과지를 봅니다.</li>
+    <li data-i18n="planner_sample_step3">결과지에서 ‘플래너 열기’를 누릅니다.</li>
+  </ol>
+  <dl class="planner-sample-cred">
+    <div><dt data-i18n="planner_sample_code">소속코드</dt><dd><code translate="no">ZP3773</code></dd></div>
+    <div><dt data-i18n="planner_sample_name">이름</dt><dd><code translate="no">sam3</code></dd></div>
+  </dl>
+  <p class="planner-sample-lang" data-i18n="planner_sample_lang">결과지 오른쪽 위에서 언어를 선택할 수 있습니다.</p>
+  <a class="planner-sample-link" href="https://group-member.feel-good.io/login" target="_blank" rel="noopener noreferrer" data-planner-sample="university" aria-label="샘플 결과지·플래너 체험하기 — 로그인 화면이 새 탭에서 열립니다" data-i18n-aria-label="planner_sample_aria"><span data-i18n="planner_demo_btn">샘플 결과지·플래너 체험하기 →</span></a>
+</div>
       </article>
     </div>
 
@@ -1756,7 +1793,20 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <article class="univ-tool-card">
         <h3>NUVIA PLANNER</h3>
         <p data-i18n="school_planner_class">수업 과제를 작은 단계로 나누고, 학생이 이번 주 첫 행동과 완료 기준을 정합니다. 실행한 뒤에는 무엇이 도움이 됐는지 돌아보고 다음 계획을 수정합니다.</p>
-
+<div class="planner-sample-entry is-compact" data-planner-sample-entry="school">
+  <p class="planner-sample-same" data-i18n="planner_sample_card">NUVIA · PLANNER 소개와 같은 공개 샘플입니다.</p>
+  <ol class="planner-sample-steps">
+    <li data-i18n="planner_sample_step1">로그인 화면에서 아래 소속코드와 이름을 입력합니다.</li>
+    <li data-i18n="planner_sample_step2">‘검사 결과’를 눌러 샘플 결과지를 봅니다.</li>
+    <li data-i18n="planner_sample_step3">결과지에서 ‘플래너 열기’를 누릅니다.</li>
+  </ol>
+  <dl class="planner-sample-cred">
+    <div><dt data-i18n="planner_sample_code">소속코드</dt><dd><code translate="no">ZP3773</code></dd></div>
+    <div><dt data-i18n="planner_sample_name">이름</dt><dd><code translate="no">sam3</code></dd></div>
+  </dl>
+  <p class="planner-sample-lang" data-i18n="planner_sample_lang">결과지 오른쪽 위에서 언어를 선택할 수 있습니다.</p>
+  <a class="planner-sample-link" href="https://group-member.feel-good.io/login" target="_blank" rel="noopener noreferrer" data-planner-sample="school" aria-label="샘플 결과지·플래너 체험하기 — 로그인 화면이 새 탭에서 열립니다" data-i18n-aria-label="planner_sample_aria"><span data-i18n="planner_demo_btn">샘플 결과지·플래너 체험하기 →</span></a>
+</div>
       </article>
       <article class="univ-tool-card">
         <h3 data-i18n="nv_cl_i1_tag">중·고등학생 · 진로 LAB</h3>
@@ -1851,7 +1901,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
   </div>
   <div style="display:flex;gap:14px;flex-wrap:wrap;">
     <button class="btn-navy" onclick="show('test')" data-i18n="school_btn_test">🧬 검사 소개 보기</button>
-    <button class="btn-navy" onclick="show('brainmap')" data-i18n="nav_growth_career">🌱 성장·진로 프로그램</button>
+    <button class="btn-navy" onclick="show('brainmap')" data-i18n="nav_growth_career">🌱 누비아 · 플래너</button>
     <a href="https://docs.google.com/forms/d/1YhpZ6UkRy9n2Niwlccqx_q_5nZkJ8f0FeRS2uleQSW4/viewform" target="_blank" class="btn-ol" data-i18n="school_btn_contact">✉ 문의하기</a>
   </div>
 </section>
@@ -1913,8 +1963,8 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <p data-i18n="test_audience_sub">같은 PASS 인지과정을 살펴보되, 교육·진로·직무 현장에서 확인할 질문과 다음 프로그램을 다르게 연결합니다.</p>
     </div>
     <div class="assessment-audience-grid">
-      <article class="assessment-audience-card"><span data-i18n="test_audience1_tag">초등</span><h4 data-i18n="test_audience1_h">배움의 기초와 생활 실행</h4><p data-i18n="test_audience1_p">K-PASS 결과를 NUVIA KIDS, HISTORY, PLANNER와 연결해 강점 활용과 학습·생활 지원을 설계합니다.</p></article>
-      <article class="assessment-audience-card"><span data-i18n="test_audience2_tag">중·고등</span><h4 data-i18n="test_audience2_h">자기이해와 진로 탐색</h4><p data-i18n="test_audience2_p">D-CAS로 인지특성을 이해하고 HISTORY·진로탐색 LAB·PLANNER에서 관심 분야와 다음 행동을 확인합니다.</p></article>
+      <article class="assessment-audience-card"><span data-i18n="test_audience1_tag">초등</span><h4 data-i18n="test_audience1_h">배움의 기초와 생활 실행</h4><p data-i18n="test_audience1_p">K-PASS 결과를 NUVIA PLANNER와 연결해 강점 활용과 학습·생활 지원을 설계합니다.</p></article>
+      <article class="assessment-audience-card"><span data-i18n="test_audience2_tag">중·고등</span><h4 data-i18n="test_audience2_h">자기이해와 진로 탐색</h4><p data-i18n="test_audience2_p">D-CAS로 인지특성을 이해하고 진로탐색 LAB·PLANNER에서 관심 분야와 다음 행동을 확인합니다.</p></article>
       <article class="assessment-audience-card"><span data-i18n="test_audience3_tag">대학</span><h4 data-i18n="test_audience3_h">전공·직무 경험의 근거화</h4><p data-i18n="test_audience3_p">D-CAS 결과를 기업 직무탐색 LAB, PLANNER, AI 자소서와 연결해 실행·수정·표현의 근거를 남깁니다.</p></article>
       <article class="assessment-audience-card"><span data-i18n="test_audience4_tag">기업</span><h4 data-i18n="test_audience4_h">선발과 입사 후 성장 지원</h4><p data-i18n="test_audience4_p">인지특성과 동의된 활동 기록을 직무 기준, 면접·과제, 입사 후 교육과 함께 검토합니다.</p></article>
     </div>
@@ -2171,214 +2221,30 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
 <!-- ═══ /활동 실적 갤러리 ═══ -->
 </section>
 
-<!-- ═══ 성장·진로 프로그램 ═══ -->
+<!-- ═══ NUVIA · PLANNER ═══ -->
 <section id="sec-brainmap" class="ps ct-section">
 
-  <div class="eyebrow" data-i18n="gp_eyebrow">Growth &amp; Career · NUVIA</div>
-  <h2 class="ct-title" data-i18n="gp_title">훈련에서 진로 준비까지<br>성장을 실제 기록으로 연결합니다</h2>
-  <p class="ct-lede" data-i18n="gp_lede">K-PASS·D-CAS로 발견한 인지특성을 KIDS의 반복 훈련, PLANNER의 생활 실행, 기업 직무탐색 LAB의 직무 경험, AI 자소서의 표현으로 연결합니다. MY NUVIA는 그 변화가 실제로 일어났는지를 기록으로 확인합니다.</p>
-
-  <div class="steps3">
-    <div class="step">
-      <div class="num" data-i18n="nv_step1_num">01 검사 · 발견</div>
-      <h3>K-PASS · D-CAS</h3>
-      <p data-i18n="nv_step1_p">현재 인지특성과 강점·지원영역을 확인합니다.</p>
-    </div>
-    <div class="step">
-      <div class="num" data-i18n="gp_step2_num">02 프로그램 · 실행</div>
-      <h3 data-i18n="gp_step2_h">인지훈련 · 자기관리 · 진로직무</h3>
-      <p data-i18n="gp_step2_p">인지훈련과 자기관리, 직무탐색, AI 자소서를 실제 수행 기록으로 연결합니다.</p>
-    </div>
-    <div class="step">
-      <div class="num" data-i18n="nv_step3_num">03 MY NUVIA · 성장 확인</div>
-      <h3 data-i18n="nv_step3_h">변화의 기록</h3>
-      <p data-i18n="nv_step3_p">수행 변화와 전략 사용, 독립적 적용을 확인합니다.</p>
-    </div>
-  </div>
-
-  <div class="why-block">
-    <div class="block-head">
-      <h3 data-i18n="nv_why_h">인지훈련의 성과를 다른 과제에서도 확인해야 합니다</h3>
-      <p data-i18n="nv_why_sub">연습한 과제의 향상과 다른 과제·일상에서의 활용은 구분해 확인해야 합니다. NUVIA는 전략을 적용할 맥락과 수행 기록을 함께 설계합니다.</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-card">
-        <div class="why-num">1</div>
-        <h4 data-i18n="nv_why1_h">연습한 과제의 수행 향상</h4>
-        <p data-i18n="nv_why1_p">인지훈련 리뷰에서는 연습한 과제의 수행이 향상된다는 근거가 풍부했습니다. 훈련 안의 변화는 확인해야 할 첫 단계입니다.</p>
-        <div class="cite">Simons et al., 2016</div>
-      </div>
-      <div class="why-card">
-        <div class="why-num">2</div>
-        <h4 data-i18n="nv_why2_h">다른 과제 · 일상 적용 확인</h4>
-        <p data-i18n="nv_why2_p">같은 리뷰에서 가까운 과제로의 전이는 근거가 더 적었고, 먼 과제나 일상 인지수행 개선의 근거는 제한적이었습니다.</p>
-        <div class="cite">Simons et al., 2016</div>
-      </div>
-      <div class="why-card">
-        <div class="why-num">3</div>
-        <h4 data-i18n="nv_why3_h">NUVIA의 후속 경험 설계</h4>
-        <p data-i18n="gp_why3_p">기업 직무탐색 LAB에서 전략을 다시 사용하고, PLANNER와 AI 자소서에서 행동과 경험 근거로 정리하도록 설계합니다. 이 연결의 효과는 별도로 검증합니다.</p>
-        <div class="cite" data-i18n="nv_cite">NUVIA 통합 제안 및 CAREER LAB 기획안</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="bridge">
-    <div class="block-head">
-      <h3 data-i18n="nv_bridge_h">필굿이 설계한 전이의 다리</h3>
-      <p data-i18n="gp_bridge_sub">KIDS에서 연습한 전략을 기업 직무탐색 LAB의 과제에 적용하고, PLANNER에서 실행하며, AI 자소서와 MY NUVIA에서 경험과 변화를 기록합니다.</p>
-    </div>
-    <div class="bridge-rows">
-      <div class="bridge-row">
-        <div class="problem" data-i18n="nv_bridge1_problem">기초 전략을 익히는 활동</div>
-        <div class="to">→</div>
-        <div class="solution" data-i18n="nv_bridge1_solution"><b>KIDS</b> — 계획·주의·동시처리·순차처리를 짧고 반복 가능한 활동으로 연습합니다. 강점을 활용하고 필요한 영역을 지원합니다.</div>
-      </div>
-      <div class="bridge-row">
-        <div class="problem" data-i18n="nv_bridge2_problem">다른 상황에 적용하는 활동</div>
-        <div class="to">→</div>
-        <div class="solution" data-i18n="gp_bridge2_solution"><b>기업 직무탐색 LAB</b> — 기업과 직무를 탐색하고 실제 업무형 프로젝트에 전략을 적용합니다. 공통 목표 아래 자료·활동 순서·도움을 조정합니다.</div>
-      </div>
-      <div class="bridge-row">
-        <div class="problem" data-i18n="nv_bridge3_problem">실제 행동을 확인하는 기록</div>
-        <div class="to">→</div>
-        <div class="solution" data-i18n="nv_bridge3_solution"><b>PLANNER · MY NUVIA</b> — 전략을 프로젝트와 실제 생활 과제에 적용하고, 사용한 도움과 계획 수정·독립적 수행을 기록합니다.</div>
-      </div>
-    </div>
-    <p class="bridge-note" data-i18n="nv_bridge_note">전이 가능성을 확인하기 위한 설계입니다. 효과는 시범 운영과 후속 과제에서 별도로 검증합니다.</p>
-  </div>
-
-  <div class="prod-overview">
-    <div class="block-head">
-      <h3 data-i18n="gp_prod_h">성장·진로 프로그램의 역할과 연결</h3>
-      <p data-i18n="gp_prod_sub">연령과 목적에 필요한 프로그램을 선택하고, 직무탐색과 AI 자소서는 PLANNER의 실행 기록과 연결합니다.</p>
-    </div>
-    <table class="ct-table">
-      <thead><tr><th data-i18n="nv_prod_th1">프로그램</th><th data-i18n="nv_prod_th2">핵심 경험</th><th data-i18n="nv_prod_th3">주요 대상 · 목적</th></tr></thead>
-      <tbody>
-        <tr><td class="name">KIDS</td><td data-i18n="nv_prod_r1_c2">게임으로 기초 인지과정 연습</td><td data-i18n="nv_prod_r1_c3">유아 · 초등 중심</td></tr>
-        <tr><td class="name">HISTORY</td><td data-i18n="nv_prod_r2_c2">역사 자료로 근거를 비교하고 판단</td><td data-i18n="nv_prod_r2_c3">연령별 사고력 활동</td></tr>
-        <tr><td class="name">PLANNER</td><td data-i18n="nv_prod_r3_c2">계획을 세우고 실행 · 회고</td><td data-i18n="nv_prod_r3_c3">초4부터 대학생 · 성인</td></tr>
-        <tr><td class="name" data-i18n="gp_job_lab_name">기업 직무탐색 LAB</td><td data-i18n="gp_prod_job_c2">기업·직무 조사와 업무형 프로젝트 수행</td><td data-i18n="gp_prod_job_c3">중고생 진로 / 대학생 학과별 직무</td></tr>
-        <tr><td class="name" data-i18n="nv_cl_flow_s5_h">AI 자소서</td><td data-i18n="gp_prod_ai_c2">경험 근거를 질문으로 구체화하고 직접 수정</td><td data-i18n="gp_prod_ai_c3">고등학생 · 대학생 · 취업준비생</td></tr>
-        <tr><td class="name">MY NUVIA</td><td data-i18n="nv_prod_r5_c2">수행 기록과 다음 지원 확인</td><td data-i18n="nv_prod_r5_c3">본인과 권한을 가진 지원자</td></tr>
-      </tbody>
-    </table>
-    <p class="p-footnote" style="margin-top:14px;" data-i18n="gp_prod_foot">대학 진로·직무 캠프는 D-CAS + 기업 직무탐색 LAB + PLANNER + AI 자소서 흐름으로 구성할 수 있습니다.</p>
-  </div>
-
-  <div class="product-block step1">
-    <span class="step-tag">NUVIA KIDS</span>
-    <h3 data-i18n="nv_kids_h">개인맞춤 인지훈련</h3>
-    <p class="p-sub" data-i18n="nv_kids_sub">하루 약 10분의 게임형 활동으로 계획·주의·동시처리·순차처리를 연습합니다.</p>
-    <div class="shot-frame">
-      <div class="bar"><span></span><span></span><span></span></div>
-      <img class="korean-shot" src="proposal/images/nuvia-kids.png" alt="NUVIA KIDS" data-i18n-alt="nv_kids_cap">
-      <div class="localized-shot kids" aria-label="NUVIA KIDS 미리보기" data-i18n-aria-label="nv_kids_cap">
-        <div class="localized-shot-head"><div class="localized-shot-brand">NUVIA <span>KIDS</span></div><div class="localized-shot-demo">DEMO</div></div>
-        <div class="localized-shot-body">
-          <div class="localized-shot-main"><span class="localized-shot-kicker">COGNITIVE TRAINING</span><h5 data-i18n="nv_kids_h">개인맞춤 인지훈련</h5><p data-i18n="nv_kids_sub">하루 약 10분의 게임형 활동으로 계획·주의·동시처리·순차처리를 연습합니다.</p><div class="localized-shot-visual"><i></i><i></i><i></i></div></div>
-          <div class="localized-shot-side">
-            <div><b data-i18n="nv_kids_f1_label">무엇을 연습하나</b><small data-i18n="nv_kids_f1_val">강점을 활용하고 지원이 필요한 인지영역을 반복 연습합니다.</small></div>
-            <div><b data-i18n="nv_kids_f2_label">어떻게 참여하나</b><small data-i18n="nv_kids_f2_val">연령에 맞는 조작과 안내로 짧게 활동하고 이어서 참여합니다.</small></div>
-            <div><b data-i18n="nv_kids_f3_label">무엇을 확인하나</b><small data-i18n="nv_kids_f3_val">정확도·반응시간·오류와 도움 사용·전략 변화를 살펴봅니다.</small></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="shot-cap" data-i18n="nv_kids_cap">NUVIA KIDS 실제 화면 · 별빛 터널 / 운석지대 스테이지 맵</div>
-    <div class="history-demo-cta">
-      <div class="history-demo-copy">
-        <span class="history-demo-tag">LIVE DEMO · NUVIA KIDS</span>
-        <h4 data-i18n="nv_kids_h">개인맞춤 인지훈련</h4>
-        <p data-i18n="nv_kids_sub">하루 약 10분의 게임형 활동으로 계획·주의·동시처리·순차처리를 연습합니다.</p>
-        <a class="history-demo-btn" href="https://kill-builder-play.lovable.app/" target="_blank" rel="noopener noreferrer" data-i18n="kids_demo_btn">NUVIA KIDS 데모 체험하기 →</a>
-      </div>
-      <a class="history-demo-qr" href="https://kill-builder-play.lovable.app/" target="_blank" rel="noopener noreferrer" aria-label="NUVIA KIDS 데모 QR 열기" data-i18n-aria-label="kids_demo_qr"><img src="proposal/images/qr-nuvia-kids.png" loading="eager" alt="NUVIA KIDS 데모 QR" data-i18n-alt="kids_demo_qr"></a>
-    </div>
-    <div class="p-facts">
-      <div class="fact"><div class="label" data-i18n="nv_kids_f1_label">무엇을 연습하나</div><div class="val" data-i18n="nv_kids_f1_val">강점을 활용하고 지원이 필요한 인지영역을 반복 연습합니다.</div></div>
-      <div class="fact"><div class="label" data-i18n="nv_kids_f2_label">어떻게 참여하나</div><div class="val" data-i18n="nv_kids_f2_val">연령에 맞는 조작과 안내로 짧게 활동하고 이어서 참여합니다.</div></div>
-      <div class="fact"><div class="label" data-i18n="nv_kids_f3_label">무엇을 확인하나</div><div class="val" data-i18n="nv_kids_f3_val">정확도·반응시간·오류와 도움 사용·전략 변화를 살펴봅니다.</div></div>
-    </div>
-    <p class="p-footnote" data-i18n="nv_kids_foot">400개 훈련 라이브러리 기반 설계. 실제 콘텐츠와 연령별 운영 범위는 도입 시 확인합니다.</p>
-    <div class="link-chain" data-i18n="gp_kids_link"><b>STEP 1 → STEP 2</b> — 익힌 전략을 PLANNER의 일상 과제와 기업 직무탐색 LAB의 프로젝트에서 다시 활용하도록 설계합니다.</div>
-  </div>
-
-  <!-- NUVIA HISTORY: completed demo and public program introduction -->
-  <div class="product-block step2">
-    <span class="step-tag">NUVIA HISTORY</span>
-    <h3 data-i18n="nv_history_h">역사기반 사고력 훈련</h3>
-    <p class="p-sub" data-i18n="nv_history_sub">세계사의 이야기와 자료 속에서 선택하고, 근거를 살펴보고, 판단을 다듬습니다.</p>
-    <div class="shot-frame">
-      <div class="bar"><span></span><span></span><span></span></div>
-      <img class="korean-shot" src="proposal/images/nuvia-history.png" alt="NUVIA HISTORY" data-i18n-alt="nv_history_cap">
-      <div class="localized-shot history" aria-label="NUVIA HISTORY 미리보기" data-i18n-aria-label="nv_history_cap">
-        <div class="localized-shot-head"><div class="localized-shot-brand">NUVIA <span>HISTORY</span></div><div class="localized-shot-demo">DEMO</div></div>
-        <div class="localized-shot-body">
-          <div class="localized-shot-main"><span class="localized-shot-kicker">HISTORY THINKING LAB</span><h5 data-i18n="nv_history_h">역사기반 사고력 훈련</h5><p data-i18n="nv_history_sub">세계사의 이야기와 자료 속에서 선택하고, 근거를 살펴보고, 판단을 다듬습니다.</p><div class="localized-shot-visual"><i></i><i></i><i></i></div></div>
-          <div class="localized-shot-side">
-            <div><b data-i18n="nv_history_th1">대상</b><small data-i18n="nv_history_r2_c1">초1~5 / 초6~중3</small></div>
-            <div><b data-i18n="nv_history_th2">자료</b><small data-i18n="nv_history_r2_c2">문장 · 단서 / 여러 자료 · 관점</small></div>
-            <div><b data-i18n="nv_history_th3">사고 활동</b><small data-i18n="nv_history_r2_c3">역할 · 순서 · 계획 / 대안 · 근거 연결</small></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="shot-cap" data-i18n="nv_history_cap">NUVIA HISTORY 실제 화면 · 세계사 3주차 「나일강 개척 보드」 · 고등학생 플레이 수준</div>
-    <div class="history-demo-cta">
-      <div class="history-demo-copy">
-        <span class="history-demo-tag" data-i18n="history_demo_tag">LIVE DEMO · NUVIA HISTORY</span>
-        <h4 data-i18n="history_demo_title">연령별 역사 사고력 활동을 직접 체험하세요</h4>
-        <p data-i18n="history_demo_p">구텐베르크 인쇄 작업장을 배경으로 5~7세, 초5, 초6, 고등 활동을 선택해 자료 비교·예측·판단 수정 과정을 확인할 수 있습니다.</p>
-        <small class="history-demo-lang" data-i18n="history_demo_lang">데모 내부 언어는 현재 한국어와 영어를 지원합니다.</small>
-        <a class="history-demo-btn" href="https://nuvia-history-w-04-pilot.replit.app/w04" target="_blank" rel="noopener noreferrer" data-program-locale data-i18n="history_demo_btn">NUVIA HISTORY 데모 체험하기 →</a>
-      </div>
-      <a class="history-demo-qr" href="https://nuvia-history-w-04-pilot.replit.app/w04" target="_blank" rel="noopener noreferrer" data-program-locale aria-label="NUVIA HISTORY 데모 QR 열기" data-i18n-aria-label="history_demo_qr_aria"><img src="proposal/images/qr-nuvia-history.png" loading="eager" alt="NUVIA HISTORY 데모 QR" data-i18n-alt="history_demo_qr_alt"></a>
-    </div>
-    <table class="ct-table" style="margin-bottom:22px;">
-      <thead><tr><th data-i18n="nv_history_th1">대상</th><th data-i18n="nv_history_th2">자료</th><th data-i18n="nv_history_th3">사고 활동</th></tr></thead>
-      <tbody>
-        <tr><td data-i18n="nv_history_r1_c1">미취학 5~7세</td><td data-i18n="nv_history_r1_c2">짧은 장면 · 그림 · 음성</td><td data-i18n="nv_history_r1_c3">탐험 · 조립 · 선택 결과 비교</td></tr>
-        <tr><td data-i18n="nv_history_r2_c1">초1~5 / 초6~중3</td><td data-i18n="nv_history_r2_c2">문장 · 단서 / 여러 자료 · 관점</td><td data-i18n="nv_history_r2_c3">역할 · 순서 · 계획 / 대안 · 근거 연결</td></tr>
-        <tr><td data-i18n="nv_history_r3_c1">고1~3 / 대학 · 성인</td><td data-i18n="nv_history_r3_c2">상충 자료 / 인문학 · 조직 사례</td><td data-i18n="nv_history_r3_c3">대안 가설 · 논증 / 판단 기준 적용</td></tr>
-      </tbody>
-    </table>
-    <p class="p-footnote" data-i18n="nv_history_foot">세계사 우선 구축, 한국사 2차 확장. 화면에 표시된 프로파일은 체험용 가상 점수입니다.</p>
-    <div class="link-chain" data-i18n="nv_history_link"><b>STEP 2 → STEP 3</b> — 자료 비교와 판단 근거를 진로·직무 체험(CAREER LAB)에 활용하고 PLANNER의 다음 행동으로 연결합니다.</div>
-  </div>
+  <div class="eyebrow" data-i18n="gp_eyebrow">NUVIA · PLANNER</div>
+  <h2 class="ct-title" data-i18n="gp_title">검사 결과로 나를 이해하고,<br>나에게 맞는 일상을 스스로 설계합니다</h2>
+  <p class="ct-lede" data-i18n="gp_lede">NUVIA PLANNER는 K-PASS·D-CAS 결과에서 확인한 강점과 어려움을 나에게 맞는 계획 방법으로 바꿉니다. 처음에는 AI와 함께 하루를 설계하고, 작은 실천과 돌아보기를 반복하며 점차 스스로 일상을 이끌어갑니다. MY NUVIA에서는 공유를 허용한 결과와 기록을 살펴볼 수 있습니다.</p>
+<div class="planner-sample-entry" data-planner-sample-entry="main">
+  <span class="planner-sample-tag" data-i18n="planner_sample_tag">샘플 체험 · 3단계</span><h3 class="planner-sample-h" data-i18n="planner_sample_h">샘플 결과지에서 나에게 맞는 플래너를 열어 보세요</h3>
+  <ol class="planner-sample-steps">
+    <li data-i18n="planner_sample_step1">로그인 화면에서 아래 소속코드와 이름을 입력합니다.</li>
+    <li data-i18n="planner_sample_step2">‘검사 결과’를 눌러 샘플 결과지를 봅니다.</li>
+    <li data-i18n="planner_sample_step3">결과지에서 ‘플래너 열기’를 누릅니다.</li>
+  </ol>
+  <dl class="planner-sample-cred">
+    <div><dt data-i18n="planner_sample_code">소속코드</dt><dd><code translate="no">ZP3773</code></dd></div>
+    <div><dt data-i18n="planner_sample_name">이름</dt><dd><code translate="no">sam3</code></dd></div>
+  </dl>
+  <p class="planner-sample-lang" data-i18n="planner_sample_lang">결과지 오른쪽 위에서 언어를 선택할 수 있습니다.</p>
+  <a class="planner-sample-link" href="https://group-member.feel-good.io/login" target="_blank" rel="noopener noreferrer" data-planner-sample="main" aria-label="샘플 결과지·플래너 체험하기 — 로그인 화면이 새 탭에서 열립니다" data-i18n-aria-label="planner_sample_aria"><span data-i18n="planner_demo_btn">샘플 결과지·플래너 체험하기 →</span></a>
+  <p class="planner-sample-note" data-i18n="planner_sample_note">공개 시연용 샘플 계정입니다. 링크를 누르면 원래 로그인 화면이 새 탭에서 열립니다.</p>
+</div>
 
 <section id="planner-result-flow" class="pfs" aria-label="NUVIA PLANNER"></section>
 <div id="programme-user-guide" class="pl20-story" data-guide-replacement="20261217" data-planner-story="planner"></div>
-
-  <div class="transfer-block">
-    <div class="block-head">
-      <h3 data-i18n="nv_transfer_h">HISTORY와 PLANNER는 전략으로 연결됩니다</h3>
-      <p data-i18n="nv_transfer_sub">사고 활동에서 사용한 방법을 실제 생활에 연결하는 설계 예시입니다. 두 제품의 점수 · 레벨은 합치지 않습니다 — 연결 대상은 전략과 도움 방식, 실제 적용 맥락입니다.</p>
-    </div>
-    <div class="transfer-rows">
-      <div class="transfer-row">
-        <div class="h-label" data-i18n="nv_transfer_r1_h">HISTORY — 사건을 단계로 나누어 이해</div>
-        <div class="arrow-mid">→</div>
-        <div class="p-label" data-i18n="nv_transfer_r1_p">PLANNER — 발표 준비를 조사 · 구성 · 연습으로 나누기</div>
-      </div>
-      <div class="transfer-row">
-        <div class="h-label" data-i18n="nv_transfer_r2_h">HISTORY — 여러 자료의 관계를 한눈에 비교</div>
-        <div class="arrow-mid">→</div>
-        <div class="p-label" data-i18n="nv_transfer_r2_p">PLANNER — 해야 할 과제의 전체 구조와 우선순위 보기</div>
-      </div>
-      <div class="transfer-row">
-        <div class="h-label" data-i18n="nv_transfer_r3_h">HISTORY — 새 근거를 보고 계획을 수정</div>
-        <div class="arrow-mid">→</div>
-        <div class="p-label" data-i18n="nv_transfer_r3_p">PLANNER — 일정이 밀렸을 때 다음 행동 다시 정하기</div>
-      </div>
-      <div class="transfer-row">
-        <div class="h-label" data-i18n="nv_transfer_r4_h">HISTORY — 자기 판단의 이유를 되짚기</div>
-        <div class="arrow-mid">→</div>
-        <div class="p-label" data-i18n="nv_transfer_r4_p">PLANNER — 예상과 실제를 비교해 내 전략 조정</div>
-      </div>
-    </div>
-  </div>
 
   <!-- ============ NUVIA CAREER LAB ============ -->
   <div class="cl-section">
@@ -2570,7 +2436,6 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
       <thead><tr><th data-i18n="nv_verify_th1">구분</th><th data-i18n="nv_verify_th2">확인하는 내용</th><th data-i18n="nv_verify_th3">해석 범위</th></tr></thead>
       <tbody>
         <tr><td class="name" data-i18n="nv_verify_test">검사</td><td data-i18n="nv_verify_r1_c2">최근 검사일 · PASS 4요인 · 결과지</td><td data-i18n="nv_verify_r1_c3">표준화 검사 결과</td></tr>
-        <tr><td class="name">KIDS</td><td data-i18n="nv_verify_r2_c2">정확도 · 시간 · 오류 · 도움 사용</td><td data-i18n="nv_verify_r2_c3">훈련 안의 수행 변화</td></tr>
         <tr><td class="name" data-i18n="gp_job_lab_name">기업 직무탐색 LAB</td><td data-i18n="nv_verify_r4_c2">역할 수행 · 수정 근거 · 개인 · 팀 산출물</td><td data-i18n="nv_verify_r4_c3">진로탐색과 직무 체험의 수행</td></tr>
         <tr><td class="name" data-i18n="nv_cl_flow_s5_h">AI 자소서</td><td data-i18n="gp_verify_ai_c2">경험 근거 · 질문 · V1/V2 수정 기록</td><td data-i18n="gp_verify_ai_c3">학생이 확인한 사실과 표현 개선 과정</td></tr>
         <tr><td class="name">PLANNER</td><td data-i18n="nv_verify_r5_c2">계획 수정 · 실행 · 회고 · 독립 사용</td><td data-i18n="nv_verify_r5_c3">자기관리와 후속 실천 경험</td></tr>
@@ -2586,8 +2451,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
     <table class="ct-table">
       <thead><tr><th data-i18n="nv_age_th1">대상</th><th data-i18n="nv_age_th2">중심 프로그램</th><th data-i18n="nv_age_th3">지원의 초점</th></tr></thead>
       <tbody>
-        <tr><td class="name" data-i18n="nv_age_r1_c1">미취학~초3</td><td class="name" data-i18n="gp_age_r1_c2">NUVIA KIDS</td><td data-i18n="nv_age_r1_c3">놀이 · 기초 인지 · 이야기 이해</td></tr>
-        <tr><td class="name" data-i18n="nv_age_r2_c1">초4~6</td><td data-i18n="gp_age_r2_c2">KIDS + PLANNER</td><td data-i18n="nv_age_r2_c3">사고전략 · 자기관리 입문</td></tr>
+        <tr><td class="name" data-i18n="nv_age_r2_c1">초4~6</td><td data-i18n="gp_age_r2_c2">NUVIA PLANNER</td><td data-i18n="nv_age_r2_c3">사고전략 · 자기관리 입문</td></tr>
         <tr><td class="name" data-i18n="nv_age_r3_c1">중 · 고등학생</td><td data-i18n="gp_age_r3_c2">기업 직무탐색 LAB + PLANNER + AI 자소서 입문</td><td data-i18n="nv_age_r3_c3">관심 발견 · 분야 비교 · 탐색 실천</td></tr>
         <tr><td class="name" data-i18n="nv_age_r4_c1">대학생</td><td data-i18n="gp_age_r4_c2">기업 직무탐색 LAB + PLANNER + AI 자소서</td><td data-i18n="nv_age_r4_c3">학과 직무 · 프로젝트 · 자기관리</td></tr>
       </tbody>
@@ -3032,7 +2896,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
         <li><a href="#home" onclick="show('home');return false;" data-i18n="ft_nav_home">홈</a></li>
         <li><a href="#school" onclick="show('school');return false;" data-i18n="ft_nav_school">학교 제안서</a></li>
         <li><a href="#assessment" onclick="show('test');return false;" data-i18n="ft_nav_test">검사 소개</a></li>
-        <li><a href="#training" onclick="show('brainmap');return false;" data-i18n="nav_growth_career">성장·진로 프로그램</a></li>
+        <li><a href="#training" onclick="show('brainmap');return false;" data-i18n="nav_growth_career">🌱 누비아 · 플래너</a></li>
       </ul>
     </div>
     <div>
@@ -3074,7 +2938,7 @@ document.getElementById('universityProposalPanel').hidden = !isUniversityProposa
 document.getElementById('generalSchoolProposal').hidden = isUniversityProposal;
 document.getElementById('universityVideoCta').hidden = !isUniversityProposal;
 </script>
-<script src="proposal-v2/i18n/manifest.js?v=20261213-planner-story"></script>
+<script src="proposal-v2/i18n/manifest.js?v=20261217-planner-focus"></script>
 <script>
 // 번역 데이터와 언어 설정은 proposal-v2/i18n/에서 관리합니다.
 
