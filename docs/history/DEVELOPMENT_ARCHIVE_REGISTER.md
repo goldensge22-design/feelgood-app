@@ -1194,3 +1194,15 @@ C 사본 정리 명령은 자동 실행 정책에 차단됐다. 다시 확인한
 | `nuvia-reminder-device-dispatch-20261216` | `ffe18c1b5e5c510abbb89d841632f235c9bf72f6` |
 
 C 파일 23,074개(942,908,157바이트)를 제거했다. C 여유 공간은 정리 전후 211,525,632바이트에서 1,186,156,544바이트로 늘었다. 별도 경로의 Planner와 보호자 리포트 공유 의존성은 그대로 읽을 수 있다. 이 5개는 코드 재체크아웃을 확인했고 개별 앱의 새 세션 자동 기동은 검증 범위에 포함되지 않는다. 진행 중인 나머지 프로젝트의 개발 실행은 같은 Cloud 작업에 별도 확인 중이다.
+
+### 진행 중인 플래너 세 작업본 Cloud 재실행
+
+[비공개 Cloud 작업](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)에서 Journey Fix, Operating Followup, Practice의 정확한 HEAD와 의존성 설치, 전체 빌드, 모의 학습자 화면 및 서버 재시작 뒤 HTTP 200을 확인했다. 프로젝트별 Cloud 터미널 재실행 명령은 아래와 같다.
+
+```sh
+bash /workspace/nuvia-recovery-validation/dev-three/run.sh journey
+bash /workspace/nuvia-recovery-validation/dev-three/run.sh followup
+bash /workspace/nuvia-recovery-validation/dev-three/run.sh practice
+```
+
+동일 Cloud 환경의 `/workspace/nuvia-recovery-validation/RERUN.md`에 정확한 체크아웃과 접속 경로를 저장했다. 새 Cloud 환경 자동 시작과 다른 기기의 HTTP 미리 보기 또는 SSH 포워딩은 미검증이다. 이 세 작업본은 C의 공유 의존성 및 진행 중인 작업 경계를 확인하기 위해 로컬 사본을 보존했다.
