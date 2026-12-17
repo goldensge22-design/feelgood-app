@@ -1137,3 +1137,10 @@ Cloud에서 13개 작업본의 파일 59,934개를 체크아웃했다. `codex/ho
 [비공개 Cloud 작업](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)의 `/workspace/nuvia-recovery-validation/sources`에서 Popup `72f153336ed5186830787f55529f95fd5ec47cc8`과 UI `044edb7a3b4673ee2c257130338843b5e357d2e5`를 확인했다. Popup은 새 설치·빌드, 360·768·1280픽셀에서 팝업 표시와 닫기, 새 탭 열기, 서버 재시작 뒤 접속을 통과했다. UI는 저장된 환경을 재개해 서버 재시작과 모의 데이터 요청을 통과했다. 재실행은 해당 Cloud 작업의 `resume/RERUN.md`에 적었다.
 
 C의 두 작업본에는 로컬 고유 변경이 없고, Popup이 참조하는 두 junction의 대상은 UI 작업본 안에 있다. C 정리는 Popup에서 링크와 작업본을 먼저 제거하고 UI를 이어서 제거하는 순서다. 두 정확한 커밋은 비공개 GitHub의 원격 브랜치와 일치한다. FeelGood의 공개 베이스 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`도 Cloud에서 가져와 Git 무결성을 확인했다. FeelGood 전체 작업본과 비공개 자료는 별도로 복원 검증해야 한다.
+
+## 2026-12-17 이전 B2C·D-CAS 검토 영상 추가 보관
+
+이전 검토 영상 9개를 회사 비공개 Drive의 두 ZIP에 보관하고 원격 바이트 수와 SHA-256을 대조했다. 두 ZIP의 `RESTORE-MANIFEST.json`에 원래 경로, 파일 크기, 파일별 SHA-256이 있다.
+
+- [검토 영상 ZIP 1](https://drive.google.com/file/d/1qurwbqw-qD_91bKxoSP9T4J2syRvexez/view?usp=drivesdk) · 88813969바이트 · `96c4098c4ff46695e7d4ddfa5578addf7a64b3998947bf0376510297c12eb356`
+- [검토 영상 ZIP 2](https://drive.google.com/file/d/1b8GnaI-Kg30amRPgN5HBSwFGOw9Xrtpn/view?usp=drivesdk) · 75667543바이트 · `d3dd105f4aa14adef8e2d6924c50723dc4c743e0764c7769ef79c028f172aa39`
