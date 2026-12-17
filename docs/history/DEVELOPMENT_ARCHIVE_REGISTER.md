@@ -1090,3 +1090,18 @@ MeCab 사전 3개(124,614,845바이트)는 C 사본 삭제를 확인했다. 기�
 | [feelgood-suneung-ai-records-20261210-rendered-media.zip](https://drive.google.com/file/d/162SCTogs2RQhLmSHj07H8ESvK-4OdZIg/view?usp=drivesdk) | 22 | 51124716 | `6291426750ae3b146ac8a73c6ec15cec75825e8f34024b726eebc5c71ad9ea73` |
 
 홍보·수능 콘텐츠 이미지 50개(107,316,347바이트)의 C 사본이 삭제됐고, Syncthing 원격 삭제 표시가 없음을 확인했다.
+
+
+## 2026-12-17 Common-P 웹 비공개 Cloud 실행 및 복원
+
+[비공개 Codex Cloud 작업과 실행 기록](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)에서 GitHub 브랜치 `codex/nuvia-common-p-web-release-20261216`의 [커밋 40a6de6](https://github.com/FEELGOOD-Co-LTD/nuvia/commit/40a6de63927065d77e91f3f24121a380ae655f1f)을 독립 체크아웃 `/workspace/nuvia-common-p-cutover`에 복원했다. 잠금 파일 설치, Planner 및 Shell 빌드, 라우트 테스트 9건, 서버 중지·재시작과 새 Chromium 세션에서 모의 학습자 화면 확인을 완료했다. 기존 `/workspace/nuvia`는 별도 작업공간이다.
+
+같은 Cloud 환경에서 재시작하려면 다음을 실행한다. 작업공간을 새로 만들어야 하면 위 비공개 GitHub 브랜치에서 해당 커밋을 복원하고 같은 디렉터리에서 먼저 `npm ci --no-audit --no-fund`, `npm run build:planner`, `npm run build:shell`을 실행한다.
+
+```bash
+cd /workspace/nuvia-common-p-cutover
+export NUVIA_ADAPTER_MODE=mock NUVIA_ACCOUNT_PLANNER=1 NUVIA_PUBLIC_ORIGIN=http://127.0.0.1:5173
+npm run dev -w @nuvia/shell -- --hostname 127.0.0.1 --port 5173
+```
+
+Cloud 내부 브라우저용 진입 경로는 `/dev/login?as=learner&redirect=/programs/planner/launch`이다. 외부 PC의 HTTP·SSH 접속과 환경 절전 후 자동 시작은 미검증이다. 이 커밋에는 Common-P 화면 번들과 셸 소스가 있고 별도 Common-P 전체 원본은 확인되지 않았다. C 작업 사본의 HEAD와 비공개 원격 HEAD가 일치하고 로컬 고유 변경은 없으며, 공유 의존성의 junction 대상은 별도 Planner 작업공간에 있다.
