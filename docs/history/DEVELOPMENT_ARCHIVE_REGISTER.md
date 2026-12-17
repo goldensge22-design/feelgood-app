@@ -1129,3 +1129,5 @@ C의 해당 작업 사본 파일과 빈 디렉터리는 제거했다. Git 작업
 | `codex/pass81-catalog` | `a5686c81446365905acf0a182e525b20eb1eea6a` |
 
 FeelGood 작업 트리의 추적 파일 변경 37개는 베이스 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`의 패치로 [회사 비공개 Drive](https://drive.google.com/file/d/13RkkvhcUolDls85aRZgJcx5eFzpIu36B/view)에 보관했다. SHA-256은 `6bdfe16eefbd6952dff82b32aea2e1002fe68609c4e3f1b3d219b1f471044abc`이며, 해당 베이스의 격리된 인덱스에서 `git apply --cached --check`를 통과했다. 이 패치에 Git 미추적 파일은 포함되지 않으므로 FeelGood 주 작업본 전체의 복원은 아직 미확인이다.
+
+Cloud에서 13개 작업본의 파일 59,934개를 체크아웃했다. `codex/homework-photo`와 `codex/nuvia-planner-ui-operating-20261215`는 빌드와 서버 재시작 후 모의 접속도 확인했다. 이전 알림 작업본 `codex/nuvia-planner-reminder-core`, `codex/nuvia-reminder-browser-worker-20261216`과 `codex/homework-photo`의 C 사본을 제거했다. 총 539,740,572바이트의 로컬 파일을 제거했으며 Git 작업 사본 등록이 사라졌음을 확인했다. `homework-photo`가 참조한 별도 NUVIA 의존성은 남아 있다. Planner UI 사본의 의존성은 다른 로컬 작업본에서 참조하므로 해당 C 사본은 보존했다.
