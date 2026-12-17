@@ -1160,3 +1160,9 @@ FeelGood의 원격에서 직접 확인되지 않은 이력은 회사 비공개 D
 | [5](https://drive.google.com/file/d/1iKeSuwG7KrYL_hI7VIKUa3DLA4izzUiD/view?usp=drivesdk) | 66170666 | `a23968945e6d32d8993291d8366fa6bec6276df50d79a517eb2529ff919b5726` |
 
 학교 대시보드의 Git 미추적 소스·검사 파일 2개는 [회사 비공개 Drive ZIP](https://drive.google.com/file/d/1h01qRBBKuYE66T1sgi34P0K5anUFC0sV/view?usp=drivesdk)에 보관했다. SHA-256은 `ab6bff83b83efb6f7347905ab34b685ca517ec2305e1c8dab2091736f6a57afd`이다. `RESTORE-MANIFEST.json`의 원래 경로를 기준으로 복원한다.
+
+### FeelGood 학교 대시보드 Cloud 개발 사본 검증
+
+[비공개 Cloud 검증](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)에서 `/workspace/feelgood-cloud-cutover`를 만들고 GitHub 기준 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`에 회사 Drive의 변경 37개를 복원했다. Drive와 복원 패치의 SHA-256, 37개 파일의 객체 해시를 대조했다. 담임용·학교 전체·학과별 화면은 모의 데이터로 최초 및 서버 재시작 뒤 모두 HTTP 200이었다. 360px에서 목차가 본문을 가려 모바일 화면 검수를 통과하지 못했다. 원본 보존 검사에 사용하는 HTML 3개와 기타 미추적 자료의 복구 범위도 남아 있다.
+
+Cloud에서 개발 화면을 띄우려면 위 디렉터리에서 `python -m http.server 8767 --bind 127.0.0.1 --directory school-dashboard-demo`를 실행한다. Cloud 내부 검증 주소는 `http://127.0.0.1:8767/?data=sample&lang=ko`이다. 결과와 재실행 기록은 Cloud의 `/workspace/feelgood-validation`에 있다. C 주 저장소는 보존했다. 5개로 분할한 이력 백업의 C 내 임시 생성 사본 제거는 자동 실행 정책에 차단됐다.
