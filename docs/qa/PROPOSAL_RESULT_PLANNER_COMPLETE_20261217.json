@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-17T11:09:23.325Z",
+  "status": "RELEASED_AND_PUBLIC_VERIFIED",
+  "commit": "a6becaba7120758651990aebd473aabb272cdfad",
+  "tree": "fb61480bc8f66772f00d65117b06df1b31c992d9",
+  "localReviewedCommit": "52f93f51662ae9fa7dfcad981922ea3d92c42189",
+  "claudeSession": "cc243a06-55bc-4448-835b-37a61d402d79",
+  "claudeVerdict": "PASS",
+  "pages": {
+    "run": 50038207812,
+    "conclusion": "success"
+  },
+  "basicCases": 45,
+  "publicLocaleCases": 15,
+  "exactPublicFileHashes": 20,
+  "newKeysEachLocale": 14,
+  "oldTranslationsUnchanged": true,
+  "existingEightPageGuideUnchanged": true,
+  "pdfPages": 1,
+  "programChanges": 0,
+  "dbChanges": 0,
+  "outboundMessages": 0,
+  "evidence": [
+    {
+      "path": "output/proposal-result-planner-20261217/SOURCE_AND_DESIGN.json",
+      "sha256": "d0833690ebcbab504eadd2e58361fef741f4aeb392e2de4cbe79f2bc82823634"
+    },
+    {
+      "path": "output/proposal-result-planner-20261217/BASIC_QA.json",
+      "sha256": "d0d309d375677be0b4273271a9eaeb5601a11c1a0c3e10a4ab624b98b93fe6db"
+    },
+    {
+      "path": "output/proposal-result-planner-20261217/I18N_STATIC.json",
+      "sha256": "acbdac4dfe207c977c391492c468111e40b3dc6ff746b4378f2b585506ccbda6"
+    },
+    {
+      "path": "output/proposal-result-planner-20261217/I18N_CHANGED.json",
+      "sha256": "acbdac4dfe207c977c391492c468111e40b3dc6ff746b4378f2b585506ccbda6"
+    },
+    {
+      "path": "output/proposal-result-planner-20261217/CLAUDE_REVIEW_PUBLIC.json",
+      "sha256": "51ca1be72d124d6a3d193ae83dedb60771b3d62b22c19bc7be4212d398c6371e"
+    },
+    {
+      "path": "output/proposal-result-planner-20261217/PUBLIC_VERIFIED.json",
+      "sha256": "71543bda114f566e157e565d1f8a47a25587fbf67d1185bae95b7c3f314dc8e0"
+    }
+  ],
+  "limits": [
+    "Live account/DB QA outside static-content scope and not claimed",
+    "Existing unrelated global rule-registry failures recorded; no unrelated rule rewrite"
+  ],
+  "storage": {
+    "activeWorktree": "C:/Users/golde/.codex/worktrees/proposal-result-planner-20261217/feelgood-app",
+    "remoteRuntimeBranch": "codex/proposal-result-planner-20261217",
+    "remoteQaBranch": "codex/proposal-result-planner-qa-20261217",
+    "cleanup": "No verified superseded local duplicate identified; active source and unique QA evidence retained. No drive-wide cleanup claim."
+  }
+}
