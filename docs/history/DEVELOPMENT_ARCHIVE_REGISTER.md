@@ -1131,3 +1131,9 @@ C의 해당 작업 사본 파일과 빈 디렉터리는 제거했다. Git 작업
 FeelGood 작업 트리의 추적 파일 변경 37개는 베이스 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`의 패치로 [회사 비공개 Drive](https://drive.google.com/file/d/13RkkvhcUolDls85aRZgJcx5eFzpIu36B/view)에 보관했다. SHA-256은 `6bdfe16eefbd6952dff82b32aea2e1002fe68609c4e3f1b3d219b1f471044abc`이며, 해당 베이스의 격리된 인덱스에서 `git apply --cached --check`를 통과했다. 이 패치에 Git 미추적 파일은 포함되지 않으므로 FeelGood 주 작업본 전체의 복원은 아직 미확인이다.
 
 Cloud에서 13개 작업본의 파일 59,934개를 체크아웃했다. `codex/homework-photo`와 `codex/nuvia-planner-ui-operating-20261215`는 빌드와 서버 재시작 후 모의 접속도 확인했다. 이전 알림 작업본 `codex/nuvia-planner-reminder-core`, `codex/nuvia-reminder-browser-worker-20261216`과 `codex/homework-photo`의 C 사본을 제거했다. 총 539,740,572바이트의 로컬 파일을 제거했으며 Git 작업 사본 등록이 사라졌음을 확인했다. `homework-photo`가 참조한 별도 NUVIA 의존성은 남아 있다. Planner UI 사본의 의존성은 다른 로컬 작업본에서 참조하므로 해당 C 사본은 보존했다.
+
+## 2026-12-17 Planner Popup·UI Cloud 재개 확인
+
+[비공개 Cloud 작업](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)의 `/workspace/nuvia-recovery-validation/sources`에서 Popup `72f153336ed5186830787f55529f95fd5ec47cc8`과 UI `044edb7a3b4673ee2c257130338843b5e357d2e5`를 확인했다. Popup은 새 설치·빌드, 360·768·1280픽셀에서 팝업 표시와 닫기, 새 탭 열기, 서버 재시작 뒤 접속을 통과했다. UI는 저장된 환경을 재개해 서버 재시작과 모의 데이터 요청을 통과했다. 재실행은 해당 Cloud 작업의 `resume/RERUN.md`에 적었다.
+
+C의 두 작업본에는 로컬 고유 변경이 없고, Popup이 참조하는 두 junction의 대상은 UI 작업본 안에 있다. C 정리는 Popup에서 링크와 작업본을 먼저 제거하고 UI를 이어서 제거하는 순서다. 두 정확한 커밋은 비공개 GitHub의 원격 브랜치와 일치한다. FeelGood의 공개 베이스 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`도 Cloud에서 가져와 Git 무결성을 확인했다. FeelGood 전체 작업본과 비공개 자료는 별도로 복원 검증해야 한다.
