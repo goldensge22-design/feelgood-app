@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "taskId": "proposal-planner-focus-20261217",
+  "scope": "Remove KIDS/HISTORY and growth-career umbrella from proposal; spotlight NUVIA/PLANNER with verified experience route",
+  "owner": "Codex",
+  "completionRequested": true,
+  "rules": [
+    {
+      "id": "r0",
+      "path": "docs/rules/EXECUTION_RULES.md",
+      "version": "2026-12-06",
+      "anchor": "2026-12-06",
+      "sha256": "cb1479486bfa422e6021f2585f574f905306ee7144f71be9597c9949257eb82b"
+    },
+    {
+      "id": "r1",
+      "path": "docs/rules/REPORTING_RULES.md",
+      "version": "2026-12-06",
+      "anchor": "2026-12-06",
+      "sha256": "49376051b379c14a66daa3ab25bbb40ae18071005285e4897960c22f48b01dbc"
+    },
+    {
+      "id": "r2",
+      "path": "docs/rules/RULE_MAINTENANCE.md",
+      "version": "2026-12-06",
+      "anchor": "2026-12-06",
+      "sha256": "9d1ba209260ab431617b1cf51602330ab1ad8a60733f648e21edc2d0619ffaa1"
+    },
+    {
+      "id": "r3",
+      "path": "docs/rules/STORAGE_RULES.md",
+      "version": "2026-12-06",
+      "anchor": "2026-12-06",
+      "sha256": "e7c66168a96d6b741d195b5b8aa9220ff0e9c9ff3198e9a8d52a12209e0c1994"
+    },
+    {
+      "id": "r4",
+      "path": "docs/rules/DOMAIN_RULES.md",
+      "version": "2026-12-06",
+      "anchor": "2026-12-06",
+      "sha256": "e7ce683ccbd3ac53e1626e7e429d517a066082177103bbb715a290660b914146"
+    },
+    {
+      "id": "r5",
+      "path": "docs/ai-collaboration/WORKFLOW.md",
+      "version": "규칙 버전 1.4",
+      "anchor": "AI-ORCHESTRATION-1",
+      "sha256": "9e7c863a2db468c8c979e52496db6dd9e0bf8df0cedf02b3d0027dc104521efa"
+    },
+    {
+      "id": "r6",
+      "path": "docs/UPSTREAM_RELEASE_SYNC_RULES.md",
+      "version": "2026-11-20",
+      "anchor": "반영 전에 최신 원본을 특정한다",
+      "sha256": "2133860d4bca9a634664c66910d9251c7cf775b66fac3a63526caaf25baaf4f1"
+    },
+    {
+      "id": "existing-program-change",
+      "path": "docs/ai-collaboration/EXISTING_PROGRAM_CHANGE_RULES.md",
+      "version": "기존 프로그램 변경 공통 규칙 v1.2",
+      "anchor": "매 작업 시작 시 MASTER와 이 원본을 읽고",
+      "sha256": "6460c6fa50d8be1fd4f4d4486e20436b75a8abcc34e6a4e7835e989d306b9bc3"
+    },
+    {
+      "id": "replacement",
+      "path": "docs/rules/REPLACEMENT_RULES.md",
+      "version": "2026-12-06",
+      "anchor": "REPLACE-NOT-ADD-1",
+      "sha256": "a825f651934a0a435334e2ef525fa4c0b638152924a6aa61b15770c2432500eb"
+    },
+    {
+      "id": "route-contract",
+      "path": "docs/ROUTE_DESTINATION_CONTRACT.md",
+      "version": "2026-11-21",
+      "anchor": "경로·도착 화면",
+      "sha256": "2ccd1da14ccdcf886cf2e842c63a83a86ee2be9467f4ff1a9ed5974601c001c9"
+    },
+    {
+      "id": "qa-env-baseline",
+      "path": "docs/ai-collaboration/QA_ENVIRONMENT_BASELINE_RULE.md",
+      "version": "버전 1.0",
+      "anchor": "QA-ENVIRONMENT-BASELINE-1",
+      "sha256": "f75f30e2beefc69e560378b21ce461c0924caa5f09420e7a82ad2b3b127e90b4"
+    },
+    {
+      "id": "qa-env-evidence",
+      "path": "docs/ai-collaboration/QA_LEDGER.md",
+      "version": "2026-12-14",
+      "anchor": "검수 환경 기준 기록",
+      "sha256": "6cd03ece55095c5ec4f960c799ab270cd7ce44fcf649bb08a8aa12370cc2a570"
+    },
+    {
+      "id": "marketing-0",
+      "path": "docs/marketing/PLANNER_STUDENT_CAMPAIGN_RULES_20261216.md",
+      "version": "2026-12-16",
+      "anchor": "완성 시점용",
+      "sha256": "31279488555bb407436bd8b65e7c1d6ff83a188dabe6ed0784288ed10d4d59a2"
+    },
+    {
+      "id": "marketing-1",
+      "path": "docs/marketing/SOCIAL_CONTENT_RULES.md",
+      "version": "2026-12-16",
+      "anchor": "SNS·블로그",
+      "sha256": "e893d93953719a0e8c66bf7c08ef447ba3e098e2d4e6fdf7334ddc9b8a173e87"
+    },
+    {
+      "id": "marketing-2",
+      "path": "docs/marketing/MARKETING_GEMINI_OVERSIGHT_RULES.md",
+      "version": "2026-12-16",
+      "anchor": "마케팅",
+      "sha256": "f10ce265a31f8af6d7d18ba76f418b184adf935a8c2e8fe46401f920b80e1264"
+    },
+    {
+      "id": "marketing-3",
+      "path": "docs/marketing/OUTREACH_OPERATION_RULES.md",
+      "version": "2026-12-10",
+      "anchor": "마케팅",
+      "sha256": "bd5968cfec9b9cfb8543f892453af599c7aea7c875c3fb7a12397ebb2755aea5"
+    }
+  ],
+  "checks": [
+    {
+      "id": "proposal-focus-release",
+      "ruleIds": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "existing-program-change",
+        "replacement",
+        "route-contract",
+        "qa-env-baseline",
+        "qa-env-evidence",
+        "marketing-0",
+        "marketing-1",
+        "marketing-2",
+        "marketing-3"
+      ],
+      "owner": "Codex",
+      "stage": "기획→구현→독립QA→배포",
+      "method": "Gemini criteria, source comparison, Claude implementation,15locale responsive DOM removal and destination QA, public hash",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "output/proposal-planner-focus-20261217/CHECK.json",
+          "sha256": "591a748eb2b4ae8aa43bdd63a9fc2f0461365c7e5c2ffdd3b3407a270585d9ea"
+        }
+      ],
+      "assertion": {
+        "type": "manual",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-17T11:45:00.190Z",
+        "result": "Gemini criteria→Claude implementation→Codex independent45cases;15locale static; exact tree; Pages success;17publichashes and15public360px PASS. No program/DB/email changes.",
+        "subjects": [
+          {
+            "path": "output/proposal-planner-focus-20261217/CHECK.json",
+            "sha256": "591a748eb2b4ae8aa43bdd63a9fc2f0461365c7e5c2ffdd3b3407a270585d9ea"
+          }
+        ]
+      }
+    }
+  ],
+  "workAssignment": {
+    "owner": "Gemini criteria; Codex contract/QA/deploy; Claude implementation",
+    "current": "Released verified same-tree candidate",
+    "next": "User review; maintain latest operating source",
+    "boundary": "Proposal content/locale/experience entry only; no product/DB/assessment changes"
+  }
+}

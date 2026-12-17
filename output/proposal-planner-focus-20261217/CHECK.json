@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "at": "2026-12-17T11:45:00.190Z",
+  "baseline": "a6becaba7120758651990aebd473aabb272cdfad",
+  "candidate": "3b553032a0a83bc8f2334af52d8a4a970599f2b7",
+  "runtimeCommit": "31ecad5da78b689c27fe6d3f8490ee1721f5f6ed",
+  "tree": "522599b90d94cb6bb603985fa44c58b34410f333",
+  "pages": {
+    "run": 50044647275,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "roles": {
+    "gemini": "2c0d9d5a45b4ca40",
+    "claudeImplementation": "0470a41c-de63-4570-b131-8a3a2a7ba1e2",
+    "independentQA": "Codex;45cases",
+    "runtimeEditedByCodex": false
+  },
+  "localCases": 45,
+  "publicLocales": 15,
+  "publicExactFiles": 17,
+  "sampleManual": "Original organization login→report→planner→current2.5D map→refresh observed. Record edits0. No authenticated URLs archived.",
+  "scope": "Proposal17runtimefiles; old visible KIDS/HISTORY and umbrella removed, NUVIA/PLANNER focus, manual designated sample trial. Protected overview/guide/career/AI and media mappings preserved.",
+  "ruleRegression": "Executed root runner: existing unrelated registry/historical ledger failures; checker tests26pass0fail1skip. No unrelated repairs.",
+  "automation": "Existing automation-4 updated; ACTIVE,6-hour schedule preserved; latest user decisions supersede obsolete sample-hidden scope.",
+  "storage": "Runtime preserved on GitHub main and dedicated branch with exact whole-tree match. Active worktree retained for current user review; uncertain/private records preserved locally, not published. No drive-wide cleanup claimed.",
+  "evidence": [
+    {
+      "path": "CODEX_QA.json",
+      "sha256": "ec1d5d792765f083c715afe63daff2bc61d25e18a70c7d1e093f0c402b9ac043"
+    },
+    {
+      "path": "PUBLIC_VERIFIED.json",
+      "sha256": "470dba578fc5489e0de9c7dbf8b38ed7e66e20e671c74fbb5000b8fe1e442f4d"
+    },
+    {
+      "path": "RANGE_AND_MEDIA_CHECK.json",
+      "sha256": "a3b44c95848504d274faf9ac125a6cadfa8fcf061f3b395dbe56bf9ccfb6abf3"
+    },
+    {
+      "path": "I18N_STATIC.json",
+      "sha256": "d3e9b89086e982805f5ee92817a650b289750b5216a937db0052d97b4dac0142"
+    },
+    {
+      "path": "I18N_CHANGED.json",
+      "sha256": "d3e9b89086e982805f5ee92817a650b289750b5216a937db0052d97b4dac0142"
+    },
+    {
+      "path": "QA_REPORT.md",
+      "sha256": "124889ecf670b942a4b7b0a65a4325613e2c2b1e444b31ff5a70ebed28711946"
+    }
+  ]
+}
