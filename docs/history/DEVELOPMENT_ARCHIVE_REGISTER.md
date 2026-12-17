@@ -1105,3 +1105,5 @@ npm run dev -w @nuvia/shell -- --hostname 127.0.0.1 --port 5173
 ```
 
 Cloud 내부 브라우저용 진입 경로는 `/dev/login?as=learner&redirect=/programs/planner/launch`이다. 외부 PC의 HTTP·SSH 접속과 환경 절전 후 자동 시작은 미검증이다. 이 커밋에는 Common-P 화면 번들과 셸 소스가 있고 별도 Common-P 전체 원본은 확인되지 않았다. C 작업 사본의 HEAD와 비공개 원격 HEAD가 일치하고 로컬 고유 변경은 없으며, 공유 의존성의 junction 대상은 별도 Planner 작업공간에 있다.
+
+C의 해당 작업 사본 파일과 빈 디렉터리는 제거했다. Git 작업 사본 등록이 사라졌고, 별도 Planner의 공유 의존성이 남아 있음을 확인했다. 대표 Syncthing 항목에 원격 삭제 표시는 없었다.
