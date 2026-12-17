@@ -1107,3 +1107,25 @@ npm run dev -w @nuvia/shell -- --hostname 127.0.0.1 --port 5173
 Cloud 내부 브라우저용 진입 경로는 `/dev/login?as=learner&redirect=/programs/planner/launch`이다. 외부 PC의 HTTP·SSH 접속과 환경 절전 후 자동 시작은 미검증이다. 이 커밋에는 Common-P 화면 번들과 셸 소스가 있고 별도 Common-P 전체 원본은 확인되지 않았다. C 작업 사본의 HEAD와 비공개 원격 HEAD가 일치하고 로컬 고유 변경은 없으며, 공유 의존성의 junction 대상은 별도 Planner 작업공간에 있다.
 
 C의 해당 작업 사본 파일과 빈 디렉터리는 제거했다. Git 작업 사본 등록이 사라졌고, 별도 Planner의 공유 의존성이 남아 있음을 확인했다. 대표 Syncthing 항목에 원격 삭제 표시는 없었다.
+
+## 2026-12-17 NUVIA 작업본 13개 비공개 Cloud 복원
+
+[비공개 Cloud 복원 작업](https://chatgpt.com/local/6b231d19-f0b4-83e8-bccf-84e08961112f)의 `/workspace/nuvia-recovery-validation`에서 비공개 `FEELGOOD-Co-LTD/nuvia` 원격 브랜치 13개를 가져와 각 작업본의 정확한 HEAD와 Git 트리를 확인하고 `git fsck --full`을 통과했다. 아래 브랜치와 커밋으로 같은 소스를 다시 체크아웃할 수 있다. 진행 중인 대표 앱의 전체 빌드와 재접속 결과는 같은 Cloud 작업에 기록한다.
+
+| 원격 브랜치 | 복원 커밋 |
+| --- | --- |
+| `codex/homework-photo` | `ed119d08c169415523f65e1c1ce158e5cfeefb6a` |
+| `codex/nuvia-achievement-chest-20261216` | `78ab96e8a33f2293c398b44444c77968f5ae5640` |
+| `codex/nuvia-mission-plan-continuation-20261215` | `a67b7e1a818a787fb274de6b2b0744158c8f8e1f` |
+| `codex/planner-activity-goals-release-20261216` | `28f708fe53e78816a9efa228ca49624088cfdd73` |
+| `codex/nuvia-planner-popup-20261215` | `72f153336ed5186830787f55529f95fd5ec47cc8` |
+| `codex/nuvia-strength-career-reading` | `6e55dc88cbedf4890c566ef43217e460892431e7` |
+| `codex/nuvia-planner-reminder-core` | `a92a1a24072ef03daa93de1c958230df901c64c0` |
+| `codex/nuvia-planner-ui-operating-20261215` | `044edb7a3b4673ee2c257130338843b5e357d2e5` |
+| `codex/nuvia-reminder-browser-worker-20261216` | `ae97ab3549075b50b7fa9e8c3fda5b2bc36372f4` |
+| `codex/nuvia-reminder-device-dispatch-20261216` | `ffe18c1b5e5c510abbb89d841632f235c9bf72f6` |
+| `codex/nuvia-schedule-dismiss-fix-20261216` | `56b4e1e369c2d5d32d9d4e1bf694e40ccd2b3e39` |
+| `codex/nuvia-verified-recommendations-20261216` | `89e86dbaae2630579390ac5f84ecb104b4252a47` |
+| `codex/pass81-catalog` | `a5686c81446365905acf0a182e525b20eb1eea6a` |
+
+FeelGood 작업 트리의 추적 파일 변경 37개는 베이스 `fc97bb2d3c048b8eb23090e559c0a0fd63285fd9`의 패치로 [회사 비공개 Drive](https://drive.google.com/file/d/13RkkvhcUolDls85aRZgJcx5eFzpIu36B/view)에 보관했다. SHA-256은 `6bdfe16eefbd6952dff82b32aea2e1002fe68609c4e3f1b3d219b1f471044abc`이며, 해당 베이스의 격리된 인덱스에서 `git apply --cached --check`를 통과했다. 이 패치에 Git 미추적 파일은 포함되지 않으므로 FeelGood 주 작업본 전체의 복원은 아직 미확인이다.
