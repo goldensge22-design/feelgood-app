@@ -1178,3 +1178,5 @@ Cloud에서 개발 화면을 띄우려면 위 디렉터리에서 `python -m http
 `output/b2c-ai-necessity-review-20261128`의 5,977개 파일(1,135,359,307바이트)을 회사 비공개 Drive [폴더](https://drive.google.com/drive/folders/14LDEzS8A6V54mYh6kYjaOwfE2u81Nbmc)의 15개 ZIP에 저장했다. ZIP을 읽어 모든 파일의 SHA-256을 원본과 비교했고, 15개 업로드 뒤에도 Drive의 ZIP 크기·해시와 비공개 상태를 모두 확인했다.
 
 [복원 목록](https://drive.google.com/file/d/1jyKGe9moHYlajuo5TqJVyqotdaf6bEVV/view?usp=drivesdk)의 SHA-256은 `54b6f81ec1c40352bef0f730b9cce577486900d8c0f81f0fcfd5e2f7ae27ece1`이다. 15개 ZIP을 같은 빈 폴더에 풀고 각 ZIP의 `RESTORE-MANIFEST.json`으로 원래 상대 경로와 파일별 해시를 확인한다. 작업에 다시 연결할 때는 원래 경로 `output/b2c-ai-necessity-review-20261128` 아래로 복원한다. 현재 규칙과 제작 과정이 참조하는 15개(18,742,879바이트)는 C의 원래 경로에서도 보존한다.
+
+C 사본 정리 명령은 자동 실행 정책에 차단됐다. 다시 확인한 C 파일은 5,976개로, 보존할 15개와 해시가 일치하는 정리 대상 5,961개(1,114,302,172바이트)다. 백업 당시 존재했던 파일 1개는 재검사 시 C에 없었고 백업에 포함되어 있다.
