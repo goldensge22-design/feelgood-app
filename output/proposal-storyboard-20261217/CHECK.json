@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "at": "2026-12-17T12:06:09.172Z",
+  "candidate": "0b8a355d10c3db57ef6feffa981736d895e9c0bb",
+  "runtimeCommit": "75d50bf3efd9ce6ddc806c2926b11e21dd072358",
+  "tree": "2e25238511ff853cbabf5f598038c3608e9f7039",
+  "baseline": "31ecad5da78b689c27fe6d3f8490ee1721f5f6ed",
+  "pages": {
+    "run": 50048209536,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "roles": {
+    "gemini": "2c0d9d5a45b4ca40",
+    "claudeImplementation": "235f39b5-3a2e-4aac-a501-3995f1041598",
+    "independentQA": "Codex",
+    "runtimeEditedByCodex": false
+  },
+  "localCases": 45,
+  "publicLocales": 15,
+  "publicExactFiles": 17,
+  "scope": "Rename legacy AI personal statement identity to Strengths Storyboard in17proposal files;21keys15locales+2KOspacing; protect original links, IDs, media, planner, overview and guide.",
+  "exclusions": "No auth,program,DB,recordwrite,mail,socialornewmedia. Generic personalstatement/interview usecases preserved.",
+  "ruleRegression": "Existing unrelated registry/historical ledger failures;checker unit tests26pass0fail1skip. Scopedtask gate separate.",
+  "evidence": [
+    {
+      "path": "CODEX_QA.json",
+      "sha256": "fd88bc3291017c1f9319a96145456357cae9b9800f07dfb8abc581f704d27d30"
+    },
+    {
+      "path": "SOURCE_QA.json",
+      "sha256": "1c1035e7c58e9b89a8b1926201283fb537d81c122297c572c1001c63c4347655"
+    },
+    {
+      "path": "PUBLIC_VERIFIED.json",
+      "sha256": "d917fae268e37e9b0798a3b4c7dcf08a9d2779f0455aab7470d45b61271aacef"
+    },
+    {
+      "path": "I18N_STATIC.json",
+      "sha256": "baa9970d50174eaeccb25733103e2580d8c1898215424a3b0ce254763d6463a4"
+    },
+    {
+      "path": "I18N_CHANGED.json",
+      "sha256": "cc7529a8da68130ad6827c5fb9aeb246d9490213a3ee731f0e29ac4d7639621c"
+    },
+    {
+      "path": "QA_REPORT.md",
+      "sha256": "deb9a7a471801eeb4ef084c936224cf649a9e0cffcce7125c67fa046fd8d260c"
+    }
+  ]
+}
