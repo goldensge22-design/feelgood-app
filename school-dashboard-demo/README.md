@@ -55,3 +55,18 @@ node scripts/check-i18n.mjs --changed --strict-hardcoded
 ```
 
 `translate-dom-i18n.mjs`는 개발 단계에서 승인된 경우에만 실행하며, 정규화한 고정 UI 원문만 번역 서비스로 전송한다. 학생 식별자·상담 기록·API 데이터는 전송하지 않는다. 브라우저 QA는 `QA_VIEWPORT=360x800`, `768x1024`, `1280x900`으로 실행했으며 세 크기에서 3개 화면 × 15개 locale 조합이 모두 통과했다. 정식 배포 전 외국어 pack의 사람 검수와 대상 기기의 실제 폰트 렌더링 QA가 필요하다.
+
+## 한국어 플래너 리포트 · 2026-12-19
+
+사용자 확정 범위는 우리 반·학교 전체·학과별 화면의 기관 및 그룹 참여율, 개인 월별 실행률과 검사 표준점수 비교다. 기존 검사 결과와 판정은 그대로 둔다. planner.js와 planner.css는 한국어 배너 뒤에 접이식 패널을 붙인다. 예시에서는 K-PASS 학습·성장, D-CAS 청소년 학습·진로, 성인 역량·목표 분류를 선택한다. 분류 전환은 새로운 검사 결과를 생성하지 않는다. 직접 입력 자료에서는 패널을 숨긴다.
+
+실사용은 기관이 인증한 KPASSDashboardTransport.load 응답에만 적용한다. 서버가 로그인, 기관과 그룹 소속, 담당자 역할, 개별 공유 동의, 검사 소유자와 대상 연령을 매 요청마다 검증해야 한다. 건수 전용 권한·미동의·권한 만료에는 개인 자료를 전송하지 않는다. 원문, 메모, 계정 정보, 공유하지 않은 월은 제외한다. 응답 캐시는 no-store로 설정한다. 브라우저 대조만으로 접근 권한을 부여할 수 없다.
+
+- meta.organizationId, assessmentType(K-PASS 또는 D-CAS), D-CAS의 band(teen/adult), 학교 요청 시 schoolId를 제공한다.
+- 기존 학생 id, resultId와 동일한 행의 planner 예시
+```json
+{"allowed":true,"organizationId":"org","classId":"c","studentId":"A1","resultId":"R","type":"teen","months":[{"month":"2026-09","planned":10,"completed":7,"secondary":2}]}
+```
+- type은 kpass, teen, adult 중 하나다. 월별 계획 수, 완료 수, 완료 중 성장·진로·목표 건수 순으로 집계한다. 동일 월 중복, 음수, 역전된 건수 및 식별자 불일치는 제외한다. 참여율의 분모는 불러온 범위의 해당 월 공유 기록 보유 인원이며 분자는 한 건 이상 완료한 인원이다. 실행률은 완료 수를 계획 수로 나누고 계획이 없으면 미산출로 표시한다.
+- GitHub Pages 기본 모드는 합성 예시다. 실제 NUVIA 기관 전송 서버와 공유 철회·세션 만료·재로그인은 운영 확인 전이다. 실제 자료는 플래너 패널 인쇄에서 제외한다.
+- Chrome 및 Playwright 환경에서 이 디렉터리를 127.0.0.1:8319로 제공한 뒤 node scripts/verify-planner.cjs 로 확인한다.

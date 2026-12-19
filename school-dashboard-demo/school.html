@@ -222,6 +222,7 @@ textarea{width:100%;min-height:150px;background:var(--panel);border:1px solid va
 }
 </style>
 <link rel="stylesheet" href="full-dashboard-shell.css?v=4">
+<link rel="stylesheet" href="planner.css">
 </head>
 <body data-mode="school">
 <header class="top">
@@ -240,6 +241,7 @@ textarea{width:100%;min-height:150px;background:var(--panel);border:1px solid va
   <main id="main"></main>
 </div>
 
+<script src="planner.js"></script>
 <script src="dashboard-runtime-config.js?v=2"></script>
 <script src="result-data-adapter.js?v=2"></script>
 <script>
@@ -1020,6 +1022,7 @@ function renderChrome(){
   else if(state.source==='custom')msg='<p><b>직접 입력한 데이터</b>를 보고 있어요. 학교 전체 보기의 다른 학급은 이전 데이터예요.'+drop+'</p>';
   else msg='<p><b>실제 검사 데이터</b>를 보고 있어요.'+drop+'</p>';
   $('#banner').innerHTML=msg;
+  if(window.renderPlanner)window.renderPlanner(classOrder.map(function(id){return classes[id];}),cur(),state.source,state.meta||{},ADULT_MODE,CONTEXT);
 }
 
 /* 데이터 불러오기 */
