@@ -2,11 +2,11 @@
 // To add a language: add one entry here and create the matching <code>.js file.
 (function loadProposalLanguages(document) {
   var config = {
-  "assetVersion": "20261219-classroom",
+  "assetVersion": "1219c",
   "adultUserGuideVideo": "proposal/videos/dcas-adult-user-guide-en.mp4?v=20261206-flight",
   "promoVideos": {
-    "ko": "proposal/videos/feelgood-promo-ko-v27.mp4",
-    "en": "proposal/videos/feelgood-promo-en-v34.mp4",
+    "ko": "proposal/school-20261219/lesson-ko.mp4",
+    "en": "proposal/school-20261219/lesson-en.mp4",
     "university-ko": "proposal/videos/dcas-result-guide-adult-ko.mp4?v=20261207-logo",
     "university-en": "proposal/videos/dcas-result-guide-adult-en.mp4?v=20261206-flight"
   },
@@ -125,6 +125,7 @@
       "dashboardCode": "az",
       "status": "ai-draft"
     }
+    ,{"code":"ms","label":"🇲🇾 Bahasa Melayu","dir":"ltr","reportCode":"ms","dashboardCode":"en","status":"ai-draft"}
   ]
 };
   window.PROPOSAL_I18N_CONFIG = config;
