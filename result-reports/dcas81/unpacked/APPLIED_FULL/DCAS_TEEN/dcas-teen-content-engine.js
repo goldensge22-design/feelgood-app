@@ -56,6 +56,7 @@
 
   function applyProfile81(PROFILE) {
     if (typeof DCasProfile81 === 'undefined') return null;
+    restoreProse();
     const lang = resolveProfile81Lang();
     DCasProfile81.setLang(lang);
     const p81 = DCasProfile81.classify(PROFILE.scores, lang);
@@ -100,6 +101,7 @@
     ensureProfile81Note('dept', 'pf-profile81-career-note' + sfx, p81.labels.career, p81.recommendations.career, p81.dir, p81.lang);
     ensureProfile81Note('jobs', 'pf-profile81-job-note' + sfx, p81.labels.job, p81.recommendations.job, p81.dir, p81.lang);
     if (global.FeelGoodGuidanceUI) global.FeelGoodGuidanceUI.apply('dcas-teen', PROFILE, lang);
+    describeFields(PROFILE,lang);
     return p81;
   }
 
@@ -589,6 +591,353 @@
     }
   }
 
+  // Keep the report's own translated nodes for locale and selection changes.
+  // Only replace prose; never hold a copy of a test profile or change the input.
+  const proseNodes = new Map();
+  function restoreProse() {
+    proseNodes.forEach((children, node) => node.replaceChildren(...children));
+    proseNodes.clear();
+  }
+  function explain(target, ...lines) {
+    const node = typeof target === 'string' ? document.querySelector(target) : target;
+    if (!node) return;
+    if (!proseNodes.has(node)) proseNodes.set(node, Array.from(node.childNodes));
+    const copy = document.createElement('span');
+    copy.dataset.fgGuidance = 'career';
+    lines.filter(Boolean).forEach((line, i) => {
+      if (i) copy.append(document.createElement('br'));
+      copy.append(document.createTextNode(line));
+    });
+    node.replaceChildren(copy);
+  }
+
+  const AXIS_KO = {P:'계획력', A:'주의력', S:'동시처리', Q:'순차처리'};
+  // Select a practice prompt using the existing guidance level, not a new cut score.
+  const practice = {
+    P:{L:'예시를 보고 첫 단계 하나만 정해요.', M:'완성 기준부터 쓰고 할 일을 둘로 나눠요.', H:'기한이 짧아질 때 무엇을 먼저 할지 설명해요.'},
+    A:{L:'확인할 한 곳을 표시하고 원본과 맞춰 봐요.', M:'초안 작성과 검토를 나눠 놓친 점을 표시해요.', H:'예외 사례를 넣고 검토 기준이 통하는지 확인해요.'},
+    S:{L:'자료 두 개를 나란히 놓고 공통점 하나를 찾아요.', M:'조건별 차이를 표로 묶어 선택 이유를 적어요.', H:'상충하는 조건을 찾아 두 대안의 장단점을 설명해요.'},
+    Q:{L:'순서표를 보며 끝낸 단계에 표시해요.', M:'작업 순서를 적고 한 단계씩 다시 따라가 봐요.', H:'다른 사람이 내 설명만으로 과정을 재현할 수 있는지 살펴요.'}
+  };
+  function promptFor(axis, model) {
+    return AXIS_KO[axis] + ' ' + model.scores[axis] + '% · ' + practice[axis][model.levels[axis]];
+  }
+
+  // Illustrative tasks and roles are independent of scoring and admissions.
+  // [task, adjacent roles, international search term, related field, study topic, occupation]
+  const fieldExamples = {
+    "국어국문학과": ["원고의 인용과 사실 대조","문화부 기자 · 교정 담당자","Korean Language and Literature","저널리즘","문학 작품 읽기","출판편집자"],
+    "영어영문학과": ["대상별 영문 안내문 수정","국제홍보 담당자 · 외국어 관광가이드","English Literature","언어학","영문 읽기와 번역","번역가"],
+    "사학과": ["복수 사료로 사건 연표 검증","문화유산 해설사 · 역사전문 기자","History","고고학","사료 읽기","학예연구사"],
+    "철학과": ["갈등 사례의 논거와 반론 구분","시사 기자 · 기업윤리 교육담당","Philosophy","종교학","논리와 윤리","인문사회연구원"],
+    "문헌정보학과": ["검색 실패 사례로 분류 개선","정보시스템 분석가 · 정보검색 교육강사","Library and Information Science","디지털 인문학","정보 검색과 분류","사서"],
+    "중어중문학과": ["중국어 일정표와 변경사항 전달","국제물류 주선인 · 중국어 관광가이드","Chinese Studies","국제통상","중국어 회화","통번역가"],
+    "일어일문학과": ["일본어 고객 문의를 요약해 답변","여행예약 상담원 · 일본시장 홍보담당","Japanese Studies","관광학","일본어 회화","통번역가"],
+    "문예창작학과": ["취재 기록을 독자별로 재구성","인터뷰 기자 · 광고기획자","Creative Writing","극작","이야기 구성","작가"],
+    "경영학과": ["견적과 납기 조건 비교","구매담당자 · 운영개선 분석가","Business Administration","마케팅·회계","조직과 마케팅","경영기획자"],
+    "경제학과": ["원가 변화의 영향 설명","대출 심사담당 · 전략구매 담당자","Economics","금융·보험","시장과 통계","경제연구원"],
+    "행정학과": ["지침을 심사표로 전환","인허가 담당자 · 공공인사 담당자","Public Administration","인사관리","행정과 정책","공공기관 기획자"],
+    "사회학과": ["면담 내용을 주제별로 분류","채용연구 담당자 · 소비자 인사이트 분석가","Sociology","문화연구","사회조사","사회조사분석가"],
+    "심리학과": ["행동 관찰을 가설과 구분","교육훈련 설계자 · 소비자 행동 분석가","Psychology","인지과학","행동과 통계","심리 연구원"],
+    "정치외교학과": ["여러 국가의 정책 차이 요약","국제홍보 담당자 · 국제부 기자","International Relations","지역학","정치와 국제관계","국제협력 담당자"],
+    "법학과": ["계약 예외조항 검토표 작성","법률 보조원 · 인허가 심사담당","Law","노동관계","법과 사례 읽기","법무 담당자"],
+    "사회복지학과": ["서비스 요건과 신청 경로 안내","복지급여 행정담당 · 취업지원 상담사","Social Work","노인복지","복지 제도와 사례","사회복지사"],
+    "수학과": ["모형의 가정과 한계 표시","수리모형 프로그래머 · 통계모형 연구원","Mathematics","보험수리","논리와 증명","수학 연구원"],
+    "물리학과": ["측정 오차의 원인 분리","기상 연구원 · 센서 개발 엔지니어","Physics","천체물리","운동과 측정","물리학 연구원"],
+    "화학과": ["측정 결과를 고객 요건과 대조","수처리 공정 엔지니어 · 분석장비 기술영업","Chemistry","생화학","물질과 분석","화학 연구원"],
+    "생명과학과": ["관찰 자료의 적용 범위 설명","생태보전 전문가 · 생명과학 장비 기술영업","Biological Sciences","생태·수의학","생태와 관찰","생명과학 연구원"],
+    "통계학과": ["불확실성을 포함한 비교 보고","보험계리 분석가 · 서비스 운영 분석가","Statistics","공중보건통계","확률과 자료 해석","데이터 분석가"],
+    "지구환경과학과": ["공간자료의 관측 누락 확인","기상예측 전문가 · 지도제작 전문가","Earth and Environmental Sciences","산림·해양학","지구과학과 지도","기후 데이터 분석가"],
+    "식품영양학과": ["대상별 영양표시 해설","지역보건 교육담당 · 식품 원료 기술영업","Food and Nutrition","식품가공","식품과 영양","영양사"],
+    "컴퓨터공학과": ["장애 사례의 재현 조건 기록","데이터베이스 관리자 · 사용자 기술지원","Computer Science","데이터베이스 운영","프로그래밍과 자료구조","소프트웨어 개발자"],
+    "전자공학과": ["신호 측정과 규격 비교","항공통신 장비기술자 · 전자부품 기술영업","Electronic Engineering","전기·에너지","전기와 회로","회로설계 엔지니어"],
+    "기계공학과": ["치수 공차와 사양 차이 설명","기계제도 기술자 · 기계장비 기술영업","Mechanical Engineering","자동차·항공우주","역학과 설계","기계설계 엔지니어"],
+    "화학공학과": ["공정 변수와 품질 관계 정리","공정제어 기술자 · 산업소재 기술영업","Chemical Engineering","에너지공학","화학과 공정","공정설계 엔지니어"],
+    "산업공학과": ["공급 단계별 병목 표시","조달 분석담당 · 업무시스템 분석가","Industrial Engineering","공급망관리","통계와 생산관리","공급망 분석가"],
+    "건축학과": ["동선과 사용 제약 도면화","실내공간 디자이너 · 조경 설계자","Architecture","조경·도시계획","공간과 설계","건축설계사"],
+    "토목공학과": ["노선 대안의 영향 비교","도시교통 계획가 · 토목 현장기술자","Civil Engineering","교통공학","구조와 측량","토목설계 엔지니어"],
+    "신소재공학과": ["재료별 성능과 비용 비교","금속시험 기술자 · 신소재 기술영업","Materials Science","섬유공학","재료와 물성","재료 연구원"],
+    "환경공학과": ["점검 일지의 이탈 항목 식별","수처리 설비 운영원 · 환경 검사원","Environmental Engineering","수자원·환경위생","환경과 수질","환경공학 기술자"],
+    "시각디자인학과": ["접근성과 출력 규격 점검","웹 콘텐츠 개발자 · 인쇄 전처리 기술자","Visual Communication Design","인터랙션 디자인","시각 표현과 편집","그래픽 디자이너"],
+    "산업디자인학과": ["시제품 사용성 개선","제품제도 기술자 · 공간 스타일리스트","Industrial Design","패션·가구 디자인","형태와 사용성","제품 디자이너"],
+    "음악학과": ["공연 전환 순서표 작성","방송 제작기술자 · 음악행사 코디네이터","Music","음향기술","청음과 연주","연주자"],
+    "체육학과": ["경기 규정과 일정 조율","경기 심판 · 스포츠행사 운영자","Sport Science","여가·레크리에이션","움직임과 경기 분석","스포츠 지도자"],
+    "영화영상학과": ["장면별 촬영 조건 기록","방송 송출기술자 · 스틸 사진가","Film and Media","애니메이션","촬영과 편집","영상 편집자"],
+    "실용음악학과": ["청중별 공연 소개 구성","실용음악 강사 · 아티스트 홍보담당","Contemporary Music","공연제작","작곡과 편곡","음악 프로듀서"],
+    "무용학과": ["동작 난이도별 수업 재구성","그룹운동 지도자 · 무대 연출가","Dance","공연예술","안무와 신체 표현","안무가"],
+    "공예학과": ["재료와 제작비 비교","장신구 디자이너 · 공예품 매입담당","Craft and Design","순수미술","재료와 조형","공예 작가"],
+    "간호학과": ["인계 기록의 누락 확인","건강정보 관리기술자 · 의료기기 교육영업","Nursing","지역보건","기초 생명과학과 돌봄","간호사"],
+    "약학과": ["근거와 주의사항 구분","의약품 정보영업 · 의학 문서 작성자","Pharmacy","의약품 규제과학","화학과 약학","약사"],
+    "의예과": ["의학 자료를 대상별로 설명","의학 저술가 · 기초의학 대학강사","Medicine","보건학","인체 구조와 기능","의사"],
+    "치의예과": ["장비 비교와 교육안 작성","치과장비 기술영업 · 치의학 대학강사","Dentistry","치위생학","구강 구조와 건강","치과의사"],
+    "한의예과": ["근거 수준과 한계 설명","전통의학 정보저술가 · 전통의학 대학강사","Traditional Medicine","의학사","전통의학과 인체","한의사"],
+    "물리치료학과": ["보조기기 사용 안내 설계","재활기기 기술영업 · 직업훈련 강사","Physical Therapy","작업치료","움직임과 재활","물리치료사"],
+    "임상병리학과": ["검사 기록의 품질 점검","진단장비 기술영업 · 검사실 기술자","Medical Laboratory Science","의료기술","검사와 품질","임상병리사"],
+    "보건행정학과": ["대기 흐름과 예약 절차 개선","의료행정 비서 · 병원 운영 분석가","Health Administration","의료정보학","의료 제도와 통계","병원행정 담당자"],
+    "경찰행정과": ["기록 근거와 의견 분리","국경 심사담당 · 수사행정 보조원","Police Administration","범죄학","법과 공공안전","경찰관"],
+    "항공보안과": ["인계 기준과 교육자료 작성","세관 검사담당 · 보안 교육기획자","Aviation Security","안전관리","공항 운영과 보안","항공보안 담당자"],
+    "사회복지과": ["필요 자원과 기관 연결","지역복지 실무지원 · 취업 알선담당","Community Services","청소년 복지","지역사회와 돌봄","사회복지사"],
+    "유아교육과": ["연령별 놀이 관찰표 작성","학급 운영 보조원 · 놀이교육 설계자","Early Childhood Education","아동발달","아동 발달과 놀이","유치원 교사"],
+    "평생교육융합학부": ["성인 학습 수요 조사","디지털 활용 강사 · 직업전환 상담사","Lifelong Learning","인적자원개발","성인 교육과 상담","평생교육사"],
+    "유아교육": ["연령별 놀이 관찰표 작성","학급 운영 보조원 · 놀이교육 설계자","Early Childhood Education","놀이교육","유아 발달과 교육","유치원 교사"],
+    "초등교육": ["아동용 탐구 활동 구성","정보활용 강사 · 박물관 학습지원","Primary Education","교육공학","교과 수업 설계","초등교사"],
+    "특수교육": ["대체 의사소통 자료 구성","통합수업 보조원 · 접근성 교수설계자","Special Education","보조공학","학습 지원과 접근성","특수교사"],
+    "언어교육": ["어휘 난이도별 자료 비교","교육자료 번역가 · 기업 언어훈련 담당","Language Education","다문화교육","언어와 교수법","외국어 교사"],
+    "사회인문교육": ["쟁점별 근거를 수업안으로 전환","문화유산 해설사 · 교육 기자","Social Studies Education","박물관교육","역사와 토론","사회 교사"],
+    "수학과학교육": ["문제 해결 과정을 단계별 시각화","코딩 강사 · 과학 저술가","Mathematics and Science Education","융합과학 교육","수학과 탐구 수업","과학 교사"],
+    "기술생활교육": ["실습 안전 체크리스트 설계","직업기술 강사 · 현장학습 설계자","Technology and Home Economics Education","직업교육","기술과 실습 지도","기술 교사"],
+    "예술체육교육": ["수준별 참여 활동 조정","예술축제 운영자 · 여가활동 지도자","Arts and Physical Education","지역문화교육","표현과 운동 지도","체육 교사"]
+  };
+
+  const classroom = {
+    '인문':['같은 사건을 다룬 두 글의 관점 비교','한 문단을 다른 연령의 독자에게 설명하고, 뜻이 달라진 표현을 고쳐 보세요.'],
+    '사회':['설문 질문과 응답의 관계 찾기','같은 질문을 두 방식으로 써 보세요. 응답을 한쪽으로 이끄는 표현은 없나요?'],
+    '자연':['측정 기록에서 예외 찾기','공개된 날씨 자료를 그래프로 옮기고, 비어 있는 날과 평소와 다른 날을 구분해 보세요.'],
+    '공학':['사용 조건을 바꿔 모형 시험하기','불편한 물건을 골라 개선안을 그리세요. 친구의 사용 순서를 보고 수정할 곳을 표시하세요.'],
+    '예체능':['대상에 따라 표현 방법 바꾸기','같은 주제를 처음 보는 사람과 익숙한 사람에게 각각 보여 주고 반응이 달랐던 지점을 기록하세요.'],
+    '의약':['가상 기록의 누락 항목 확인','가상 일정표를 친구에게 전달하세요. 전달 전후 날짜나 순서가 달라진 곳이 있나요?'],
+    '공공서비스':['이용자별 요청과 지원 순서 정리','도움이 필요한 가상 방문객 두 명의 요청을 듣고 담당 부서에 전달할 메모를 써 보세요.'],
+    '사범교육':['한 개념을 다른 방식으로 설명하기','친구에게 그림과 글로 같은 개념을 설명해 보세요. 어떤 설명 뒤에 스스로 응용할 수 있었나요?']
+  };
+  let careerRows;
+  // Field concept, one open question and a follow-up with changed conditions. No model answers, score changes,
+  // response collection, persistence, or automatic planner enrollment.
+  const reflections = {
+    "국어국문학과": ["이야기를 들려주는 사람이 바뀌면 같은 사건의 의미도 달라져요.","주인공의 행동을 가장 다르게 기억할 인물은 누구일까? 그 인물의 눈으로 보면 어떤 장면이 달라질까?","그 인물이 진실을 숨길 이유가 있다면?"],
+    "영어영문학과": ["같은 문장도 말투에 따라 거리감이 달라져요.","친구의 농담을 다른 문화권 독자에게 전한다면 어떤 느낌을 살리고 어떤 표현을 바꿀까?","농담의 말투가 누군가에게는 모욕처럼 들린다면?"],
+    "사학과": ["기록에는 남긴 사람의 관점이 담겨요.","한 사건을 다룬 일기와 신문이 엇갈린다면, 누구의 어떤 기록을 더 찾아보고 싶을까?","두 기록이 사실은 같은 사람에게서 시작됐다면?"],
+    "철학과": ["똑같이 나누는 일과 필요에 맞게 나누는 일은 다른 결과를 만들 수 있어요.","학교의 조용한 공부방이 한 자리뿐이라면 어떤 기준으로 차례를 정해야 공정할까?","먼저 온 학생이 어제도 그 자리를 썼다면?"],
+    "문헌정보학과": ["책을 어디에 분류하느냐에 따라 찾기 쉬운 사람이 달라져요.","과학자가 쓴 여행기를 누가 어떤 말로 찾을까? 그 독자를 위해 책에 어떤 이름표를 붙일까?","그 책을 찾는 사람이 제목도 주제도 모른다면?"],
+    "중어중문학과": ["같은 부탁도 관계에 따라 표현이 달라져요.","학교 교류 행사에서 일정 변경을 중국어로 알릴 때 낯선 친구의 마음을 어떻게 배려할까?","수신자가 변경 전 안내를 못 봤다면?"],
+    "일어일문학과": ["번역에서는 말하지 않은 뜻까지 전해야 할 때가 있어요.","일본어 대화 속 완곡한 거절을 옮긴다면 상대가 오해하지 않도록 어느 정도까지 뜻을 드러낼까?","말하는 사람이 일부러 애매하게 답했다면?"],
+    "문예창작학과": ["독자에게 언제 정보를 주느냐가 긴장감을 바꿔요.","결말을 첫 장에서 공개해도 독자가 끝까지 읽게 하려면 무엇을 숨겨 두고 싶을까?","독자가 주인공보다 더 많은 사실을 안다면?"],
+    "경영학과": ["같은 예산을 나누면 한쪽의 선택이 다른 쪽의 기회를 바꿔요.","동아리 예산으로 새 회원을 모집할지 기존 회원의 활동을 도울지 무엇을 근거로 정할까?","신규 회원이 늘수록 기존 회원이 떠난다면?"],
+    "경제학과": ["한 가지를 고를 때 포기하는 대안에도 가치가 있어요.","학교가 빈 교실을 자습실로 바꾸면 누가 어떤 기회를 잃을까? 그 가치를 어떻게 비교할까?","방과 후에는 빈 교실이 지역 주민의 유일한 모임 장소라면?"],
+    "행정학과": ["공공서비스에는 이용자 수와 접근 기회를 함께 고려해요.","버스 한 대를 더 배치한다면 이용자가 많은 곳과 다른 교통편이 없는 곳 사이에서 무엇을 우선할까?","노선을 늘린 뒤 버스를 타지 못하던 사람들이 새로 이용한다면?"],
+    "사회학과": ["응답하지 않은 사람의 경험은 설문에 잘 드러나지 않아요.","학교 축제 만족도가 높아도 빠진 목소리가 있다면 누구일까? 그 사람에게 무엇을 묻고 싶을까?","참석하지 않은 학생이 응답자보다 더 많다면?"],
+    "심리학과": ["같은 행동에도 여러 이유가 있을 수 있어요.","모둠에서 말이 없는 친구를 이해하려면 어떤 장면을 더 살펴보고, 그 장면을 어떻게 해석할까?","같은 친구가 온라인 모둠에서는 토론을 이끈다면?"],
+    "정치외교학과": ["같은 합의도 참여자마다 받아들일 수 있는 조건이 달라요.","두 지역이 하나의 강을 함께 쓴다면 가뭄이 들 때 양쪽이 납득할 기준을 어떻게 만들까?","두 지역의 상류와 하류 위치가 뒤바뀐다면?"],
+    "법학과": ["규칙에는 지키려는 목적과 적용할 때 생기는 부담이 있어요.","수업 중 휴대전화 사용 규칙에 어떤 예외를 두고 싶을까? 그 예외가 누구에게 어떤 영향을 줄까?","예외가 필요한 이유를 공개하고 싶지 않은 학생이 있다면?"],
+    "사회복지학과": ["지원이 있어도 이용 과정이 어려우면 필요한 사람에게 닿지 않을 수 있어요.","도움이 필요하지만 신청을 망설이는 학생을 위해 어느 단계부터 바꾸고 싶을까?","온라인 신청이 오히려 누군가에게 장벽이 된다면?"],
+    "수학과": ["여러 예에서 맞는 규칙도 모든 경우에 참인 것은 아니에요.","친구가 찾은 도형의 규칙을 흔들어 볼 수 있다면 어떤 모양을 먼저 그리고 싶을까?","크기는 달라도 모양만 같은 경우에는?"],
+    "물리학과": ["측정값에는 대상의 변화와 측정 조건의 차이가 함께 담길 수 있어요.","두 모둠이 같은 물체의 움직임을 다르게 기록했다면 어떤 조건을 바꿔 다시 비교할까?","두 모둠의 측정값은 같은데 해석이 다르다면?"],
+    "화학과": ["같은 재료도 물이나 열에 닿으면 다른 성질을 보일 수 있어요.","비 오는 날 쓸 포장재를 고를 때 사용 중의 튼튼함과 버린 뒤 분해되는 정도를 어떻게 비교할까?","더 잘 분해되는 재료를 두 겹으로 써야 한다면?"],
+    "생명과학과": ["관찰한 개체 수는 실제 개체 수뿐 아니라 관찰 방식의 영향도 받아요.","학교에서 작년보다 새가 적게 보였다면 어떤 설명들이 가능할까? 무엇을 더 관찰할까?","관찰 시간만 작년보다 한 시간 늦었다면?"],
+    "통계학과": ["평균이 같아도 값이 퍼진 모습은 다를 수 있어요.","두 반의 평균은 75점이에요. 학습 지원을 다르게 할지 결정하려면 어떤 자료를 더 보고 싶을까?","두 반의 점수 분포까지 같은데 자주 틀리는 문제가 다르다면?"],
+    "지구환경과학과": ["같은 도시 안에서도 그늘과 바닥 재질에 따라 더위가 달라져요.","그늘막을 세 곳만 설치할 수 있다면 어떤 시간대에 누구의 이동 경로를 조사하고 싶을까?","가장 더운 곳과 가장 오래 기다리는 곳이 다르다면?"],
+    "식품영양학과": ["식사 선택에는 영양뿐 아니라 취향과 생활 여건도 작용해요.","학교 급식의 잔반을 줄이면서 선택권도 지키려면 어떤 변화를 먼저 시험할까?","잔반은 줄었는데 점심을 거르는 학생이 늘었다면?"],
+    "컴퓨터공학과": ["추천 기준은 사용자가 접하는 정보의 폭을 바꿔요.","학교 도서 추천 앱이 취향에 맞는 책만 보여 준다면 어떤 기회를 놓칠까? 추천 기준을 어떻게 바꿀까?","낯선 책을 추천하자 대출은 줄고 읽은 분야는 늘었다면?"],
+    "전자공학과": ["센서의 민감도를 높이면 작은 변화와 불필요한 신호를 함께 잡을 수 있어요.","교실 자동 조명이 자꾸 꺼진다는 의견과 전기를 아끼자는 요구를 어떻게 함께 반영할까?","조용히 책을 읽는 사람은 움직이지 않는다면?"],
+    "기계공학과": ["기계의 무게와 튼튼함은 설계에서 함께 고려하는 조건이에요.","매일 계단을 오르는 사람을 위해 접이식 자전거의 어떤 부분을 먼저 바꾸고 싶을까?","무게가 줄면서 수리가 더 어려워진다면?"],
+    "화학공학과": ["한 공정의 속도를 높여도 전체 효율이 좋아지지 않을 수 있어요.","생산량과 물 사용량이 함께 늘었다면 어떤 기준으로 공정이 나아졌는지 판단할까?","공장에서 아낀 물보다 원료 생산에 더 많은 물이 든다면?"],
+    "산업공학과": ["평균 대기 시간이 줄어도 일부의 대기는 길어질 수 있어요.","급식 줄을 바꾼 뒤 평균 대기는 짧아졌지만 마지막 학생은 더 기다린다면 무엇을 바꿀까?","마지막에 서는 사람이 매일 똑같다면?"],
+    "건축학과": ["공간의 배치는 만남과 집중에 영향을 줘요.","도서관에서 조용한 독서와 모둠 토론이 함께 가능하려면 어떤 경계를 만들고 싶을까?","토론 공간을 나누면 이동하기 어려운 사람이 생긴다면?"],
+    "토목공학과": ["시설은 건설 비용뿐 아니라 이용과 유지 과정까지 살펴야 해요.","학교 앞 보행로를 고친다면 누구의 이동 경험을 먼저 듣고 어떤 기준으로 설계할까?","평소 가장 한산한 길이 비 오는 날 가장 많이 쓰인다면?"],
+    "신소재공학과": ["재료의 장점은 어디에 쓰는지에 따라 달라져요.","오래 쓰기 좋은 재료와 쉽게 재활용되는 재료 중 어떤 조건에서 선택을 바꿀까?","수리가 가능해 제품 수명이 두 배로 늘어난다면?"],
+    "환경공학과": ["오염을 줄이는 방법마다 필요한 자원과 새로 생기는 부담이 달라요.","학교의 일회용품을 줄이는 두 방법을 비교한다면 어떤 숨은 비용까지 살펴볼까?","쓰레기는 줄었지만 세척에 물을 더 많이 쓴다면?"],
+    "시각디자인학과": ["정보의 크기와 색은 읽는 순서를 바꿔요.","축제 안내판을 처음 온 사람과 익숙한 사람이 함께 쓴다면 무엇을 가장 먼저 보이게 할까?","안내판을 단 3초만 볼 수 있다면?"],
+    "산업디자인학과": ["사용자의 몸과 사용 환경에 따라 편한 모양이 달라져요.","한 손으로 쓰는 물병을 만든다면 누구에게 어떤 상황에서 시험해 달라고 할까?","겨울 장갑을 낀 사람도 써야 한다면?"],
+    "음악학과": ["빠르기와 쉼은 같은 선율에도 다른 느낌을 줘요.","같은 곡을 졸업식과 입학식에 쓴다면 어떤 부분을 다르게 연주하고 싶을까?","빠르기는 바꿀 수 없다면?"],
+    "체육학과": ["경기 규칙을 바꾸면 참여 기회와 경쟁 방식이 달라져요.","경험 차이가 큰 반에서 경기의 재미와 참여 기회를 함께 살리려면 어떤 규칙을 바꿀까?","실력이 다른 학생들이 같은 팀에 있기를 원한다면?"],
+    "영화영상학과": ["카메라가 보여 주지 않은 장면도 관객의 판단에 영향을 줘요.","다툼 장면을 한쪽 시점에서만 찍었다면 어떤 한 장면을 더해 관객의 판단을 흔들고 싶을까?","같은 장면을 소리 없이 보여 준다면?"],
+    "실용음악학과": ["같은 노래도 편곡에 따라 가사가 다르게 들려요.","위로하는 노래를 낯선 청중에게 들려준다면 어떤 소리를 덜어 내거나 더하고 싶을까?","가사를 모르는 청중이 듣는다면?"],
+    "무용학과": ["동작 사이의 거리와 타이밍은 인물 관계를 표현해요.","한 동작도 바꾸지 않고 두 무용수의 관계가 달라 보이게 하려면 무엇을 조정할까?","두 무용수가 서로를 볼 수 없다면?"],
+    "공예학과": ["손으로 만든 물건의 작은 차이는 쓰임과 개성에 영향을 줘요.","같은 모양의 컵 열 개를 만들 때 어떤 차이는 남기고 어떤 차이는 줄이고 싶을까?","컵이 손에 잘 맞지만 포개지지 않는다면?"],
+    "간호학과": ["인계에는 관찰한 사실과 아직 확인하지 못한 내용이 함께 있어요.","시간이 짧은 가상 인계에서 다음 사람이 오해하지 않게 무엇을 먼저 전하고 싶을까?","다음 사람이 다시 물어볼 기회가 없다면?"],
+    "약학과": ["정확한 정보도 읽는 사람이 이해하기 어려우면 뜻이 달라질 수 있어요.","복잡한 안내문의 뜻을 지키면서 읽기 쉽게 만들려면 무엇을 그림으로, 무엇을 글로 남길까?","그림의 의미가 문화에 따라 달라진다면?"],
+    "의예과": ["같은 설명도 듣는 사람의 배경지식에 따라 다르게 받아들여져요.","낯선 인체 개념을 설명한 뒤 상대가 어떤 부분을 이해했는지 어떻게 확인하고 싶을까?","듣는 이가 설명을 외웠지만 다른 예를 들지 못한다면?"],
+    "치의예과": ["건강 교육의 표현은 듣는 사람의 경험에 따라 달리 받아들여져요.","치과가 두려운 어린이를 위한 구강 교육 자료라면 어떤 장면에서 시작하고 싶을까?","두려움의 원인이 소리가 아니라 예측할 수 없다는 점이라면?"],
+    "한의예과": ["전통 기록과 현대 연구는 서로 다른 방식으로 근거를 제시해요.","서로 다른 설명이 담긴 두 글을 비교할 때 어떤 근거가 있어야 판단을 바꿀까?","서로 다른 글이 같은 자료를 다시 인용한 것이라면?"],
+    "물리치료학과": ["같은 동작도 환경에 따라 체감하는 불편이 달라져요.","학교 공간의 이동 불편을 줄이려면 어떤 이용자의 경험을 어떤 방식으로 들어 볼까?","이동이 편해진 경로가 쉬어 갈 곳을 지나치게 된다면?"],
+    "임상병리학과": ["자료의 출처와 기록 과정은 결과를 해석할 때 중요한 단서예요.","가상 기록 두 장의 숫자가 다를 때 섣불리 결론 내리지 않으려면 어떤 맥락을 더 알고 싶을까?","둘 다 올바르게 기록했지만 단위가 다르다면?"],
+    "보건행정학과": ["예약의 효율과 이용자의 접근 편의는 서로 다를 수 있어요.","온라인 예약으로 대기는 짧아졌지만 이용이 어려운 사람도 생겼다면 어떤 대안을 제안할까?","현장 접수를 남기면 온라인 대기가 다시 길어진다면?"],
+    "경찰행정과": ["같은 안전 대책도 사람마다 안심이나 불편으로 다가올 수 있어요.","학교 주변의 안전 문제를 살필 때 누구의 이야기를 먼저 듣고 다른 의견과 어떻게 비교할까?","가장 불안하다고 말하는 사람과 가장 자주 이용하는 사람이 다르다면?"],
+    "항공보안과": ["공항 안내는 언어와 경험이 다른 사람에게 같은 뜻을 전해야 해요.","처음 비행기를 타는 사람을 위한 안내에서 무엇을 먼저 보여 주고, 제대로 전달됐는지 어떻게 살필까?","안내 방송을 들을 수 없는 사람도 있다면?"],
+    "사회복지과": ["기관의 수보다 실제로 이용할 수 있는 조건이 더 중요할 때가 있어요.","두 지역의 청소년 시설 수가 같아도 기회가 다르다면 어떤 차이를 먼저 살펴보고 싶을까?","무료 시설이지만 학교가 끝나기 전에 문을 닫는다면?"],
+    "유아교육과": ["놀이를 지켜보는 방식에 따라 아이의 의도를 다르게 이해할 수 있어요.","혼자 블록을 쌓는 아이에게 말을 걸지, 더 기다릴지 결정할 때 무엇을 살필까?","다른 아이가 함께 놀고 싶어 다가온다면?"],
+    "평생교육융합학부": ["성인은 배움에 쓸 수 있는 시간과 경험이 서로 달라요.","바쁜 사람을 위한 수업에서 함께 배우는 시간과 혼자 연습하는 시간을 어떻게 나누고 싶을까?","수업에 매번 같은 시간에 참여할 수 없다면?"],
+    "유아교육": ["아이의 선택과 교사의 안내는 놀이에서 서로 다른 역할을 해요.","계획한 놀이와 다른 방향으로 아이들의 관심이 옮겨 간다면 무엇을 바꾸고 무엇을 지킬까?","몇 명만 방향을 바꾸고 나머지는 계속하고 싶다면?"],
+    "초등교육": ["아이들은 같은 개념을 서로 다른 방식으로 표현해요.","말로는 설명하기 어려워하는 학생이 이해한 내용을 어떤 방법으로 보여 줄 수 있을까?","그림으로는 설명하지만 새로운 예에서 막힌다면?"],
+    "특수교육": ["같은 목표도 참여하고 표현하는 방법은 여러 가지일 수 있어요.","모둠 발표에서 모두가 자기 생각을 드러내도록 하려면 어떤 선택지를 마련할까?","글이나 그림 대신 직접 시연하는 편이 더 편한 친구라면?"],
+    "언어교육": ["틀린 표현을 바로잡는 시점은 대화의 흐름과 자신감에 영향을 줘요.","처음 외국어로 이야기를 이어가는 친구에게 어떤 방식으로 피드백을 주고 싶을까?","친구가 틀릴 때마다 바로 알려 달라고 했다면?"],
+    "사회인문교육": ["사건을 설명하는 자료의 선택이 학생의 관점에 영향을 줘요.","의견이 갈리는 주제로 수업을 연다면 어떤 두 자료를 함께 보여 주고 싶을까?","두 자료에서 모두 빠진 입장이 있다면?"],
+    "수학과학교육": ["같은 답을 얻어도 풀이에 담긴 가정과 생각은 다를 수 있어요.","친구 두 명의 풀이가 다를 때 어느 부분부터 함께 비교하면 서로 배울 수 있을까?","다른 숫자를 넣었을 때 한 풀이만 성립한다면?"],
+    "기술생활교육": ["제작 수업에서는 완성품뿐 아니라 시도하고 수정한 과정도 볼 수 있어요.","같은 작품을 만든 두 학생의 배움을 이해하려면 어떤 과정 기록을 보고 싶을까?","실패한 시제품에서 더 많은 원리를 확인했다면?"],
+    "예술체육교육": ["표현 활동에서 결과의 완성도와 새로운 시도는 다른 가치를 지녀요.","발표회를 준비할 때 익숙한 동작과 도전적인 동작 사이에서 어떤 기준으로 구성을 정할까?","혼자 할 때와 팀으로 할 때 위험 부담이 다르다면?"]
+  };
+
+  function describeWeek(majors) {
+    const field = majors.find(m => reflections[m.name]);
+    if (!field) return;
+    const [idea,question,twist] = reflections[field.name];
+    const example = field.name + ' 예시 · ';
+    const week = [
+      ['첫 생각', '어떤 기준이 가장 중요하다고 보나요?'],
+      ['근거 찾기', '어제의 생각을 뒷받침할 자료는 무엇인가요?'],
+      ['시선 바꾸기', '같은 자료로 다른 결론을 내릴 사람은 어떤 점을 볼까요?'],
+      ['조건 바꾸기', '학과 카드의 ‘조건 바꾸기’를 읽고 내 기준을 다시 살펴보세요.'],
+      ['다시 쓰기', '첫 문장에서 무엇을 남기고 무엇을 바꿨나요? 그 이유는요?']
+    ];
+    const routine = byId('pf-routine-col3')?.closest('.card');
+    explain(routine?.querySelector('h4'), '주간 플래너 예시 · 한 가지 질문을 다섯 번 다르게 보기');
+    explain(routine?.querySelector('th:nth-child(2)'), '오늘 할 일');
+    explain('#pf-routine-col3', '하루 한 줄 · 5~10분');
+    ['mon','tue','wed','thu','fri'].forEach((key,i) => {
+      const cell = byId('pf-routine-' + key);
+      explain(cell?.previousElementSibling,week[i][0]);
+      explain(cell,week[i][1]);
+    });
+    explain(routine?.querySelector('p.sub'), '추천 학과나 관심 분야에서 질문 하나를 골라 한 주 동안 이어 가세요. 매번 앞서 적은 한 줄부터 읽어 보세요.', example + question);
+    explain('#mission > h2','내가 고른 전공 질문으로 한 줄 사고하기');
+    const tasks = [
+      ['질문 고르기', example + idea, question, '내가 중요하게 보는 기준'],
+      ['근거 살피기','처음 쓴 한 줄에 밑줄을 그어 보세요. 내 경험이나 자료가 실제로 뒷받침하는 부분은 어디까지인가요?', '자료에서 확인한 사실과 내 해석을 구분해 보세요.', '근거와 해석'],
+      ['반대편에서 보기','내 생각에 반대하는 사람에게 가장 유리한 근거는 무엇일까요?', '그 사람의 말로 한 문장을 써 보세요. 생각이 달라지지 않아도 괜찮아요.', '다른 관점'],
+      ['다른 상황에 적용하기','내가 고른 기준을 다른 장소나 대상에 적용하면 어디에서 어긋날까요?', example + twist + ' 첫 문장과 마지막 문장을 나란히 두고, 유지하거나 고친 이유를 설명해 보세요.', '적용과 재검토']
+    ];
+    document.querySelectorAll('#pf-mission-cards .mission-card').forEach((card,i) => {
+      const task = tasks[i];
+      if (!task) return;
+      explain(card.querySelector('h4'),task[0]);
+      explain(card.querySelector('p'),task[1],task[2]);
+      explain(card.querySelector('.link-skill'),' · ' + task[3]);
+    });
+    explain('#selfcheck > .sub','한 주 동안 실제로 한 활동만 돌아보세요. 체크 개수는 사고력 점수가 아닙니다.');
+    const done = ['탐구할 질문을 정했다','내 판단과 근거를 구분해 썼다','다른 입장의 이유를 살펴봤다','처음 생각을 유지하거나 수정한 이유를 적었다','다른 사례에 적용해 봤다'];
+    document.querySelectorAll('#pf-selfcheck-items label').forEach((el,i) => {
+      if (done[i]) explain(el,done[i]);
+    });
+    const bands = ['0~1개 · 하나만 시도하기','2~3개 · 한 번 더 해 보기','4~5개 · 다른 사례에 써 보기'];
+    document.querySelectorAll('#selfcheck .interpret-band .band').forEach((n,i) => explain(n,bands[i]));
+    explain('#selfcheck .footer-cta b','주간 플래너에 직접 남길 한 줄');
+    explain('#selfcheck .footer-cta span','처음에는 ___라고 생각했다. ___를 살펴본 뒤 지금은 ___라고 본다. 다음으로 궁금한 것은 ___이다.');
+    explain(document.querySelectorAll('#parent .doc-card .body')[2],'어떤 근거가 가장 마음에 걸렸어? 같이 찾아보고 싶은 자료가 있니?');
+  }
+
+  function describeAdmissions() {
+    explain('#admissions > .sub','수업에서 배운 내용을 탐구로 연결하고, 어떤 근거로 판단했는지 자신의 말로 설명해 보세요. 국내 전형 예시입니다. 지원 학년도·국가·대학별 공식 모집요강을 먼저 확인하세요.');
+    explain('#pf-adm-combotag','표시된 수치는 두 인지영역 정답률의 평균을 반올림한 값입니다. 대학의 평가 점수나 합격 가능성, 전형별 유불리를 뜻하지 않습니다.');
+    const notes = {
+      '학생부교과전형':'교과 성적의 반영 과목과 방법을 확인하고, 틀린 문제 하나를 다른 풀이로 설명해 보세요.',
+      '학생부종합전형':'관심 학과의 교육과정과 연결되는 수업을 고르세요. 수업에서 생긴 질문이 탐구하면서 어떻게 달라졌는지 남겨 보세요.',
+      '논술전형':'서로 다른 자료를 읽고 같은 주장에 대한 근거와 반례를 한 가지씩 찾으세요. 내 결론이 성립하는 조건을 덧붙여 보세요.',
+      '정시(수능위주전형)':'지원 대학의 반영 영역과 비율을 확인하세요. 제한 시간에 풀어 본 뒤 정답뿐 아니라 다른 선택지를 제외한 이유도 설명해 보세요.'
+    };
+    document.querySelectorAll('#pf-adm-tracks .track-card').forEach(el => {
+      const key = el.querySelector('h4')?.textContent.split(' · ')[0];
+      const desc = el.querySelector('p');
+      if (notes[key]) explain(desc,notes[key],desc?.querySelector('span')?.textContent);
+    });
+    const questions = [
+      ['처음 생각과 지금 생각 사이에 무엇이 있었나요?','활동카드의 첫 문장과 마지막 문장을 비교하세요. 결론을 유지했더라도 새로 생각한 조건을 말해 보세요.'],
+      ['반대 의견에서 가장 설득력 있던 부분은 무엇인가요?','그 의견이 맞을 수 있는 사례와, 그럼에도 내가 중요하게 본 근거를 함께 설명하세요.'],
+      ['이 전공에서 다음으로 확인해 보고 싶은 것은 무엇인가요?','수업에서 배운 개념 하나를 떠올리세요. 그 개념으로도 설명하기 어려웠던 장면과 다음에 시도할 방법을 이야기하세요.']
+    ];
+    document.querySelectorAll('#pf-adm-interview .interview-card').forEach((el,i) => {
+      if (!questions[i]) return;
+      explain(el.querySelector('.q2'),questions[i][0]);
+      explain(el.querySelector('.a2'),questions[i][1]);
+    });
+    explain(byId('pf-adm-interview')?.previousElementSibling,'면접 연습 · 내 판단의 근거 설명하기');
+    explain(document.querySelector('#admissions .check-item')?.previousElementSibling,'탐구 기록과 설명 준비 점검');
+    const checks = [
+      '내가 풀고 싶었던 질문을 내 말로 설명할 수 있나요?',
+      '인용한 자료의 출처와 직접 확인한 내용을 구분했나요?',
+      '내 생각과 맞지 않는 사례도 살펴봤나요?',
+      '다른 사람이나 도구의 도움과 내가 한 일을 구분했나요?',
+      '수업·평가의 도구 사용 규칙을 지키고 도움 없이도 설명할 수 있나요?'
+    ];
+    document.querySelectorAll('#admissions .check-item label').forEach((el,i) => {
+      if (checks[i]) explain(el, checks[i]);
+    });
+    const roadmap = [
+      '준비 · 관심 학과 둘의 교육과정을 비교하고, 더 알고 싶은 수업 주제 하나를 정하세요.',
+      '탐구 · 같은 질문에 대한 내 첫 생각, 확인한 자료, 놓쳤던 관점을 짧게 남기세요. AI는 허용된 활동에서만 사용하고 주장은 원자료와 대조하세요.',
+      '확장 · 다음 주에 다른 사례로 내 설명을 시험해 보세요. 한 달 뒤에는 문장 틀 없이 처음 보는 상황에 적용하고 판단이 달라진 이유를 말해 보세요.'
+    ];
+    document.querySelectorAll('#admissions .steps li').forEach((el,i) => explain(el,roadmap[i]));
+  }
+
+  function describeFields(profile, lang) {
+    if (!careerRows || !global.FeelGoodPassGuidance) return;
+    const { categories, majors, suffix } = careerRows;
+    const advice = global.FeelGoodPassGuidance.describe('dcas-teen', profile, lang);
+    const model = advice.model;
+    const ko = lang === 'ko';
+    const en = lang === 'en';
+    const table = byId('pf-matrix-table' + suffix);
+    const section = table?.closest('section');
+    // The default 480px minimum hides the activity column on narrow phones.
+    const matrix = table?.closest('table');
+    if (matrix) {
+      matrix.style.minWidth = '0';
+      matrix.style.overflowWrap = 'anywhere';
+      matrix.querySelectorAll('.pct').forEach(n => { n.style.whiteSpace = 'nowrap'; });
+      matrix.querySelectorAll('td:first-child').forEach(n => { n.style.whiteSpace = ko ? 'nowrap' : ''; });
+      matrix.querySelectorAll('td:last-child').forEach(n => { n.style.wordBreak = ko ? 'keep-all' : ''; });
+    }
+    const cards = byId('pf-dept-cards' + suffix);
+    const first = categories[0];
+    if (!first) return;
+    const tied = categories.filter(c => c.fit === first.fit).length;
+    const focus = vector => Object.keys(AXIS_KO).sort((a,b) => vector[b]-vector[a])[0];
+    const axisTitle = k => advice.t('axis.' + k) + ' ' + model.scores[k] + '%';
+    explain(section?.querySelector('.sub'), ko
+      ? '네 영역의 정답률과 ' + categories.length + '개 계열의 참고치를 비교했어요. 적합도는 합격률이나 성공 확률이 아니에요.'
+      : en ? 'Compare your four accuracy rates across ' + categories.length + ' fields. Fit is not a probability of admission or success.' : advice.career);
+    explain(section?.querySelector('th:last-child'), ko ? '해 볼 활동' : en ? 'Try this' : advice.t('evidence.domain'));
+    explain(byId('pf-matrix-combotag' + suffix), ko
+      ? (tied > 1 ? '첫 점수와 같은 계열이 ' + tied + '개예요. 표시 순서에는 우열이 없어요.' : '점수가 가까우면 숫자보다 활동을 비교해 보세요.') + ' 관심 있는 두 계열을 골라 보세요.'
+      : en ? 'Tied percentages do not indicate a preference. Compare activities in two fields.' : advice.scoreLine);
+    explain(byId('pf-matrix-explain' + suffix), ko
+      ? '계열 안 학과들의 영역별 참고치를 평균 내 반올림해요. 내 정답률이 이 값보다 낮은 영역의 차이만 모아 적합도로 표시해요. 참고치보다 높은 부분을 감점하지 않기 때문에 여러 계열이 동시에 100%일 수 있어요.'
+      : en ? 'Each field uses rounded averages of its majors’ reference values. Only shortfalls count. Several fields can therefore show 100%.' : advice.limitation);
+    categories.forEach((c,i) => {
+      const row = table?.rows[i];
+      const k = focus(c.reqVec);
+      const card = advice.cards.find(x => x.axis === k);
+      explain(row?.cells[2], ko ? classroom[c.category]?.[0] : en ? card.method : axisTitle(k));
+    });
+    const allTied = majors.length > 1 && majors.every(m => m.fit === majors[0].fit);
+    const tieNote = allTied
+      ? '표시된 다섯 학과는 모두 동점이에요. 먼저 보이는 학과가 더 잘 맞는다는 뜻은 아니에요.'
+      : '같은 적합도에서는 표시 순서에 우열이 없어요.';
+    explain(cards?.closest('section')?.querySelector('.sub'), ko
+      ? '이 목록은 네 영역의 정답률을 학과별 추정 참고치와 비교한 탐색 예시예요. 흥미나 교과 성적을 반영한 진학 판정은 아니에요. ' + tieNote + ' 목록 밖에 같은 점수의 학과가 있을 수 있으니 관심 전공도 함께 비교하세요.'
+      : en ? 'These are examples. Other majors may have the same fit. Try the suggested practice before choosing.' : advice.career);
+    majors.forEach((m,i) => {
+      const field = fieldExamples[m.name];
+      const k = focus(m.reqVec);
+      const target = cards?.children[i]?.querySelector('p');
+      if (!ko || !field) {
+        explain(target,axisTitle(k),advice.cards.find(x => x.axis === k).method);
+        return;
+      }
+      const [task, nearby, search, related, course, role] = field;
+      explain(target, '배울 내용 · ' + course, '체험 · ' + task, promptFor(k,model),
+        '관련 직업 · ' + role + ' · ' + nearby, '해외 전공 검색어 · ' + search, '함께 비교할 분야 · ' + related,
+        '생각의 단서 · ' + reflections[m.name][0], '한 줄 사고하기 · ' + reflections[m.name][1],
+        '조건 바꾸기 · ' + reflections[m.name][2]);
+    });
+    if (!ko) return;
+    describeWeek(majors);
+    describeAdmissions();
+    const credit = byId('pf-credit-table');
+    if (first.category === '예체능' && credit) {
+      explain(credit.rows[0]?.cells[2], '작품의 비율과 경기 기록 비교');
+      explain(credit.rows[1]?.cells[2], '소리·빛·움직임 탐구');
+    }
+    explain(credit?.closest('section')?.querySelector('.sub'),
+      '표에서 먼저 나온 ' + first.category + ' 계열의 예시로, 추천 학과 모두의 필수 과목은 아니에요. 학과 카드 두 장에서 배우는 내용과 체험 과제를 비교하고, 더 해 보고 싶은 활동에 맞는 수업을 찾으세요. 개설 과목과 입학·자격 요건은 학교와 국가별로 확인하세요.');
+    explain('#jobs > h2', first.category + ' 계열 직업 미리보기 · 체험 예시',
+      tied > 1 ? '같은 점수의 여러 계열 중 한 가지 예시입니다.' : '학과별 직업은 앞의 추천 학과 카드에서 확인하세요.');
+    const task = classroom[first.category]?.[1];
+    if (!task) return;
+    document.querySelectorAll('#pf-jobpreview-cards .card h4').forEach((el,i) => {
+      explain(el, el.textContent, i === 0 ? task : '같은 개선안을 다른 이용자에게 소개하려면 강조할 점을 어떻게 바꿀까요?');
+    });
+  }
+
   function applyMatrixDeptCreditJobs(PROFILE) {
     if (typeof DCasTeenDeptEngine === 'undefined' || typeof window.DCAS_MAJOR_REQUIREMENTS === 'undefined') return;
     const engine = DCasTeenDeptEngine;
@@ -596,60 +945,26 @@
     const s = PROFILE.scores;
     const isEn = (typeof currentLang !== 'undefined' && currentLang === 'en');
     const sfx = isEn ? '-en' : '';
-    const AXIS_LABEL = isEn ? { P:'Planning', A:'Attention', S:'Simultaneous', Q:'Successive' } : { P: '계획력', A: '주의력', S: '동시처리', Q: '순차처리' };
-    const nameForText = isEn ? (PROFILE.fullNameEn || PROFILE.fullName) : PROFILE.fullName;
 
     // 06 계열매트릭스
     const catRanked = engine.rankCategories(s, reqs);
     const matrixTable = byId('pf-matrix-table' + sfx);
     if (matrixTable) {
-      matrixTable.innerHTML = catRanked.map(function (c, i) {
-        const isTop = i < 2;
-        const reasonBank = isEn ? engine.CATEGORY_REASON_EN : engine.CATEGORY_REASON;
-        const reason = isTop ? reasonBank[c.category].high : reasonBank[c.category].low;
+      matrixTable.innerHTML = catRanked.map(function (c) {
+        const isTop = c.fit === catRanked[0].fit;
         const label = isEn ? engine.CATEGORY_LABEL_EN[c.category] : c.category;
-        return '<tr><td>' + label + '</td><td><div class="fit-bar-row"><div class="fit-bar-track"><div class="fit-bar-fill' + (isTop ? ' top' : '') + '" style="width:' + c.fit + '%"></div></div><span class="pct' + (isTop ? ' top' : '') + '">' + c.fit + '%</span></div></td><td>' + reason + '</td></tr>';
+        return '<tr><td>' + label + '</td><td><div class="fit-bar-row"><div class="fit-bar-track"><div class="fit-bar-fill' + (isTop ? ' top' : '') + '" style="width:' + c.fit + '%"></div></div><span class="pct' + (isTop ? ' top' : '') + '">' + c.fit + '%</span></div></td><td></td></tr>';
       }).join('');
-    }
-    const ranked = [{k:'P',v:s.P},{k:'A',v:s.A},{k:'S',v:s.S},{k:'Q',v:s.Q}].sort(function(a,b){return b.v-a.v;});
-    const isBalancedMatrix = getBalTier(s) !== null;
-    const balTierMatrix = getBalTier(s);
-    const top2Label = isBalancedMatrix ? (isEn ? 'balanced' : '균형형') : AXIS_LABEL[ranked[0].k] + '×' + AXIS_LABEL[ranked[1].k];
-    if (isEn) {
-      setText('pf-matrix-combotag-en', isBalancedMatrix
-        ? '🔗 This result reflects the ' + balPick(balTierMatrix, {LOW:'balanced, still-developing',MID:'balanced',HIGH:'balanced, high-performing'}) + ' cognitive profile from the Efficiency Diagnosis (section 03) — no single pair of domains dominates'
-        : '🔗 This result reflects the [' + top2Label + '] strength combination from the Efficiency Diagnosis (section 03)');
-      setHTML('pf-matrix-explain-en', isBalancedMatrix
-        ? 'Each field\'s weighting of the 4 cognitive domains is multiplied by ' + nameForText + '\'s accuracy rates and normalized. ' + balPick(balTierMatrix, {
-            LOW: 'Since ' + nameForText + '\'s four domains are still developing at a similar level, fit differences across fields come mainly from each field\'s own weighting — this is a good time to build basic ability in all four areas through short, repeated practice.',
-            MID: 'Since ' + nameForText + '\'s four domains are fairly even, fit differences across fields mainly come from each field\'s own weighting rather than a personal strength combination — a good opportunity to compare fields and see which approach fits best.',
-            HIGH: 'Since ' + nameForText + '\'s four domains are evenly high, ' + nameForText + ' can adapt reliably to whichever combination a field weights most, which suits fields with complex, multi-domain demands.'
-          })
-        : 'Each field\'s weighting of the 4 cognitive domains is multiplied by ' + nameForText + '\'s accuracy rates and normalized. For example, ' + engine.CATEGORY_LABEL_EN[catRanked[0].category] + ' weights ' + top2Label + ' heavily, aligning well with ' + nameForText + '\'s strengths.');
-    } else {
-      setText('pf-matrix-combotag', isBalancedMatrix
-        ? '🔗 이 결과는 03번 학습효율진단의 ' + balPick(balTierMatrix, {LOW:'균형형(성장 구간)',MID:'균형형(전략 탐색)',HIGH:'균형형(고역량)'}) + ' 프로파일이 그대로 반영됐어요 — 특정 두 축이 두드러지지 않아요'
-        : '🔗 이 결과는 03번 학습효율진단의 [' + top2Label + '] 강점 조합이 그대로 반영됐어요');
-      setHTML('pf-matrix-explain', isBalancedMatrix
-        ? '각 계열이 실제 학업·직무에서 요구하는 4개 인지영역의 가중치와, ' + nameForText + ' 님의 정답률을 곱해 정규화한 값이에요. ' + balPick(balTierMatrix, {
-            LOW: nameForText + ' 님은 4개 영역이 비슷한 수준에서 함께 발달하는 중이라, 계열별 적합도 차이는 각 계열 고유의 가중치에서 주로 비롯돼요. 지금은 특정 계열을 정하기보다 여러 계열을 두루 접해보며 기초 역량을 쌓는 시기로 볼 수 있어요.',
-            MID: nameForText + ' 님은 4개 영역이 비교적 고르게 나타나, 계열별 적합도 차이는 특정 강점 조합보다는 각 계열 고유의 가중치 차이에서 주로 비롯돼요. 여러 계열을 비교해보며 어떤 접근이 더 잘 맞는지 탐색해보기 좋은 시기예요.',
-            HIGH: nameForText + ' 님은 4개 영역이 고르게 높아, 어떤 조합을 요구하는 계열이든 안정적으로 대응할 수 있어요. 여러 인지영역이 복합적으로 요구되는 계열에서 특히 강점이 커요.'
-          })
-        : '각 계열이 실제 학업·직무에서 요구하는 4개 인지영역의 가중치와, ' + nameForText + ' 님의 정답률을 곱해 정규화한 값이에요. 예를 들어 ' + catRanked[0].category + ' 계열은 ' + top2Label + ' 비중이 높아 ' + nameForText + ' 님의 강점과 잘 맞물려요.');
     }
 
     // 07 추천학과 TOP5
     const topMajors = engine.rankMajors(s, reqs, 5);
+    careerRows = {categories:catRanked, majors:topMajors, suffix:sfx};
     const deptContainer = byId('pf-dept-cards' + sfx);
     if (deptContainer) {
       deptContainer.innerHTML = topMajors.map(function (m, i) {
-        const majorTop2 = Object.keys(m.reqVec).map(function(k){return {k:k,v:m.reqVec[k]};}).sort(function(a,b){return b.v-a.v;}).slice(0,2).map(function(x){return AXIS_LABEL[x.k];}).join(isEn?' & ':'·');
         const rankLabel = isEn ? 'RANK ' + (i+1) + ' · Fit ' + m.fit + '%' : 'RANK ' + (i+1) + ' · 적합도 ' + m.fit + '%';
-        const desc = isEn
-          ? 'This major emphasizes ' + majorTop2 + ', which overlaps significantly with ' + nameForText + '\'s cognitive profile.'
-          : majorTop2 + (hasBatchim(majorTop2)?'을':'를') + ' 요구하는 이 학과는, ' + nameForText + ' 님의 인지 프로파일과 겹치는 부분이 커요.';
-        return '<div class="dept-card"><div class="rank">' + rankLabel + '</div><h4>' + m.name + '</h4><p>' + desc + '</p></div>';
+        return '<div class="dept-card"><div class="rank">' + rankLabel + '</div><h4>' + m.name + '</h4><p></p></div>';
       }).join('');
     }
 
@@ -840,7 +1155,7 @@
     const checkEl = byId('pf-selfcheck-items' + sfx);
     if (checkEl) {
       checkEl.innerHTML = items.map(function (it, i) {
-        return '<div class="check-item"><input type="checkbox" id="sc' + sfx + i + '"' + (i===0?' checked':'') + '><label for="sc' + sfx + i + '">' + it.text + '<span class="scale">' + it.scale + '</span></label></div>';
+        return '<div class="check-item"><input type="checkbox" id="sc' + sfx + i + '"><label for="sc' + sfx + i + '">' + it.text + '<span class="scale">' + it.scale + '</span></label></div>';
       }).join('');
     }
     // 패치(리팩터링): 10번 3단계 로드맵도 i18n 뱅크 조회로 전환
@@ -1087,6 +1402,8 @@
   }
 
   function render(PROFILE) {
+    restoreProse();
+    careerRows = null;
     applyIdentity(PROFILE);
     applyScores(PROFILE);
     applyCombo(PROFILE);

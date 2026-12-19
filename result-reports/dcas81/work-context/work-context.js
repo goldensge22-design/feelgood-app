@@ -143,6 +143,44 @@
     if(key)write('#stepLabel',t(key));
   }
   function writeNode(n,value){replace(n,document.createTextNode(value));}
+  // Illustrations by broad occupation family, not new job requirements.
+  const practiceByFamily = {
+    "11": "같은 주장의 근거가 다른 두 자료를 비교하고 반례를 남깁니다.",
+    "12": "관찰 기록에서 측정 조건이 다른 항목을 구분합니다.",
+    "13": "가상의 오류 사례에서 기대한 동작과 실제 동작을 단계별로 적습니다.",
+    "14": "도면 변경으로 영향받는 일정과 협업 부서를 정리합니다.",
+    "15": "시제품의 반복 오류를 조건별로 나눠 봅니다.",
+    "21": "설명 후 학습자가 혼자 할 수 있던 단계와 질문한 단계를 나눕니다.",
+    "22": "가상 사례에서 확인된 사실과 더 필요한 자료를 구분합니다.",
+    "23": "가상 문의의 요청 사항과 연결 기관을 한 줄로 짝지어 봅니다.",
+    "24": "모의 인계 메모에서 확인된 사실과 추가 문의를 나눕니다.",
+    "25": "가상 교육 일정의 참석 대상과 준비물을 대조합니다.",
+    "30": "실제 환자 정보 없이 가상 인계문에서 놓치기 쉬운 항목을 표시합니다.",
+    "41": "초안과 수정본을 비교해 의도와 다르게 전달된 부분을 찾습니다.",
+    "42": "참여 수준에 따라 활동 설명 두 가지를 준비합니다.",
+    "51": "예약 변경 시 고객에게 다시 확인할 내용을 순서대로 적습니다.",
+    "52": "일정이 바뀐 가상 고객에게 가능한 대안 두 개를 비교해 안내합니다.",
+    "53": "모의 주문 변경이 준비 목록에 모두 반영됐는지 확인합니다.",
+    "54": "가상 방문 문의를 누가 언제 이어받을지 적습니다.",
+    "55": "관찰한 행동과 해석을 나눠 가상의 인계 기록을 작성합니다.",
+    "56": "작업 구역마다 완료 기준과 다음 확인 시점을 적습니다.",
+    "61": "두 유형의 고객에게 같은 제품을 다르게 설명해 봅니다.",
+    "62": "가상 배송 일정 변경을 반영해 인계 순서를 확인합니다.",
+    "70": "작업 계획에서 먼저 끝나야 할 공정을 표시합니다.",
+    "81": "예시 정비 기록의 증상과 조치 결과를 연결합니다.",
+    "82": "가상 도면과 작업표에서 다른 치수 표기를 찾습니다.",
+    "83": "모의 시험표에서 부품 번호와 결과가 일치하는지 확인합니다.",
+    "84": "가상 문의의 증상을 시간순으로 적고 전달 누락을 점검합니다.",
+    "85": "가상 작업 일지에서 단위가 다른 항목을 찾습니다.",
+    "86": "샘플과 주문서에서 치수와 색상 차이를 표시합니다.",
+    "87": "모의 제품 표시와 품목별 기록을 대조합니다.",
+    "88": "시안부터 완성품까지 수정된 부분을 사진 순서대로 정리합니다.",
+    "89": "반복 작업 중 확인이 필요한 구간에 표시합니다.",
+    "90": "기상 조건이 달랐던 날의 공개 생산 기록을 비교합니다.",
+    "01": "팀 목표가 바뀐 뒤 미룰 과제와 먼저 할 과제를 적고 그 이유를 공유합니다.",
+    "02": "회의의 결정 사항마다 담당자와 기한이 있는지 확인합니다.",
+    "03": "예시 정산표에서 기간과 단위를 맞추고 차이가 난 행을 표시합니다."
+  };
   function afterRender(p,lang){
     profile=p;activeLocale=locale(lang||g.__REPORT_LOCALE__||g.__DCAS_LANG__||'ko');
     restore();mountToolbar();
@@ -170,6 +208,12 @@
         else if(id==='jobskill'){
           const grid=el('div',undefined,'dcas-work-grid');
           for(const card of advice.cards){const item=el('article',undefined,'dcas-work-card');item.append(el('h3',card.title),el('p',card.supportText),el('h4',advice.t('observe.label')),el('p',card.check));grid.append(item);}
+          if (activeLocale === 'ko') {
+            const family = byCode.get(value.occupationCode)?.middle;
+            const example = practiceByFamily[family] || '반복하는 업무 하나를 골라 시작 조건과 완료 기준을 한 줄씩 적습니다.';
+            box.append(el('p','직무군 연습 예시 · ' + example),
+              el('p','실제 맡은 일과 비슷하다면 아래에서 방법 하나만 골라 써 보세요. 전후에 달라진 시간, 누락, 필요했던 도움을 비교하세요.'));
+          }
           box.append(grid,el('p',advice.limitation));
         }
         else if(id==='growth')box.append(el('p',advice.scoreLine),el('p',t('work.recordTemplate')),el('p',advice.adjust),el('p',advice.t('evidence.verify')));
