@@ -21,32 +21,33 @@
     const gallery=k=>'<button type="button" data-room="'+k+'"><img loading="lazy" src="'+base+k+'.webp" width="552" height="580" alt="'+x(k)+'"><span>'+x(k)+' ＋</span></button>';
     const block=(n,key)=>'<p class="fc-label">'+n+'　'+x(key)+'</p>';
     const steps=Array.from({length:ko?4:5},(_,n)=>n);
-    const schoolLearningPreview = ko && id === 'school' ? `
+    const pilot = window.PROPOSAL_KO_SCHOOL_LEARNING;
+    const schoolLearningPreview = ko && id === 'school' && pilot ? `
   <section class="fc-learning-preview" aria-labelledby="fc-learning-preview-title">
-    <h3 id="fc-learning-preview-title">${x('learning_preview_title')}</h3>
+    <h3 id="fc-learning-preview-title">${pilot.learning_preview_title}</h3>
     <div class="fc-learning-grid">
       <article>
-        <h4>${x('hints_title')}</h4>
-        <p>${x('hints_audience')}</p>
-        <p>${x('hints_description')}</p>
-        <ol>${['understand', 'practice', 'unblock'].map(step => '<li>' + x('hints_' + step) + '</li>').join('')}</ol>
-        <p>${x('hints_subjects')}</p>
+        <h4>${pilot.hints_title}</h4>
+        <p>${pilot.hints_audience}</p>
+        <p>${pilot.hints_description}</p>
+        <ol>${['understand', 'practice', 'unblock'].map(step => '<li>' + pilot['hints_' + step] + '</li>').join('')}</ol>
+        <p>${pilot.hints_subjects}</p>
         <figure>
           <button type="button" class="fc-preview-picture">
-            <img src="${base}personalized-hints-ko.png" width="2400" height="1380" loading="lazy" decoding="async" alt="${x('hints_alt')}">
+            <img src="${base}personalized-hints-ko.png" width="2400" height="1380" loading="lazy" decoding="async" alt="${pilot.hints_alt}">
             <span>${x('zoom')}</span>
           </button>
         </figure>
       </article>
       <article>
-        <h4>${x('history_title')}</h4>
-        <p>${x('history_audience')}</p>
-        <p>${x('history_description')}</p>
-        <ul>${['sequential', 'simultaneous', 'attention', 'planning'].map(area => '<li>' + x('history_' + area) + '</li>').join('')}</ul>
-        <p>${x('history_log')}</p>
+        <h4>${pilot.history_title}</h4>
+        <p>${pilot.history_audience}</p>
+        <p>${pilot.history_description}</p>
+        <ul>${['sequential', 'simultaneous', 'attention', 'planning'].map(area => '<li>' + pilot['history_' + area] + '</li>').join('')}</ul>
+        <p>${pilot.history_log}</p>
         <figure>
           <button type="button" class="fc-preview-picture">
-            <img src="${base}history-one-spoon-ko.png" width="2400" height="1500" loading="lazy" decoding="async" alt="${x('history_alt')}">
+            <img src="${base}history-one-spoon-ko.png" width="2400" height="1500" loading="lazy" decoding="async" alt="${pilot.history_alt}">
             <span>${x('zoom')}</span>
           </button>
         </figure>
