@@ -21,6 +21,38 @@
     const gallery=k=>'<button type="button" data-room="'+k+'"><img loading="lazy" src="'+base+k+'.webp" width="552" height="580" alt="'+x(k)+'"><span>'+x(k)+' ＋</span></button>';
     const block=(n,key)=>'<p class="fc-label">'+n+'　'+x(key)+'</p>';
     const steps=Array.from({length:ko?4:5},(_,n)=>n);
+    const schoolLearningPreview = ko && id === 'school' ? `
+  <section class="fc-learning-preview" aria-labelledby="fc-learning-preview-title">
+    <h3 id="fc-learning-preview-title">${x('learning_preview_title')}</h3>
+    <div class="fc-learning-grid">
+      <article>
+        <h4>${x('hints_title')}</h4>
+        <p>${x('hints_audience')}</p>
+        <p>${x('hints_description')}</p>
+        <ol>${['understand', 'practice', 'unblock'].map(step => '<li>' + x('hints_' + step) + '</li>').join('')}</ol>
+        <p>${x('hints_subjects')}</p>
+        <figure>
+          <button type="button" class="fc-preview-picture">
+            <img src="${base}personalized-hints-ko.png" width="2400" height="1380" loading="lazy" decoding="async" alt="${x('hints_alt')}">
+            <span>${x('zoom')}</span>
+          </button>
+        </figure>
+      </article>
+      <article>
+        <h4>${x('history_title')}</h4>
+        <p>${x('history_audience')}</p>
+        <p>${x('history_description')}</p>
+        <ul>${['sequential', 'simultaneous', 'attention', 'planning'].map(area => '<li>' + x('history_' + area) + '</li>').join('')}</ul>
+        <p>${x('history_log')}</p>
+        <figure>
+          <button type="button" class="fc-preview-picture">
+            <img src="${base}history-one-spoon-ko.png" width="2400" height="1500" loading="lazy" decoding="async" alt="${x('history_alt')}">
+            <span>${x('zoom')}</span>
+          </button>
+        </figure>
+      </article>
+    </div>
+  </section>` : '';
     article.innerHTML=`
 <header class="fc-intro">
   <div class="fc-copy">
@@ -52,6 +84,7 @@
    <h2>${x('museumh')}</h2><p>${x('museump')}</p><div class="fc-rooms">${galleries.map(gallery).join('')}</div></div>
 </section>
 <section class="fc-school" tabindex="-1">${block('04','school')}<h2>${x('schoolh')}</h2>
+  ${schoolLearningPreview}
   <ol class="fc-days">${[1,2,3].map(n=>'<li><b>'+x('c'+n)+'</b><div><h3>'+x('cq'+n)+'</h3><p>'+x('cb'+n)+'</p></div></li>').join('')}</ol>
   <aside class="fc-coming"><small>${x('coming')}</small><h3>${x('up')}</h3><p>${x('upp')}</p></aside>
 </section>
@@ -84,7 +117,7 @@
     const close=()=>{movie.pause();dialog.close()};
     find('.fc-bar button').onclick=close;
     dialog.onclose=()=>movie.pause();dialog.onclick=e=>{if(e.target===dialog)close()};
-    for(const btn of article.querySelectorAll('.fc-picture,[data-room]'))btn.onclick=()=>{const img=btn.querySelector('img');movie.hidden=true;zoom.hidden=false;zoom.src=img.src;zoom.alt=img.alt;dialog.showModal();dialog.scrollTop=0};
+    for(const btn of article.querySelectorAll('.fc-picture,.fc-preview-picture,[data-room]'))btn.onclick=()=>{const img=btn.querySelector('img');movie.hidden=true;zoom.hidden=false;zoom.src=img.src;zoom.alt=img.alt;dialog.showModal();dialog.scrollTop=0};
     find('.fc-watch').onclick=find('.fc-again').onclick=()=>{movie.hidden=false;zoom.hidden=true;dialog.showModal();movie.currentTime=0;movie.play().catch(()=>{})};
     find('.fc-next').onclick=()=>{if(id!=='school'){show('school');return}find('.fc-school').focus({preventScroll:true});find('.fc-school').scrollIntoView({block:'start'})};
     find('[data-sec]').onclick=e=>{e.preventDefault();show('test')};
