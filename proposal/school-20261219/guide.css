@@ -1,6 +1,6 @@
 .ps.fc-active{padding:clamp(14px,2.3vw,38px) clamp(15px,3vw,56px) 60px;background:#fbfaf6}
 #sec-home.fc-active>:not(.fg-class),#sec-school.fc-active>:not(.fg-class):not(#generalSchoolProposal),#sec-school.fc-active:not(.fc-expand)>#generalSchoolProposal,#sec-school.fc-active #generalSchoolProposal>:is(.pb,.wgrid,.school-case),
-#sec-brainmap.fc-active>:is(.eyebrow,.ct-title,.ct-lede,#planner-result-flow),#sec-brainmap.fc-active .fc-body>section:not(.fc-route),#sec-home.fc-active .fc-body>section:not(.fc-same),#sec-brainmap.fc-active .fc-route>.fc-label{display:none!important}
+#sec-brainmap.fc-active>:is(.eyebrow,.ct-title,.ct-lede,#planner-result-flow),#sec-brainmap.fc-active .fc-body>section:not(.fc-route,.fu-all),#sec-home.fc-active .fc-body>section:not(.fc-same,.fu-all),#sec-brainmap.fc-active .fc-route>.fc-label{display:none!important}
 .fg-class{--ink:#112f41;--sea:#05685e;--gold:#ffd385;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere;font-size:17px;line-height:1.72;letter-spacing:-.025em;max-width:1270px;margin:0 auto;text-align:left}
 .fg-class p,.fg-class figure,.fg-class h1,.fg-class h2,.fg-class h3,.fg-class dl,.fg-class dd,.fg-class ol{margin:0;padding:0}
 .fg-class :is(button,a){font:inherit;letter-spacing:inherit;cursor:pointer;background:none;border:0;color:var(--sea);display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;min-height:46px;text-underline-offset:5px}

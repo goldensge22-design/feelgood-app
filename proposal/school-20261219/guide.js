@@ -22,7 +22,7 @@
     const block=(n,key)=>'<p class="fc-label">'+n+'　'+x(key)+'</p>';
     const steps=Array.from({length:ko?4:5},(_,n)=>n);
     article.innerHTML=`
-<header class="fc-intro">
+${id==='brainmap'?`<header class="fc-intro">
   <div class="fc-copy">
     <p class="fc-label" dir="ltr">K-PASS / D-CAS　×　NUVIA PLANNER</p>
     <h1>${x('s1')} <strong>${x('s2')}</strong></h1>
@@ -32,8 +32,16 @@
     ${ko||lang==='en'?'':'<small class="fc-sub">'+x('eng')+'</small>'}
   </div>
   <figure class="fc-shot"><img src="${base+day}.png" width="${ko?444:494}" height="560" alt="${x('i1')}"><figcaption>${x('shot')}</figcaption></figure>
-</header>
+</header>`:`<header class="fc-intro fu-hero">
+  <p class="fc-label" dir="ltr">K-PASS / D-CAS　×　NUVIA PLANNER</p>
+  <h1>${x('s1')} <strong>${x('s2')}</strong></h1>
+  ${FU.flow(lang)}
+  <div class="fc-buttons"><button type="button" class="fc-watch">▶　${x('watch')}</button><a href="#school" class="fu-go">${FU.applyLabel(lang)} →</a>
+    <button type="button" class="fc-next">${x(id==='school'?'next':'more')}</button></div>
+  ${ko||lang==='en'?'':'<small class="fc-sub">'+x('eng')+'</small>'}
+</header>`}
 <div class="fc-body">
+${id==='school'?'':FU.features(lang)}
 <section class="fc-same">${block('01','a')}<h2>${x('same')}</h2><p>${x('samep')}</p>
   <div class="fc-pair">${pair(1)+pair(2)}</div><p class="fc-note">${x('fict')}</p>
 </section>
@@ -51,15 +59,17 @@
   <div class="fc-museum"><p class="fc-label">NUVIA　/　${x('museum')}</p>
    <h2>${x('museumh')}</h2><p>${x('museump')}</p><div class="fc-rooms">${galleries.map(gallery).join('')}</div></div>
 </section>
+${id==='school'?FU.features(lang):''}
 <section class="fc-school" tabindex="-1">${block('04','school')}<h2>${x('schoolh')}</h2>
   <ol class="fc-days">${[1,2,3].map(n=>'<li><b>'+x('c'+n)+'</b><div><h3>'+x('cq'+n)+'</h3><p>'+x('cb'+n)+'</p></div></li>').join('')}</ol>
   <aside class="fc-coming"><small>${x('coming')}</small><h3>${x('up')}</h3><p>${x('upp')}</p></aside>
 </section>
+${id==='school'?FU.form(lang):''}
 <section class="fc-offer"><p class="fc-label">${x('offer')}</p><h2>${x('offerh')}</h2><p>${x('offerp')}</p>
 <div class="fc-buttons"><a class="fc-contact" target="_blank" rel="noopener noreferrer">${x('contact')}</a><button type="button" class="fc-again">${x('again')}</button></div></section>
 <div class="fc-library">${id==='school'?'<button type="button" class="fc-extra" aria-expanded="false" aria-controls="generalSchoolProposal">'+x('open')+'</button>':''}
 <a href="#assessment" data-sec="test">${x('assessment')}</a><a href="${v}" target="_blank" rel="noopener noreferrer">${x('video')}</a>
-<a href="proposal/user-guide-20261217/guide-${media}.html?v=1219c" target="_blank" rel="noopener noreferrer">${x('manual')}${ko||lang==='en'?'':' (EN)'}</a></div>
+<a href="proposal/user-guide-20261217/guide-${media}.html?v=1219c" target="_blank" rel="noopener noreferrer">${x('manual')}${ko||lang==='en'?'':' (EN)'}</a>${ko?'<a href="proposal/update-20261224/FeelGood_NUVIA_Overview_KO.pdf" target="_blank" rel="noopener noreferrer">한눈에 보기 PDF ↗</a>':''}</div>
 </div>
 <dialog class="fc-dialog" aria-label="NUVIA"><div class="fc-bar"><b>NUVIA PLANNER</b><button type="button">${x('close')}</button></div>
 <video controls playsinline preload="none" aria-label="${x('watch')}" src="${v}"></video><img alt="" hidden></dialog>`;
@@ -87,6 +97,8 @@
     for(const btn of article.querySelectorAll('.fc-picture,[data-room]'))btn.onclick=()=>{const img=btn.querySelector('img');movie.hidden=true;zoom.hidden=false;zoom.src=img.src;zoom.alt=img.alt;dialog.showModal();dialog.scrollTop=0};
     find('.fc-watch').onclick=find('.fc-again').onclick=()=>{movie.hidden=false;zoom.hidden=true;dialog.showModal();movie.currentTime=0;movie.play().catch(()=>{})};
     find('.fc-next').onclick=()=>{if(id!=='school'){show('school');return}find('.fc-school').focus({preventScroll:true});find('.fc-school').scrollIntoView({block:'start'})};
+    FU.bind(article,lang);
+    const go=find('.fu-go');if(go)go.onclick=e=>{e.preventDefault();if(id!=='school')show('school',{scroll:false});const f=document.getElementById('school-apply');f.focus({preventScroll:true});f.scrollIntoView({block:'start'})};
     find('[data-sec]').onclick=e=>{e.preventDefault();show('test')};
     const extra=find('.fc-extra');if(extra)extra.onclick=()=>{const open=section.classList.toggle('fc-expand');extra.setAttribute('aria-expanded',String(open));extra.textContent=x(open?'hide':'open');if(open)document.getElementById('generalSchoolProposal').scrollIntoView({block:'start'})};
     document.getElementById('heroPromoVideo').pause();

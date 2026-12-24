@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>필굿 · 누비아 한눈에 보기</title><meta name="viewport" content="width=device-width"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet"><style>
+@page{size:297mm 210mm;margin:0}*{box-sizing:border-box;margin:0;padding:0}body{font-family:"Noto Sans KR","Noto Sans CJK KR",sans-serif;color:#112f41;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:297mm;height:210mm;padding:11mm 13mm 9mm;position:relative;overflow:hidden;background:#fbfaf6;break-after:page;display:flex;flex-direction:column}.pg:last-of-type{break-after:auto}
+.logo{height:8mm;position:absolute;right:13mm;top:11mm}h1{font-size:33pt;line-height:1.2;letter-spacing:-.05em;font-weight:900}h1 em{font-style:normal;color:#05685e}.sub{font-size:14pt;color:#364f5d;margin-top:2mm}
+.fl{display:grid;grid-template-columns:repeat(3,1fr);gap:11mm;margin-top:7mm;flex:1}.st{position:relative;border-radius:6mm;padding:5mm 6mm;background:#e3f1eb;display:flex;flex-direction:column}.st:nth-child(2){background:#f9edd6}.st:nth-child(3){background:#dcebf5}
+.st+.st::before{content:"";position:absolute;left:-8.4mm;top:46%;width:4.4mm;height:4.4mm;border:solid #e09a1f;border-width:1.5mm 1.5mm 0 0;transform:rotate(45deg)}
+.st .ic svg{height:39mm;display:block;margin:0 auto 4mm}.st h2{font-size:26pt;letter-spacing:-.04em;line-height:1.25}.st>p{font-size:14.5pt;line-height:1.5;margin-top:1mm}
+.box{margin-top:auto;background:#fff;color:#112f41;border-radius:4mm;padding:3.5mm 4.5mm;font-size:12.5pt;line-height:1.55}.box b{color:#05685e}.box div{display:flex;justify-content:space-between;gap:4mm}.box div+div{border-top:.3mm solid #d3dfdc;margin-top:1.6mm;padding-top:1.6mm}
+.pic{margin-top:auto;height:52mm;border-radius:4mm;overflow:hidden;background:#fff}.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 72%;display:block}
+.ft{margin-top:5mm;font-size:10pt;color:#53636d;display:flex;justify-content:space-between;gap:8mm}
+.q{margin-top:auto;display:grid;gap:2.5mm}.q p{background:#fff;border-radius:4mm;padding:3mm 4.5mm;font-size:13pt;line-height:1.45}.q p span{display:block;font-size:11pt;color:#05685e;font-weight:700}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm;margin-top:7mm}.g div{background:#e3f1eb;border-radius:6mm;padding:5mm}.g div:nth-child(even){background:#f9edd6}.g svg{height:27mm;display:block;margin:0 auto 3mm}.g h2{font-size:19pt;letter-spacing:-.04em}.g p{font-size:12.5pt;line-height:1.5;margin-top:1mm}
+.lo{display:grid;grid-template-columns:1.25fr 1fr;gap:6mm;margin-top:6mm;flex:1}.day{background:#112f41;color:#fff;border-radius:6mm;padding:6mm 7mm}.day h2,.ap h2{font-size:18pt;letter-spacing:-.04em}.day{display:flex;flex-direction:column}.day ol{list-style:none;margin-top:3mm;display:flex;flex-direction:column;justify-content:space-around;flex:1}.day li{display:grid;grid-template-columns:33mm 1fr;font-size:14.5pt;line-height:1.45}.day li b{color:#ffd385}.ap{border:.7mm solid #05685e;border-radius:6mm;padding:6mm 7mm;display:flex;flex-direction:column}.ap p{font-size:14pt;line-height:1.55;margin-top:2mm}.ap .m{margin-top:auto;font-size:15pt;font-weight:800;color:#05685e}
+</style></head><body><div id="r"></div><script src="copy.js"></script><script>
+const c=FU_COPY.ko,a=FU_ART,logo='<img class="logo" src="../images/img-01.png" alt="FeelGood">';
+document.getElementById('r').outerHTML=`<section class="pg">${logo}<h1>내 재능을 찾아, <em>스스로 해내는 사람으로</em></h1><p class="sub">검사에서 찾은 강점이 오늘의 공부 방법이 됩니다.</p>
+<div class="fl"><div class="st"><div class="ic">${a.find}</div><h2>${c.f1}</h2><p>${c.f1p}</p><div class="box"><div><b>K-PASS</b><span>만 4~12세</span></div><div><b>D-CAS</b><span>만 13세 이상</span></div><div><span>계획력 · 주의력<br>동시처리 · 순차처리</span></div></div></div>
+<div class="st"><div class="ic">${a.learn}</div><h2>${c.f2}</h2><p>${c.f2p}</p><div class="q"><p><span>강점으로 시작</span>“그림으로 그려 볼까?”</p><p><span>질문으로 훈련</span>“그럼 맨 처음에 할 일은 뭘까?”</p></div></div>
+<div class="st"><div class="ic">${a.lead}</div><h2>${c.f3}</h2><p>NUVIA 플래너에서 오늘 할 일을 직접 정해요</p><div class="pic"><img src="../school-20261219/map-ko.png" alt=""></div></div></div>
+<p class="ft"><span>검사는 배우는 방식을 이해하는 참고 자료입니다. 의학적 진단이나 성적 향상을 약속하지 않습니다. 대화와 화면은 예시입니다.</span><span>1 / 2</span></p></section>
+<section class="pg">${logo}<h1>NUVIA 플래너의 <em>네 가지 도움</em></h1><p class="sub">막히면 돕고, 생각을 키우고, 즐겁게 쉬어 갑니다.</p>
+<div class="g">${[['card','a'],['pic','b'],['hist','c'],['fun','d']].map(([i,k])=>`<div>${a[i]}<h2>${c[k]}</h2><p>${c[k+'p']}</p></div>`).join('')}</div>
+<div class="lo"><div class="day"><h2>플래너와 함께하는 하루 (예시)</h2><ol><li><b>시작할 때</b><span>지원 카드에서 하나를 골라 첫 문제를 펼쳐요</span></li><li><b>막혔을 때</b><span>그림 힌트를 보고 다시 생각해요</span></li><li><b>생각 키우기</b><span>역사 한스푼에 내 생각을 한 줄 남겨요</span></li><li><b>쉬어 갈 때</b><span>펀타임으로 기분을 바꿔요</span></li></ol></div>
+<div class="ap"><h2>학교에서 시작하려면</h2><p>학교용 무료검사권을 신청할 수 있습니다. 제공 여부와 수량은 확인한 뒤 안내합니다.</p><p>학생 개인정보는 받지 않습니다.</p><p class="m">yhim@feel-good.io</p></div></div>
+<p class="ft"><span>${c.peer}<br>${c.note}</span><span>2 / 2</span></p></section>`;
+</script></body></html>
