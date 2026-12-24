@@ -2053,7 +2053,7 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
   </div>
   <div class="sh"><h3 class="sec-title" style="font-size:1.35rem;" data-i18n="test_process_title">검사 프로세스</h3></div>
   <div class="prow">
-    <div class="pstep"><div class="num">STEP 1</div><h4 data-i18n="test_step1_h">다운로드</h4><p data-i18n="test_step1_p">PC / 태블릿<br>Windows · iOS</p></div>
+    <div class="pstep"><div class="num">STEP 1</div><h4><a href="https://www.feel-good.io/download/" data-home-path="download/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:4px;" data-i18n="test_step1_h">다운로드</a></h4><p data-i18n="test_step1_p">PC / 태블릿<br>Windows · iOS</p></div>
     <div class="parr">→</div>
     <div class="pstep"><div class="num">STEP 2</div><h4 data-i18n="test_step2_h">검사 진행</h4><p data-i18n="test_step2_p">30~50분 소요<br>게임형 진행</p></div>
     <div class="parr">→</div>
@@ -2904,6 +2904,8 @@ html[dir="rtl"] .lang-select{padding:5px 14px 5px 30px;background-position:left 
     <div>
       <h5>Contact</h5>
       <ul>
+        <li><a href="https://www.feel-good.io/" data-home-path="" target="_blank" rel="noopener" dir="ltr">www.feel-good.io</a></li>
+        <li><a href="https://www.feel-good.io/schools/" data-home-path="schools/" target="_blank" rel="noopener" dir="ltr">www.feel-good.io/schools</a></li>
         <li><a href="mailto:yhim@feel-good.io">yhim@feel-good.io</a></li>
         <li><a href="#" data-i18n="ft_address">서울 브런치 / 부산 본사 / 대구 연구소</a></li>
       </ul>
@@ -3051,6 +3053,10 @@ function updateEnterpriseAdultGuide(lang) {
 }
 
 function updateReportLinks(lang) {
+  // 새 통합 홈페이지: 한국어는 기본 주소, 그 밖의 언어는 영어 주소로 연결
+  document.querySelectorAll('a[data-home-path]').forEach(a => {
+    a.href = 'https://www.feel-good.io/' + (lang === 'ko' ? '' : 'en/') + a.dataset.homePath;
+  });
   const rl = (LANGUAGE_META[lang] && LANGUAGE_META[lang].reportCode) || 'en';
   const dl = (LANGUAGE_META[lang] && LANGUAGE_META[lang].dashboardCode) || 'en';
   document.querySelectorAll('a[data-program-locale]').forEach(a => {
