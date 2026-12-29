@@ -57,6 +57,7 @@ function setLang(lang) {
   if (sel) sel.value = lang;
   applyKoOnly(lang);
   updateVideos(lang);
+  window.fgFutureLegacy?.(lang);
 }
 
 // 기관 탭(교육기관/기업/군경찰)도 다국어 처리되어 모든 언어에서 노출한다.
