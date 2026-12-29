@@ -33,9 +33,9 @@ ${id==='brainmap'?`<header class="fc-intro">
   </div>
   <figure class="fc-shot"><img src="${base+day}.png" width="${ko?444:494}" height="560" alt="${x('i1')}"><figcaption>${x('shot')}</figcaption></figure>
 </header>`:`<header class="fc-intro fu-hero">
-  <p class="fc-label" dir="ltr">K-PASS / D-CAS　×　NUVIA PLANNER</p>
-  <h1>${x('s1')} <strong>${x('s2')}</strong></h1>
-  ${FU.flow(lang)}
+  <p class="fc-label" dir="ltr">${ko?'미래의 나 · 직업체험':'K-PASS / D-CAS　×　NUVIA PLANNER'}</p>
+  <h1>${ko?'직업체험은 많습니다. <strong>아이가 어떤 방식으로 문제를 푸는지 아는 직업체험은 다릅니다.</strong>':x('s1')+' <strong>'+x('s2')+'</strong>'}</h1>
+  ${ko?'<p class="fc-pitch" style="max-width:50em">‘미래의 나’는 직업 미션을 통해 아이가 어떤 방식으로 문제를 푸는지 살펴보는 직업체험입니다.</p><p class="fc-pitch" style="max-width:50em;margin-top:16px">결과지의 전체 직업군: <b>학과 81개·직업 362개</b></p><p class="fc-pitch" style="max-width:50em;margin-top:16px">모든 직업 미션은 <b>분해하기→관계 찾기→한 요소 바꾸기→다른 형태로 표현하기→이름 붙이기</b> 순서로 진행합니다.</p>':FU.flow(lang)}
   <div class="fc-buttons"><button type="button" class="fc-watch">▶　${x('watch')}</button><a href="#school" class="fu-go">${FU.applyLabel(lang)} →</a>
     <button type="button" class="fc-next">${x(id==='school'?'next':'more')}</button></div>
   ${ko||lang==='en'?'':'<small class="fc-sub">'+x('eng')+'</small>'}
@@ -102,6 +102,6 @@ ${id==='school'?FU.form(lang):''}
     find('[data-sec]').onclick=e=>{e.preventDefault();show('test')};
     const extra=find('.fc-extra');if(extra)extra.onclick=()=>{const open=section.classList.toggle('fc-expand');extra.setAttribute('aria-expanded',String(open));extra.textContent=x(open?'hide':'open');if(open)document.getElementById('generalSchoolProposal').scrollIntoView({block:'start'})};
     document.getElementById('heroPromoVideo').pause();
-    section.prepend(article);section.classList.add('fc-active');document.title=x('s1')+' '+x('s2')+' | NUVIA';
+    section.prepend(article);section.classList.add('fc-active');document.title=ko&&id!=='brainmap'?'미래의 나 · 문제를 푸는 방식이 보이는 직업체험 | FeelGood':x('s1')+' '+x('s2')+' | NUVIA';
   };
 })();
