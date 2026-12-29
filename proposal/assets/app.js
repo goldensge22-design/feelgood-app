@@ -5,24 +5,14 @@
 // 사용 가능한 언어 = 로드된 i18n 파일들. i18n/<코드>.js 를 추가하면 자동 인식됩니다.
 function availableLangs() { return Object.keys(window.LANG || {}); }
 
-// 드롭다운에 표시할 언어명(국기 + 원어 표기). 새 언어 추가 시 여기 한 줄만 더하면 됩니다.
-// (없어도 동작하며, 그 경우 언어 코드가 그대로 표시됩니다.)
-const LANG_NAMES = {
-  ko: '🇰🇷 한국어',
-  en: '🇺🇸 English',
-  zh: '🇨🇳 中文',
-  mn: '🇲🇳 Монгол',
-  th: '🇹🇭 ไทย',
-  vi: '🇻🇳 Tiếng Việt',
-  ja: '🇯🇵 日本語',
-  ar: '🇸🇦 العربية',
-  ru: '🇷🇺 Русский',
-};
+// 두 제안 주소에서 같은 16개 언어 목록과 원어 이름을 사용합니다.
+const LANG_NAMES = Object.fromEntries(PROPOSAL_I18N_CONFIG.languages.map(language => [language.code, language.label]));
 
 // RTL(오른쪽→왼쪽) 표기 언어
 const RTL_LANGS = ['ar', 'he', 'fa', 'ur'];
 
-let currentLang = localStorage.getItem('fg_lang') || 'ko';
+const requestedLang = new URLSearchParams(location.search).get('lang');
+let currentLang = (requestedLang === 'zh-CN' ? 'zh' : requestedLang) || localStorage.getItem('fg_lang') || 'ko';
 if (!LANG[currentLang]) currentLang = availableLangs()[0] || 'ko';
 
 // 드롭다운 옵션을 로드된 언어로 채운다
@@ -41,6 +31,9 @@ function buildLangSelect() {
 function setLang(lang) {
   if (!LANG[lang]) lang = availableLangs()[0];
   currentLang = lang;
+  const url = new URL(location.href);
+  url.searchParams.set('lang', lang);
+  history.replaceState(history.state, '', url.pathname + url.search + url.hash);
   localStorage.setItem('fg_lang', lang);
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL_LANGS.indexOf(lang) >= 0 ? 'rtl' : 'ltr';

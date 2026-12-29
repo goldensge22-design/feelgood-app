@@ -2,7 +2,7 @@
 // To add a language: add one entry here and create the matching <code>.js file.
 (function loadProposalLanguages(document) {
   var config = {
-  "assetVersion": "1229-future",
+  "assetVersion": "1229-institution-16",
   "adultUserGuideVideo": "proposal/videos/dcas-adult-user-guide-en.mp4?v=20261206-flight",
   "promoVideos": {
     "ko": "proposal/school-20261219/lesson-ko.mp4",
@@ -131,9 +131,13 @@
   window.PROPOSAL_I18N_CONFIG = config;
   window.LANG = window.LANG || {};
   var source = document.currentScript && document.currentScript.src;
-  var base = source ? source.slice(0, source.lastIndexOf('/') + 1) : 'proposal-v2/i18n/';
+  var canonicalBase = source.slice(0, source.lastIndexOf('/') + 1);
+  var localeBase = document.currentScript.dataset.localeBase;
+  var base = localeBase ? new URL(localeBase, document.baseURI).href : canonicalBase;
   config.languages.forEach(function (language) {
     var src = base + language.code + '.js?v=' + encodeURIComponent(config.assetVersion);
     document.write('<script src="' + src + '"><\/script>');
+    var institution = new URL('../../proposal/future-me/i18n/' + language.code + '.js', canonicalBase).href;
+    document.write('<script src="' + institution + '?v=' + config.assetVersion + '"><\/script>');
   });
 })(document);

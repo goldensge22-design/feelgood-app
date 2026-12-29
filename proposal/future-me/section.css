@@ -55,3 +55,11 @@
 #sec-home.fc-active .fc-body>.fm-handoff{display:block!important}
 #sec-brainmap.fc-active .fm-career .fc-body>section{display:block!important}
 #sec-brainmap.fc-active .fm-career .fc-body>.fm-insight{display:grid!important}
+/* Institutional copy must remain readable across all 16 locales. */
+.fg-class .fm-overview button{text-align:start}
+html:not([lang="ko"]) .fg-class .fm-hero h1,
+html:not([lang="ko"]) .fg-class .fm-stage h2{letter-spacing:normal}
+html[dir="rtl"] .fg-class .fm-teacher{border-left:0;border-right:3px solid #157365;border-radius:12px 0 0 12px}
+html[dir="rtl"] .fm-zoom>span{right:auto;left:8px}
+.fm-original-school>summary{text-align:start}
+.fm-count strong{margin-inline-start:8px}
