@@ -9,7 +9,7 @@
   <div class="fc-copy">
     <p class="fc-label">K-PASS / D-CAS <span>×</span> NUVIA PLANNER</p>
     <h1>내 재능을 찾아, <strong>스스로 해내는 사람으로</strong></h1>
-    <p class="fc-pitch">시험 점수가 같아도 <b>생각하는 방법과 막히는 지점</b>은 다릅니다. 검사로 아이의 강점을 찾아보고, 플래너에서 그 강점을 살려 오늘 숙제를 어떻게 시작할지 아이가 직접 정합니다.</p>
+    <p class="fc-pitch">시험 점수가 같아도 <b>생각하는 방법과 막히는 지점</b>은 다릅니다. 검사로 학생의 강점을 찾아보고, 플래너에서 그 강점을 살려 오늘 숙제를 어떻게 시작할지 학생이 직접 정합니다.</p>
     <div class="fc-buttons">
       <button type="button" class="fc-watch"><span aria-hidden="true">▶</span> 검사부터 플래너까지 · 60초</button>
       <button type="button" class="fc-next">학교 활용 예시 ↓</button>
@@ -65,7 +65,7 @@
     <li><b>다음 수업</b><div><h3>“어떤 방법이 도움이 됐니?”</h3><p>학생이 직접 고른 기록을 보며 시작, 조건 확인, 마무리 중 어디에서 도움이 필요했는지 짚습니다. 교사는 다음 과제에 맞는 힌트를 고릅니다.</p></div></li>
     <li><b>진로 상담</b><div><h3>“그 방법을 어디에 더 써 보고 싶니?”</h3><p>그림으로 정리할 때 재미를 느낀 학생에게 다음 발표의 시각 자료를 맡아 볼지 묻습니다. 좋아하는 방법을 새 활동에 쓰면서 재능을 탐색합니다.</p></div></li>
   </ol>
-  <aside class="fc-coming"><small>플래너 보강 중 · 개발 및 검토 단계</small><h3>아이의 기록에서 다음 질문을 찾습니다</h3><p>교사가 학생의 활동을 돌아보고 다음에 무엇을 물어볼지 짚어 주는 지도 요약을 준비하고 있습니다. 막힌 부분을 다시 연습하는 기능과 인지 특성을 실제 학습 행동과 함께 보는 리포트는 설계 중입니다.</p></aside>
+  <aside class="fc-coming"><small>플래너 보강 중 · 개발 및 검토 단계</small><h3>학생의 기록에서 다음 질문을 찾습니다</h3><p>교사가 학생의 활동을 돌아보고 다음에 무엇을 물어볼지 짚어 주는 지도 요약을 준비하고 있습니다. 막힌 부분을 다시 연습하는 기능과 인지 특성을 실제 학습 행동과 함께 보는 리포트는 설계 중입니다.</p></aside>
 </section>
 <section class="fc-offer">
   <p class="fc-label">국제학교 협력 제안</p>
