@@ -11,7 +11,7 @@
     const t=window.LANG[lang],x=k=>t['fc_'+k],ko=lang==='ko',media=ko?'ko':'en';
     document.title=t.title;
     if(university||!['home','school','brainmap'].includes(id))return;
-    const future=ko&&id!=='brainmap';
+    const future=ko;
     const section=sectionFor(id);
     const article=document.createElement('div');
     current=article;
@@ -23,7 +23,7 @@
     const block=(n,key)=>'<p class="fc-label">'+n+'　'+x(key)+'</p>';
     const steps=Array.from({length:ko?4:5},(_,n)=>n);
     article.innerHTML=`
-${future?FG_FUTURE.hero(`<div class="fc-buttons"><button type="button" class="fc-watch">▶ 데모 영상 보기</button><a href="#school" class="fu-go">학교용 무료검사권 신청하기 →</a><button type="button" class="fc-next">체험 과정 보기 ↓</button></div>`):id==='brainmap'?`<header class="fc-intro">
+${future?FG_FUTURE.hero(`<div class="fc-buttons"><button type="button" class="fc-watch">▶ 플래너 데모 영상 보기</button><a href="#school" class="fu-go">학교용 무료검사권 신청하기 →</a><button type="button" class="fc-next">검사부터 순서대로 보기 ↓</button></div>`):id==='brainmap'?`<header class="fc-intro">
   <div class="fc-copy">
     <p class="fc-label" dir="ltr">K-PASS / D-CAS　×　NUVIA PLANNER</p>
     <h1>${x('s1')} <strong>${x('s2')}</strong></h1>
@@ -101,13 +101,13 @@ ${id==='school'?FU.form(lang):''}
     find('.fc-bar button').onclick=close;
     dialog.onclose=()=>movie.pause();dialog.onclick=e=>{if(e.target===dialog)close()};
     for(const btn of article.querySelectorAll('.fc-picture,[data-room]'))btn.onclick=()=>{const img=btn.querySelector('img');movie.hidden=true;zoom.hidden=false;zoom.src=img.src;zoom.alt=img.alt;dialog.showModal();dialog.scrollTop=0};
-    find('.fc-watch').onclick=find('.fc-again').onclick=()=>{find('.fc-bar b').textContent=future?'미래의 나 · 데모 영상':'NUVIA PLANNER';movie.hidden=false;zoom.hidden=true;dialog.showModal();movie.currentTime=0;movie.play().catch(()=>{})};
-    find('.fc-next').onclick=()=>{if(future){const target=find('.fm-process');target.focus({preventScroll:true});target.scrollIntoView({block:'start'});return}if(id!=='school'){show('school');return}find('.fc-school').focus({preventScroll:true});find('.fc-school').scrollIntoView({block:'start'})};
+    find('.fc-watch').onclick=find('.fc-again').onclick=()=>{find('.fc-bar b').textContent=future?'NUVIA PLANNER · 데모 영상':'NUVIA PLANNER';movie.hidden=false;zoom.hidden=true;dialog.showModal();movie.currentTime=0;movie.play().catch(()=>{})};
+    find('.fc-next').onclick=()=>{if(future){const target=find('[data-fm-section="assessment"]');target.focus({preventScroll:true});target.scrollIntoView({block:'start'});return}if(id!=='school'){show('school');return}find('.fc-school').focus({preventScroll:true});find('.fc-school').scrollIntoView({block:'start'})};
     FU.bind(article,lang);
     const go=find('.fu-go');if(go)go.onclick=e=>{e.preventDefault();if(id!=='school')show('school',{scroll:false});const f=document.getElementById('school-apply');f.focus({preventScroll:true});f.scrollIntoView({block:'start'})};
     find('[data-sec]').onclick=e=>{e.preventDefault();show('test')};
     const extra=find('.fc-extra');if(extra)extra.onclick=()=>{const open=section.classList.toggle('fc-expand');extra.setAttribute('aria-expanded',String(open));extra.textContent=x(open?'hide':'open');if(open)document.getElementById('generalSchoolProposal').scrollIntoView({block:'start'})};
     document.getElementById('heroPromoVideo').pause();
-    section.prepend(article);section.classList.add('fc-active');document.title=ko&&id!=='brainmap'?'미래의 나, 강점으로 찾는 진로 | FeelGood':x('s1')+' '+x('s2')+' | NUVIA';
+    section.prepend(article);section.classList.add('fc-active');document.title=ko&&id!=='brainmap'?'기관 제안 · 검사·플래너·직업월드 | FeelGood':x('s1')+' '+x('s2')+' | NUVIA';
   };
 })();
