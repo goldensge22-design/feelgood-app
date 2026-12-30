@@ -69,6 +69,7 @@ function applyKoOnly(lang) {
 const SECTIONS = ['home','school','test','brainmap','edu','biz','mil'];
 
 function show(id) {
+  document.querySelectorAll('.ps.active .planner-film').forEach(video => video.pause());
   SECTIONS.forEach(s => {
     const sec = document.getElementById('sec-' + s);
     if (sec) sec.classList.toggle('active', s === id);

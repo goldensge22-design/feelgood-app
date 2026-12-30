@@ -2978,8 +2978,8 @@ document.getElementById('universityVideoCta').hidden = !isUniversityProposal;
 <script src="proposal-v2/i18n/manifest.js?v=1229-institution-16"></script>
 <script src="proposal/update-20261224/copy.js?v=1224c"></script>
 <script src="proposal/update-20261224/update.js?v=1224c"></script>
-<script src="proposal/future-me/section.js?v=1229-institution-16"></script>
-<script src="proposal/school-20261219/guide.js?v=1229-institution-16"></script>
+<script src="proposal/future-me/section.js?v=1230-planner-film"></script>
+<script src="proposal/school-20261219/guide.js?v=1230-planner-film"></script>
 <script>
 // 번역 데이터와 언어 설정은 proposal-v2/i18n/에서 관리합니다.
 
@@ -3087,9 +3087,9 @@ function updateEnterpriseAdultGuide(lang) {
 }
 
 function updateReportLinks(lang) {
-  // 새 통합 홈페이지: 한국어는 기본 주소, 그 밖의 언어는 영어 주소로 연결
+  const homeLang = lang === 'zh' ? 'zh-CN' : lang;
   document.querySelectorAll('a[data-home-path]').forEach(a => {
-    a.href = 'https://www.feel-good.io/' + (lang === 'ko' ? '' : 'en/') + a.dataset.homePath;
+    a.href = 'https://www.feel-good.io/' + (homeLang === 'ko' ? '' : homeLang + '/') + a.dataset.homePath;
   });
   const rl = (LANGUAGE_META[lang] && LANGUAGE_META[lang].reportCode) || 'en';
   const dl = (LANGUAGE_META[lang] && LANGUAGE_META[lang].dashboardCode) || 'en';
