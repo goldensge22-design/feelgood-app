@@ -31,7 +31,7 @@ window.LANG["es"].institution = {
   "assessment_eyebrow": "01 / Evaluación · K-PASS &amp; D-CAS",
   "assessment_heading1": "Más allá de las puntuaciones,",
   "assessment_heading2": "descubra cómo resuelve problemas cada estudiante.",
-  "assessment_what": "Una evaluación de las características cognitivas relacionadas con planificar, concentrarse, encontrar relaciones y procesar información en secuencia.",
+  "assessment_what": "El alumnado resuelve problemas como si estuviera jugando, lo que permite evaluar sus capacidades cognitivas. Una evaluación de las características cognitivas relacionadas con planificar, concentrarse, encontrar relaciones y procesar información en secuencia.",
   "assessment_why": "Ante una misma tarea, los estudiantes comienzan y resuelven de formas distintas. La evaluación permite comprender dificultades que la conducta por sí sola no explica y empezar a identificar apoyos adecuados.",
   "assessment_difference": "Las puntuaciones se complementan con las estrategias y fortalezas del estudiante para orientar la planificación y las experiencias profesionales.",
   "teacher_label": "Qué puede observar el profesorado",

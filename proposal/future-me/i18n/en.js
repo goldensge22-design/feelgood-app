@@ -31,7 +31,7 @@ window.LANG["en"].institution = {
   "assessment_eyebrow": "01 / Assessment · K-PASS &amp; D-CAS",
   "assessment_heading1": "Beyond scores,",
   "assessment_heading2": "discover how each student solves problems.",
-  "assessment_what": "Assess cognitive characteristics involved in planning, focusing, finding relationships and processing information in sequence.",
+  "assessment_what": "Students solve problems in a playful, game-like setting to assess their cognitive abilities. Assess cognitive characteristics involved in planning, focusing, finding relationships and processing information in sequence.",
   "assessment_why": "Students approach the same task in different ways. The assessment provides a starting point for understanding difficulties that behaviour alone may not explain and identifying useful support.",
   "assessment_difference": "Look beyond scores to understand students’ approaches and strengths, then connect these insights to planning and career experiences.",
   "teacher_label": "What teachers can observe",

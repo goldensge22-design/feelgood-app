@@ -31,7 +31,7 @@ window.LANG["zh"].institution = {
   "assessment_eyebrow": "01 / 测评 · K-PASS &amp; D-CAS",
   "assessment_heading1": "超越分数，",
   "assessment_heading2": "发现学生解决问题的方式。",
-  "assessment_what": "了解学生在计划、专注、寻找关系及按顺序处理信息方面的认知特征。",
+  "assessment_what": "学生像玩游戏一样轻松愉快地解题，借此评估认知能力。了解学生在计划、专注、寻找关系及按顺序处理信息方面的认知特征。",
   "assessment_why": "面对相同任务，每位学生的起步与解决方式各不相同。测评帮助理解仅凭行为难以解释的困难，是寻找适当支持的起点。",
   "assessment_difference": "不只依据分数判断学生，而是观察其解决问题的方式与优势，并连接后续规划及职业体验。",
   "teacher_label": "教师可观察的内容",

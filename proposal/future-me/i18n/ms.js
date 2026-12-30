@@ -31,7 +31,7 @@ window.LANG["ms"].institution = {
   "assessment_eyebrow": "01 / Penilaian · K-PASS &amp; D-CAS",
   "assessment_heading1": "Melangkaui skor,",
   "assessment_heading2": "kenal pasti cara pelajar menyelesaikan masalah.",
-  "assessment_what": "Penilaian ciri kognitif yang melibatkan perancangan, tumpuan, pencarian hubungan dan pemprosesan maklumat mengikut urutan.",
+  "assessment_what": "Murid menyelesaikan soalan dalam suasana yang menyeronokkan seperti bermain permainan untuk menilai kebolehan kognitif mereka. Penilaian ciri kognitif yang melibatkan perancangan, tumpuan, pencarian hubungan dan pemprosesan maklumat mengikut urutan.",
   "assessment_why": "Pelajar memulakan dan menyelesaikan tugasan yang sama dengan cara berbeza. Penilaian menjadi titik mula untuk memahami kesukaran yang tidak dapat dijelaskan melalui tingkah laku sahaja dan mengenal pasti bantuan yang sesuai.",
   "assessment_difference": "Skor dilengkapi dengan pemahaman tentang pendekatan dan kekuatan pelajar, kemudian dihubungkan dengan perancangan dan pengalaman kerjaya.",
   "teacher_label": "Perkara yang boleh diperhatikan oleh guru",

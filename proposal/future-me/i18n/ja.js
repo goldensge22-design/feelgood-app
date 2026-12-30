@@ -31,7 +31,7 @@ window.LANG["ja"].institution = {
   "assessment_eyebrow": "01 / 検査 · K-PASS &amp; D-CAS",
   "assessment_heading1": "点数の先にある、",
   "assessment_heading2": "児童生徒の問題の解き方を見つけます。",
-  "assessment_what": "計画、集中、関係の把握、順序立てた処理に関する認知特性を調べる検査です。",
+  "assessment_what": "ゲーム感覚で楽しく問題を解きながら、認知能力を測ります。計画、集中、関係の把握、順序立てた処理に関する認知特性を調べる検査です。",
   "assessment_why": "同じ課題でも、児童生徒によって着手や解決の方法は異なります。行動だけでは説明しにくい困難を理解し、必要な支援を考える出発点になります。",
   "assessment_difference": "点数だけで判断せず、問題の解き方と強みを捉え、次の計画や職業体験につなげます。",
   "teacher_label": "先生方にご確認いただきたいこと",

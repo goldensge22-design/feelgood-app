@@ -31,7 +31,7 @@ window.LANG["vi"].institution = {
   "assessment_eyebrow": "01 / Đánh giá · K-PASS &amp; D-CAS",
   "assessment_heading1": "Vượt ra ngoài điểm số,",
   "assessment_heading2": "khám phá cách học sinh giải quyết vấn đề.",
-  "assessment_what": "Đánh giá các đặc điểm nhận thức liên quan đến lập kế hoạch, tập trung, tìm mối quan hệ và xử lý thông tin theo trình tự.",
+  "assessment_what": "Học sinh giải các bài tập vui như đang chơi trò chơi để đánh giá năng lực nhận thức. Đánh giá các đặc điểm nhận thức liên quan đến lập kế hoạch, tập trung, tìm mối quan hệ và xử lý thông tin theo trình tự.",
   "assessment_why": "Với cùng một nhiệm vụ, mỗi học sinh bắt đầu và giải quyết theo cách khác nhau. Đánh giá là điểm khởi đầu để hiểu những khó khăn mà hành vi đơn thuần chưa giải thích được và xác định hỗ trợ phù hợp.",
   "assessment_difference": "Không chỉ dựa vào điểm số, việc xem xét cách giải quyết vấn đề và thế mạnh giúp kết nối kết quả với kế hoạch và trải nghiệm nghề nghiệp tiếp theo.",
   "teacher_label": "Nội dung giáo viên có thể quan sát",

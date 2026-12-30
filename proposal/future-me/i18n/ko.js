@@ -31,7 +31,7 @@ window.LANG.ko.institution = {
   "assessment_eyebrow": "01 / 검사 · K-PASS &amp; D-CAS",
   "assessment_heading1": "점수 너머,",
   "assessment_heading2": "학생이 문제를 푸는 방식을 발견합니다.",
-  "assessment_what": "계획하고, 집중하고, 관계를 찾고, 순서대로 처리하는 인지특성을 살펴보는 검사입니다.",
+  "assessment_what": "즐겁게 게임하듯이 문제를 풀어 인지능력을 진단합니다. 계획하고, 집중하고, 관계를 찾고, 순서대로 처리하는 인지특성을 살펴보는 검사입니다.",
   "assessment_why": "같은 과제에서도 학생마다 시작하고 해결하는 방식이 다릅니다. 행동만으로 설명하기 어려웠던 지점을 이해하고, 필요한 도움을 찾는 출발점이 됩니다.",
   "assessment_difference": "점수만으로 학생을 판단하지 않고, 문제 해결 방식과 강점을 살펴 다음 계획과 직업체험에 연결합니다.",
   "teacher_label": "선생님이 확인할 내용",
