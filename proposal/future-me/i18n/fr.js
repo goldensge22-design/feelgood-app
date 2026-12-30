@@ -31,7 +31,7 @@ window.LANG["fr"].institution = {
   "assessment_eyebrow": "01 / Évaluation · K-PASS &amp; D-CAS",
   "assessment_heading1": "Au-delà des scores,",
   "assessment_heading2": "découvrir comment chaque élève résout les problèmes.",
-  "assessment_what": "Une évaluation des caractéristiques cognitives liées à la planification, à l’attention, à la mise en relation et au traitement séquentiel des informations.",
+  "assessment_what": "Les élèves résolvent des problèmes sous forme de jeu, ce qui permet d’évaluer leurs capacités cognitives. Une évaluation des caractéristiques cognitives liées à la planification, à l’attention, à la mise en relation et au traitement séquentiel des informations.",
   "assessment_why": "Face à une même tâche, les élèves commencent et résolvent différemment. L’évaluation aide à comprendre des difficultés que le comportement seul n’explique pas et à rechercher un soutien adapté.",
   "assessment_difference": "Les scores sont complétés par l’observation des méthodes et des points forts, afin de préparer la planification et les expériences métiers.",
   "teacher_label": "Ce que les enseignants peuvent observer",

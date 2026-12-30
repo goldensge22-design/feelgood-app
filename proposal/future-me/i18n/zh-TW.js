@@ -31,7 +31,7 @@ window.LANG["zh-TW"].institution = {
   "assessment_eyebrow": "01 / 評量 · K-PASS &amp; D-CAS",
   "assessment_heading1": "超越分數，",
   "assessment_heading2": "發現學生解決問題的方式。",
-  "assessment_what": "了解學生在計畫、專注、尋找關係及依序處理資訊方面的認知特徵。",
+  "assessment_what": "學生像玩遊戲一樣開心地解題，藉此評估認知能力。了解學生在計畫、專注、尋找關係及依序處理資訊方面的認知特徵。",
   "assessment_why": "面對相同任務，每位學生的起步與解決方式各不相同。評量有助於理解僅憑行為難以解釋的困難，是尋找適當支持的起點。",
   "assessment_difference": "不僅依分數判斷學生，而是觀察其解決問題的方式與優勢，並連結後續規劃及職業體驗。",
   "teacher_label": "教師可觀察的內容",

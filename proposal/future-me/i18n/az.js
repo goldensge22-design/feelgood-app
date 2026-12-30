@@ -31,7 +31,7 @@ window.LANG["az"].institution = {
   "assessment_eyebrow": "01 / Qiymətləndirmə · K-PASS &amp; D-CAS",
   "assessment_heading1": "Ballardan daha irəli baxaraq,",
   "assessment_heading2": "şagirdin problemləri necə həll etdiyini aşkar edin.",
-  "assessment_what": "Planlaşdırma, diqqəti cəmləmə, əlaqələri tapma və məlumatı ardıcıllıqla emal etmə ilə bağlı koqnitiv xüsusiyyətlərin qiymətləndirilməsi.",
+  "assessment_what": "Şagirdlər məsələləri oyun oynayırmış kimi həvəslə həll edir və bu yolla onların idrak bacarıqları qiymətləndirilir. Planlaşdırma, diqqəti cəmləmə, əlaqələri tapma və məlumatı ardıcıllıqla emal etmə ilə bağlı koqnitiv xüsusiyyətlərin qiymətləndirilməsi.",
   "assessment_why": "Eyni tapşırığa şagirdlər müxtəlif yollarla başlayır və onu fərqli üsullarla həll edirlər. Qiymətləndirmə yalnız davranışla izah olunmayan çətinlikləri anlamaq və lazımi dəstəyi müəyyənləşdirmək üçün başlanğıcdır.",
   "assessment_difference": "Şagirdi yalnız balla qiymətləndirmək əvəzinə, həll üsulları və güclü tərəfləri araşdırılır, sonra planlaşdırma və peşə təcrübələri ilə əlaqələndirilir.",
   "teacher_label": "Müəllimlərin müşahidə edə biləcəyi məqamlar",

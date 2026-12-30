@@ -31,7 +31,7 @@ window.LANG["it"].institution = {
   "assessment_eyebrow": "01 / Valutazione · K-PASS &amp; D-CAS",
   "assessment_heading1": "Oltre i punteggi,",
   "assessment_heading2": "scoprire come ogni studente risolve i problemi.",
-  "assessment_what": "Una valutazione delle caratteristiche cognitive legate a pianificazione, attenzione, individuazione delle relazioni ed elaborazione sequenziale delle informazioni.",
+  "assessment_what": "Gli studenti risolvono problemi in modo divertente, come in un gioco, per valutare le loro capacità cognitive. Una valutazione delle caratteristiche cognitive legate a pianificazione, attenzione, individuazione delle relazioni ed elaborazione sequenziale delle informazioni.",
   "assessment_why": "Di fronte allo stesso compito, gli studenti iniziano e risolvono in modi diversi. La valutazione aiuta a comprendere difficoltà che il solo comportamento non spiega e a individuare un sostegno adatto.",
   "assessment_difference": "I punteggi si affiancano all’osservazione dei metodi e dei punti di forza, collegando i risultati alla pianificazione e alle esperienze professionali.",
   "teacher_label": "Che cosa possono osservare i docenti",
