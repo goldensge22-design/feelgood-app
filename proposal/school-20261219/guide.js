@@ -71,11 +71,11 @@ ${id==='school'?FU.form(lang):''}
 <section class="fc-offer"><p class="fc-label">${x('offer')}</p><h2>${x('offerh')}</h2><p>${x('offerp')}</p>
 <div class="fc-buttons"><a class="fc-contact" target="_blank" rel="noopener noreferrer">${x('contact')}</a><button type="button" class="fc-again">${x('again')}</button></div></section>
 <div class="fc-library">${id==='school'?'<button type="button" class="fc-extra" aria-expanded="false" aria-controls="generalSchoolProposal">'+x('open')+'</button>':''}
-<a href="#assessment" data-sec="test">${x('assessment')}</a><a href="${v}" target="_blank" rel="noopener noreferrer">${x('video')}</a>
+<a href="#assessment" data-sec="test">${x('assessment')}</a><button type="button" class="fc-library-film">${x('video')}</button>
 <a href="proposal/user-guide-20261217/guide-${media}.html?v=1219c" target="_blank" rel="noopener noreferrer">${x('manual')}${ko||lang==='en'?'':' (EN)'}</a>${ko?'<a href="proposal/update-20261224/FeelGood_NUVIA_Overview_KO.pdf" target="_blank" rel="noopener noreferrer">한눈에 보기 PDF ↗</a>':''}</div>
 </div>
 <dialog class="fc-dialog" aria-label="NUVIA"><div class="fc-bar"><b>NUVIA PLANNER</b><button type="button">${x('close')}</button></div>
-<video controls playsinline preload="none" aria-label="${x('watch')}" src="${v}"></video><img alt="" hidden></dialog>`;
+${future ? FG_FUTURE.film(lang) : `<video controls playsinline preload="none" aria-label="${x('watch')}" src="${v}"></video>`}<img alt="" hidden></dialog>`;
     const find=s=>article.querySelector(s),dialog=find('dialog'),movie=find('video'),zoom=find('dialog img'),buttons=find('.fc-steps');
     find('.fc-contact').href=document.querySelector('a[href^="mailto:"]').href.split('?')[0]+'?subject='+encodeURIComponent('NUVIA · '+x('offer'));
     const photos=ko?['report-ko','map-ko','hw-ko','tip-ko']:['report-en','day-en','hw-en','number-en','tip-en'];
@@ -101,7 +101,7 @@ ${id==='school'?FU.form(lang):''}
     find('.fc-bar button').onclick=close;
     dialog.onclose=()=>movie.pause();dialog.onclick=e=>{if(e.target===dialog)close()};
     for(const btn of article.querySelectorAll('.fc-picture,[data-room]'))btn.onclick=()=>{const img=btn.querySelector('img');movie.hidden=true;zoom.hidden=false;zoom.src=img.src;zoom.alt=img.alt;dialog.showModal();dialog.scrollTop=0};
-    find('.fc-watch').onclick=find('.fc-again').onclick=()=>{find('.fc-bar b').textContent='NUVIA PLANNER';movie.hidden=false;zoom.hidden=true;dialog.showModal();movie.currentTime=0;movie.play().catch(()=>{})};
+    find('.fc-library-film').onclick=find('.fc-watch').onclick=find('.fc-again').onclick=()=>{find('.fc-bar b').textContent='NUVIA PLANNER';movie.hidden=false;zoom.hidden=true;dialog.showModal();if(movie.textTracks.length)movie.textTracks[0].mode='showing';movie.currentTime=0;movie.play().catch(()=>{})};
     find('.fc-next').onclick=()=>{if(future){const target=find('[data-fm-section="assessment"]');target.focus({preventScroll:true});target.scrollIntoView({block:'start'});return}if(id!=='school'){show('school');return}find('.fc-school').focus({preventScroll:true});find('.fc-school').scrollIntoView({block:'start'})};
     FU.bind(article,lang);
     const go=find('.fu-go');if(go)go.onclick=e=>{e.preventDefault();if(id!=='school')show('school',{scroll:false});const f=document.getElementById('school-apply');f.focus({preventScroll:true});f.scrollIntoView({block:'start'})};
