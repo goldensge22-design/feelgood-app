@@ -21,7 +21,7 @@
       const captions = lang === 'zh' ? 'zh-CN' : lang;
       const voice = lang === 'ko' ? 'ko' : 'en';
       const files = base + 'planner-film/';
-      return `<video class="planner-film" controls playsinline preload="none" aria-label="NUVIA AI Teacher" src="${files}${voice}.mp4" poster="${files}${voice}.jpg"><track kind="subtitles" srclang="${captions}" label="${language.label}" src="${files}${captions}.vtt" default></video>`;
+      return `<video class="planner-film" controls playsinline preload="none" aria-label="NUVIA AI Teacher" src="${files}assessment/${voice}.mp4" poster="${files}${voice}.jpg"><track kind="subtitles" srclang="${captions}" label="${language.label}" src="${files}assessment/${captions}.vtt" default></video>`;
     },
     hero(actions = '', lang = 'ko') {
       locale = window.LANG[lang].institution;
